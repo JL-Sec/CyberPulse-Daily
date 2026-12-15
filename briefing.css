@@ -1,0 +1,18 @@
+article,article:first-of-type{padding:0}
+.story{margin:0;color:var(--ink);font:inherit}
+.story summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:18px 0;color:inherit}
+.story summary::-webkit-details-marker{display:none}
+.story h2{margin:0;font-size:clamp(17px,2.4vw,21px);line-height:1.35;text-wrap:pretty;letter-spacing:-.015em}
+.story small{display:block;margin-bottom:5px;font-size:11px}
+.toggle{flex:none;width:32px;height:32px;display:grid;place-items:center;background:var(--panel);color:var(--mint);border:1px solid var(--line);border-radius:50%}
+.toggle:before,.toggle:after{content:"";grid-area:1/1;width:12px;height:2px;background:currentColor}
+.toggle:after{transform:rotate(90deg)}
+.story[open] .toggle:after{display:none}
+.story summary:hover .toggle,.story[open] .toggle{border-color:var(--mint)}
+.story p:first-of-type{margin-top:0}
+.story .links{margin:16px 0 0;padding-bottom:22px}
+@media print{
+  .story::details-content{display:block;content-visibility:visible}
+  .toggle{display:none}
+}
+.brief-date{margin:0 0 16px;font-size:clamp(21px,3vw,28px)}.brief-date time{font:inherit;color:inherit}

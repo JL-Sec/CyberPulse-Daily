@@ -20,6 +20,17 @@ class Links(HTMLParser):
 
 
 class Site(unittest.TestCase):
+    def test_collapsed_stories(self):
+        cases = build.read_cases()
+        for path in (build.ROOT / "editions").glob("*.json"):
+            day = build.load(path, cases)
+            html = (build.ROOT / day["url"]).read_text(encoding="utf8")
+            self.assertEqual(html.count('<details class="story"><summary>'), day["count"])
+            for article in day["articles"]:
+                self.assertIn(article, html)
+                self.assertIn('</summary><p>', article)
+                self.assertIn('</div></details></article>', article)
+
     def test_links(self):
         pages = {p: Links(p) for p in build.ROOT.rglob("*.html")}
         self.assertIn(build.ROOT / "breaches/index.html", pages)
@@ -72,7 +83,7 @@ class ScheduleAndBuild(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            for name in ("style.css", "controls.js", "build.py"):
+            for name in ("style.css", "controls.js", "build.py", "briefing.css", "briefing.js"):
                 shutil.copy(build.ROOT / name, root)
             for folder in ("editions", "incidents"):
                 shutil.copytree(build.ROOT / folder, root / folder)

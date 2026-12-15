@@ -75,9 +75,11 @@ def load(path, cases):
             case["related"].append(
                 f'<a href="../digests/{stamp[:4]}/{stamp[5:7]}/{stamp}.html#story-{n}">{stamp} · {title}</a>'
             )
-        level = 1 if n == 1 else 2
         articles.append(
-            f'<article id="story-{n}"><small>{n:02} &nbsp; / &nbsp; {topic}</small><h{level}>{title}</h{level}>{body}<div class="links">{links}</div></article>'
+            f'<article id="story-{n}"><details class="story">'
+            f'<summary><h2><small>{n:02} &nbsp; / &nbsp; {topic}</small>{title}</h2>'
+            f'<span class="toggle" aria-hidden="true"></span></summary>'
+            f'{body}<div class="links">{links}</div></details></article>'
         )
     topics = list(dict.fromkeys(story["topic"] for story in raw["stories"]))
     title = safe(raw.get("archive_title", ", ".join(topics[:3])))
@@ -102,7 +104,7 @@ def load(path, cases):
     )
 
 
-def page(title, body, home, tracker=False):
+def page(title, body, home, tracker=False, briefing=False):
     root = home.removesuffix("index.html")
     tabs = [
         (home, "Daily briefing"),
@@ -116,6 +118,9 @@ def page(title, body, home, tracker=False):
     )
     style = (ROOT / "style.css").read_text(encoding="utf8")
     script = (ROOT / "controls.js").read_text(encoding="utf8")
+    if briefing:
+        style += (ROOT / "briefing.css").read_text(encoding="utf8")
+        script += (ROOT / "briefing.js").read_text(encoding="utf8")
     return f"""<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>{title} · CyberPulse</title><style>{style}</style></head>
@@ -306,23 +311,24 @@ def build():
         load(p, cases) for p in sorted((ROOT / "editions").glob("*.json"), reverse=True)
     ]
     output = tracker_pages(cases, needs_render)
+    assets = [digest((ROOT / name).read_bytes()) for name in ("briefing.css", "briefing.js")]
     for i, d in enumerate(days):
         neighbours = [
             (days[j]["url"], days[j]["stamp"])
             for j in (i - 1, i + 1)
             if 0 <= j < len(days)
         ]
-        if not needs_render(d["url"], [d, neighbours]):
+        if not needs_render(d["url"], [d, neighbours, assets]):
             continue
         home = "../../../index.html"
         body = f"""<nav><a href="{home}">← All editions</a><span>{d["meta"]}</span></nav>
-<time datetime="{d["stamp"]}">{d["label"]}</time>
-{d["articles"][0]}<aside><small>60-second briefing</small><p>{d["overview"]}</p></aside>
-{"".join(d["articles"][1:])}<p class="note">{d["note"]}</p><nav>"""
+<h1 class="brief-date"><time datetime="{d["stamp"]}">{d["label"]}</time></h1>
+<aside><small>60-second briefing</small><p>{d["overview"]}</p></aside>
+{"".join(d["articles"])}<p class="note">{d["note"]}</p><nav>"""
         for pos, label in ((i + 1, "← Older"), (i - 1, "Newer →")):
             if 0 <= pos < len(days):
                 body += f'<a href="../../../{days[pos]["url"]}">{label} · {days[pos]["day"]:%d %b}</a>'
-        output[d["url"]] = page(d["label"], body + "</nav>", home)
+        output[d["url"]] = page(d["label"], body + "</nav>", home, briefing=True)
     output["index.html"] = archive(days)
     for path, data in output.items():
         if path in state:

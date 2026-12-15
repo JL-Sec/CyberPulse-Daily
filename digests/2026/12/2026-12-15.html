@@ -112,13 +112,31 @@ dd{margin:3px 0 0;font-weight:600}
 .chronology{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:24px}
 .chronology h2{font-size:23px}
 .chronology button{font-size:13px;padding:5px 10px}
+article,article:first-of-type{padding:0}
+.story{margin:0;color:var(--ink);font:inherit}
+.story summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:18px 0;color:inherit}
+.story summary::-webkit-details-marker{display:none}
+.story h2{margin:0;font-size:clamp(17px,2.4vw,21px);line-height:1.35;text-wrap:pretty;letter-spacing:-.015em}
+.story small{display:block;margin-bottom:5px;font-size:11px}
+.toggle{flex:none;width:32px;height:32px;display:grid;place-items:center;background:var(--panel);color:var(--mint);border:1px solid var(--line);border-radius:50%}
+.toggle:before,.toggle:after{content:"";grid-area:1/1;width:12px;height:2px;background:currentColor}
+.toggle:after{transform:rotate(90deg)}
+.story[open] .toggle:after{display:none}
+.story summary:hover .toggle,.story[open] .toggle{border-color:var(--mint)}
+.story p:first-of-type{margin-top:0}
+.story .links{margin:16px 0 0;padding-bottom:22px}
+@media print{
+  .story::details-content{display:block;content-visibility:visible}
+  .toggle{display:none}
+}
+.brief-date{margin:0 0 16px;font-size:clamp(21px,3vw,28px)}.brief-date time{font:inherit;color:inherit}
 </style></head>
 <body><header><div><div class="masthead"><a class="brand" href="../../../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
 <button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../../../index.html" aria-current="page">Daily briefing</a><a href="../../../breaches/index.html">Breach Intelligence</a><a href="../../../index.html#archive">Archive</a></nav></header>
 <main><nav><a href="../../../index.html">← All editions</a><span>4 stories &nbsp; · &nbsp; 2 min read</span></nav>
-<time datetime="2026-12-15">Tuesday 15 December 2026</time>
-<article id="story-1"><small>01 &nbsp; / &nbsp; Identity</small><h1>MIT Kerberos records highlight risks to authentication services</h1><p>Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins.</p><p>First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/e329d750a71411c269ca67016a4db6f8e0a68860">CVE records · 15 Dec ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt">MIT advisory · verification and administration ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/krb5-1.22/">MIT release information ↗</a></div></article><aside><small>60-second briefing</small><p>Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files.</p></aside>
-<article id="story-2"><small>02 &nbsp; / &nbsp; Application infrastructure</small><h2>SQL Server driver flaw can interrupt Node.js applications</h2><p>The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation.</p><div class="links"><a rel="noreferrer" href="https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg">Maintainer advisory · 14 Dec ↗</a></div></article><article id="story-3"><small>03 &nbsp; / &nbsp; Web security</small><h2>WordPress UserPro disclosure raises account privilege concerns</h2><p>CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/43688e7b79732f8627dc1fddd22047d29bbf0bac">CVE publication · 15 Dec ↗</a></div></article><article id="story-4"><small>04 &nbsp; / &nbsp; Industrial security</small><h2>Mitsubishi Electric GX Works3 project files need access review</h2><p>CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/6f2d8bc37d7e169551203a779aed26a23ab4a983">CVE publication · 15 Dec ↗</a> <a rel="noreferrer" href="https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf">Mitsubishi Electric advisory ↗</a></div></article><p class="note">Coverage was limited to CVE and GitHub advisory records. NCSC and wider news feeds could not be checked. Publication dates do not establish incident dates. Active exploitation was not verified.</p><nav><a href="../../../digests/2026/12/2026-12-14.html">← Older · 14 Dec</a></nav></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
+<h1 class="brief-date"><time datetime="2026-12-15">Tuesday 15 December 2026</time></h1>
+<aside><small>60-second briefing</small><p>Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files.</p></aside>
+<article id="story-1"><details class="story"><summary><h2><small>01 &nbsp; / &nbsp; Identity</small>MIT Kerberos records highlight risks to authentication services</h2><span class="toggle" aria-hidden="true"></span></summary><p>Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins.</p><p>First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/e329d750a71411c269ca67016a4db6f8e0a68860">CVE records · 15 Dec ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt">MIT advisory · verification and administration ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/krb5-1.22/">MIT release information ↗</a></div></details></article><article id="story-2"><details class="story"><summary><h2><small>02 &nbsp; / &nbsp; Application infrastructure</small>SQL Server driver flaw can interrupt Node.js applications</h2><span class="toggle" aria-hidden="true"></span></summary><p>The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation.</p><div class="links"><a rel="noreferrer" href="https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg">Maintainer advisory · 14 Dec ↗</a></div></details></article><article id="story-3"><details class="story"><summary><h2><small>03 &nbsp; / &nbsp; Web security</small>WordPress UserPro disclosure raises account privilege concerns</h2><span class="toggle" aria-hidden="true"></span></summary><p>CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/43688e7b79732f8627dc1fddd22047d29bbf0bac">CVE publication · 15 Dec ↗</a></div></details></article><article id="story-4"><details class="story"><summary><h2><small>04 &nbsp; / &nbsp; Industrial security</small>Mitsubishi Electric GX Works3 project files need access review</h2><span class="toggle" aria-hidden="true"></span></summary><p>CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/6f2d8bc37d7e169551203a779aed26a23ab4a983">CVE publication · 15 Dec ↗</a> <a rel="noreferrer" href="https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf">Mitsubishi Electric advisory ↗</a></div></details></article><p class="note">Coverage was limited to CVE and GitHub advisory records. NCSC and wider news feeds could not be checked. Publication dates do not establish incident dates. Active exploitation was not verified.</p><nav><a href="../../../digests/2026/12/2026-12-14.html">← Older · 14 Dec</a></nav></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
   document.body.classList.toggle('light', light);
@@ -208,4 +226,21 @@ if (reverse) {
     reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
   };
 }
+
+function revealLinkedStory() {
+  const story = document.getElementById(location.hash.slice(1))?.querySelector('details.story');
+  if (story) story.open = true;
+}
+revealLinkedStory();
+window.addEventListener('hashchange', revealLinkedStory);
+
+let collapsedStories = [];
+window.addEventListener('beforeprint', () => {
+  collapsedStories = [...document.querySelectorAll('.story:not([open])')];
+  for (const story of collapsedStories) story.open = true;
+});
+window.addEventListener('afterprint', () => {
+  for (const story of collapsedStories) story.open = false;
+  collapsedStories = [];
+});
 </script></body></html>

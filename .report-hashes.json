@@ -1,54 +1,54 @@
 {
   "breaches/1password.html": {
-    "input": "712d4aa9623b2cb556508cdd7a105c49c40f67221f38802a134a7d168ca0a251",
+    "input": "a61528810f8645aff5b8ce8311ef4a55cfa782f0b31af726ce329a86b649c575",
     "output": "59ac2d0b20277c15ad24fc145acf948cacf6828640135138f3996e2e09212ef2"
   },
   "breaches/australia-post.html": {
-    "input": "1ad517570065aa2a860f1c3a1259e82b5802808b4bb490cd626af1b802be6c2d",
+    "input": "044878b13ce508e99f9fe59d21b5ed23d39eaa6d5d1dec093456fa47a8d45e10",
     "output": "65ab69bb29a8314a9a23f16a73f7a17c8a77ef7fcd475cf3397ce01fd79c8d08"
   },
   "breaches/barnes-noble.html": {
-    "input": "7abfd0b01e1523c5d71018ce4a10547ef2b30b9533c28cca724f570e5625d0fa",
+    "input": "c65625e4b42e97a3b9eb8f201dbfd7fcf903bbfaff06d3889253857c31a810ec",
     "output": "76d75d7a338c8b5abfda62b6cd314dda926cabb1de084cab379899eb94951065"
   },
   "breaches/deloitte-us.html": {
-    "input": "112cb528a2406e1080099e822e893d41f231f235786d5d2e7e79e76b8ce9e030",
+    "input": "08bb69140eb20c92ceae7efcb0c6865521585ba71368574e6b073e09bfaf4dc2",
     "output": "cdbeb69171f601b3b816aae501ed0e185e55ecb536052551c90ec17dcac007b5"
   },
   "breaches/jagex.html": {
-    "input": "1b5bfeb5620ef5700674262607f26fe0043c358fa9930ba3103e9f4cb0b9c289",
+    "input": "b1e84c25fed28ffd2fc445712c712e24452ee398ab80330394796bcc89512c9b",
     "output": "2a29ec4c37e53b37e5675d1b2c6f1928f900171219d0fb2c1316df53889a468d"
   },
   "breaches/nestle.html": {
-    "input": "6091fa443ac06b030869e94b28928294a7794e2e5db59753500e6868dc1b5f54",
+    "input": "ad6434e22d3f649b2b88e8428028b447399d9e49b90f63611ca7461c35f6d684",
     "output": "539b1de8a073f6d5c74dedf2d9595a0b4b89fdae550a93814682bae0dca90f9c"
   },
   "breaches/rotterdam.html": {
-    "input": "970dcbccb0106e6f9a271f1a6e01dcb605993ec5ec017cdca75b95c8ee0cd423",
+    "input": "a5f801cfff951959a3c686657440c6fc60c367e53954991063e7624358571660",
     "output": "a9eab8c8588096621b5cd1422fbe53ca73affaa28eb8a42572a6b36493f59fdd"
   },
   "breaches/ryanair.html": {
-    "input": "ea730c6887e8836ce77885e93bfb7e9e1cba5e1e7e1f28f9e12f20938ca34aa1",
+    "input": "ca77fff6e393f107fe77eb31274784946b7d02bf49afa89f9cde61d4197b2551",
     "output": "9451677baf70f1124eed1cd267bcd052b6c94bcbf29ddc17f3bedc8202398909"
   },
   "breaches/trend-micro.html": {
-    "input": "b10a4589da67d381e1c1650b36edf4615a3d78006cb0dcde68d102f9b56c90fb",
+    "input": "996d604ce9a928826deae492b62bd50f1e992bf475e34414a9141f30263838dd",
     "output": "1390491a182d78eefa4b8252b60ae9c2c1ad9bf9184d25d8e3e9abb07be94f5c"
   },
   "breaches/turnitin.html": {
-    "input": "c8b6daa24ff6a3ab564ae742d2ea3aa25928683164c24c2c95ae352d9c6669ff",
+    "input": "b2ddf84c98e68cf05be0a8960e326cef1a2253f3bc3182d663a5ce42593f389f",
     "output": "b8f4ae9c055d8155a5ddafb7fa04e28d36167d22a6996c71c06ac9c69dcaa388"
   },
   "breaches/uk-energy.html": {
-    "input": "c6a2fa13300725d4ca25d46107d34f2ac35681dc7c44006d232b18638c18f0ca",
+    "input": "acb758a259f3bd002c4f016e2d150a5e9aa2601a6b0481400ece5d978c8131c2",
     "output": "350123c8684f52e93c40bec049df35ee1b070a92c5a736588e50e4a8d4e9f885"
   },
   "digests/2026/12/2026-12-14.html": {
-    "input": "89bfdae43575af4543be85b75b40f4418067cccb45abf7d28808625ad74f66ad",
-    "output": "bc905535dcc50880904adedd0a9a9dee9770bb5df30b782c8ced9be6001f7b53"
+    "input": "de414fc8e955ab6d40b6e3a32353aa3b58a3d34578f606642bf3d13684f4b567",
+    "output": "69b52779001ad0ed822a4402fd081165c6092333b99fbf79d57c3fbccd00d7d3"
   },
   "digests/2026/12/2026-12-15.html": {
-    "input": "3380ed7477a3d843686043fa88b735cead02ac443f5d50f2854207804e4d7940",
-    "output": "cf34cb5cb1d8187a9519c899eb944b6b19c08bbc37cb25aabd12625b74b51f70"
+    "input": "67b096d025f3757a7462a28e38f998f4e0a1e80c6d2f6e50da7e5e5888e329cc",
+    "output": "60961de2c495af3b031cf260dc3882a7c943ddae5ed740b219602da10e23adb6"
   }
 }
