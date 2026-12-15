@@ -25,11 +25,48 @@ class Site(unittest.TestCase):
         for path in (build.ROOT / "editions").glob("*.json"):
             day = build.load(path, cases)
             html = (build.ROOT / day["url"]).read_text(encoding="utf8")
-            self.assertEqual(html.count('<details class="story"><summary>'), day["count"])
+            self.assertEqual(
+                html.count('<details class="story"><summary>'), day["count"]
+            )
             for article in day["articles"]:
                 self.assertIn(article, html)
-                self.assertIn('</summary><p>', article)
-                self.assertIn('</div></details></article>', article)
+                self.assertIn("</summary><p>", article)
+                self.assertIn("</div></details></article>", article)
+
+    def test_app_assets(self):
+        import json
+        import struct
+
+        manifest = json.loads((build.ROOT / "manifest.webmanifest").read_text())
+        self.assertEqual(manifest["display"], "standalone")
+        self.assertTrue((build.ROOT / manifest["start_url"]).is_file())
+        self.assertTrue((build.ROOT / "sw.js").is_file())
+        for icon in manifest["icons"] + [
+            {"src": "icons/pulse-180.png", "sizes": "180x180"}
+        ]:
+            data = (build.ROOT / icon["src"]).read_bytes()
+            width, height = struct.unpack(">II", data[16:24])
+            self.assertEqual(icon["sizes"], f"{width}x{height}")
+        for page in build.ROOT.rglob("*.html"):
+            prefix = "../" * len(page.parent.relative_to(build.ROOT).parts)
+            html = page.read_text(encoding="utf8")
+            self.assertIn(f'href="{prefix}manifest.webmanifest"', html)
+            self.assertIn(f'href="{prefix}icons/pulse-180.png"', html)
+
+    def test_locator(self):
+        self.assertIn("translate(355.8 71.2)", build.country_map("UK"))
+        self.assertEqual(build.country_map("Unknown"), "")
+        for country in (
+            "UK",
+            "US",
+            "Ireland",
+            "Canada",
+            "Japan",
+            "Australia",
+            "Switzerland",
+            "Netherlands",
+        ):
+            self.assertIn(f"<strong>{country}</strong>", build.country_map(country))
 
     def test_links(self):
         pages = {p: Links(p) for p in build.ROOT.rglob("*.html")}
@@ -83,7 +120,13 @@ class ScheduleAndBuild(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            for name in ("style.css", "controls.js", "build.py", "briefing.css", "briefing.js"):
+            for name in (
+                "style.css",
+                "controls.js",
+                "build.py",
+                "briefing.css",
+                "briefing.js",
+            ):
                 shutil.copy(build.ROOT / name, root)
             for folder in ("editions", "incidents"):
                 shutil.copytree(build.ROOT / folder, root / folder)

@@ -76,3 +76,32 @@ reports across checkouts. It tracks shared code and assets, report inputs,
 cross-links, adjacent editions and output checksums. Commit the updated
 manifest with changes. Missing or altered reports are rebuilt. Indexes are
 computed each build and files are only written when their contents change.
+
+## Install and read offline
+
+Open https://jl-sec.github.io/CyberPulse-Daily/ in Safari on iPhone, tap Share,
+choose Add to Home Screen, enable Open as Web App if offered and tap Add.
+Launch the new icon once online. On desktop or Android use the browser’s
+Install option where supported. No account or notification permission is needed.
+
+The service worker is scoped to the project directory. It stores the landing
+page, tracker, app assets and the latest briefing when you open the homepage.
+Open older briefings and individual incident reports online to save them locally.
+Publisher links require internet access. Browser storage can be cleared or evicted.
+Navigation checks the network first. A saved copy is labelled when served offline.
+The home view also refreshes on return after ten minutes away unless you are
+searching or viewing an anchored section. There is no background polling.
+
+For local testing, serve the repository over localhost using
+`python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/.
+After the worker activates, open a report, test a reload offline, reconnect and
+check the refreshed homepage. A file URL does not support service workers.
+
+## Report maps
+
+The marker represents the report’s country, not an attack origin or precise
+incident site. Use the country names or codes in `world.json`. Unmapped names
+fall back to the text label. No geolocation, external map service or API key
+is required. The simplified outlines and approximate label points are derived
+from [Natural Earth](https://www.naturalearthdata.com/) public-domain 1:110m
+land and admin-0 data. Coordinates are two units per degree from 180°W, 90°N.

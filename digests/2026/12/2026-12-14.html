@@ -1,5 +1,12 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../icons/pulse-180.png">
+<link rel="icon" type="image/png" href="../../../icons/pulse-192.png">
+<meta name="theme-color" content="#090f1c">
+<meta name="apple-mobile-web-app-title" content="CyberPulse">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="referrer" content="no-referrer"><title>Monday 14 December 2026 · CyberPulse</title><style>:root{color-scheme:dark;--bg:#090f1c;--panel:#111e31;--ink:#eef4ff;--sub:#adbed3;--line:#273950;--mint:#5eead4;--button:#5eead4}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -112,6 +119,35 @@ dd{margin:3px 0 0;font-weight:600}
 .chronology{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:24px}
 .chronology h2{font-size:23px}
 .chronology button{font-size:13px;padding:5px 10px}
+
+.tabs svg{display:none}
+#offline{color:var(--mint);font-size:14px;margin-bottom:16px}
+@media screen{
+  body{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+}
+@media screen and (max-width:740px),screen and (display-mode:standalone) and (max-height:510px){
+  html{scroll-padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .tabs{position:fixed;z-index:10;inset:auto 0 0;width:100%;display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:0;background:var(--bg);border-top:1px solid var(--line);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);font-size:clamp(11px,3vw,13px)}
+  .tabs a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;min-height:63px;padding:7px 0;text-align:center;border-bottom:none;border-top:2px solid transparent}
+  .tabs svg{display:block;color:inherit;width:22px;height:22px;margin:0;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .tabs a[aria-current],.tabs a:hover{border-top-color:currentColor}
+  input,select{font-size:16px}
+  #archive:target h2{color:var(--mint)}
+}
+
+.case-intro{display:flex;align-items:center;gap:24px}
+.case-intro>div{flex:1;min-width:0}
+.locator{margin:0;width:32%;padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+.locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
+.light .locator svg{color:#a3bed1}
+.locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
+.locator strong{color:var(--mint)}
+@media(max-width:700px){
+  .case-intro{display:block}
+  .locator{width:100%;padding:12px}
+  .locator svg{max-width:290px;margin:auto}
+}
 article,article:first-of-type{padding:0}
 .story{margin:0;color:var(--ink);font:inherit}
 .story summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:18px 0;color:inherit}
@@ -132,13 +168,14 @@ article,article:first-of-type{padding:0}
 .brief-date{margin:0 0 16px;font-size:clamp(21px,3vw,28px)}.brief-date time{font:inherit;color:inherit}
 </style></head>
 <body><header><div><div class="masthead"><a class="brand" href="../../../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
-<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../../../index.html" aria-current="page">Daily briefing</a><a href="../../../breaches/index.html">Breach Intelligence</a><a href="../../../index.html#archive">Archive</a></nav></header>
-<main><nav><a href="../../../index.html">← All editions</a><span>5 stories &nbsp; · &nbsp; 2 min read</span></nav>
+<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../../../index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>Daily briefing</a><a href="../../../breaches/index.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L20 6V12Q20 18 12 22Q4 18 4 12V6Z M9 12L11 14L15 10"/></svg>Breach Intelligence</a><a href="../../../index.html#archive"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4H21V9H3Z M5 9V20H19V9 M10 13H14"/></svg>Archive</a></nav></header>
+<main><div id="offline" hidden role="status">Offline · Showing a saved copy</div><nav><a href="../../../index.html">← All editions</a><span>5 stories &nbsp; · &nbsp; 2 min read</span></nav>
 <h1 class="brief-date"><time datetime="2026-12-14">Monday 14 December 2026</time></h1>
 <aside><small>60-second briefing</small><p>Deloitte US notified employees that an unauthorised third party accessed their payroll records in September. Meanwhile, authorities reportedly seized or disrupted more than 300 servers and domains linked to the Akira ransomware group. The UK government also attributed June’s attack on the energy sector to Russia and said energy supplies were never at risk.</p></aside>
 <article id="story-1"><details class="story"><summary><h2><small>01 &nbsp; / &nbsp; Web security</small>Vite flaw exploited before its CVE was published</h2><span class="toggle" aria-hidden="true"></span></summary><p>SecurityWeek reports that attackers exploited a Vite flaw before its CVE record was published. The flaw allows remote code execution without authentication. CISA added CVE-2026-140097 to its Known Exploited Vulnerabilities catalogue on 11 December.</p><div class="links"><a rel="noreferrer" href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/">SecurityWeek · 14 Dec ↗</a> <a rel="noreferrer" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097">CISA KEV · 11 Dec ↗</a></div></details></article><article id="story-2"><details class="story"><summary><h2><small>02 &nbsp; / &nbsp; Enterprise infrastructure</small>Windows Server 2016 approaches its support deadline</h2><span class="toggle" aria-hidden="true"></span></summary><p>Microsoft has reminded customers that standard security updates for Windows Server 2016 end in January 2027, according to BleepingComputer.</p><div class="links"><a rel="noreferrer" href="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/">BleepingComputer · 14 Dec ↗</a></div></details></article><article id="story-3"><details class="story"><summary><h2><small>03 &nbsp; / &nbsp; Ransomware</small>International operation disrupts Akira infrastructure</h2><span class="toggle" aria-hidden="true"></span></summary><p>BleepingComputer reports that authorities seized or disrupted more than 300 servers and domains and arrested a suspected member in Romania. The reported seizure of more than €3 million is an asset seizure figure. It does not establish how much any victim paid.</p><div class="links"><a rel="noreferrer" href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/">BleepingComputer · 14 Dec ↗</a></div></details></article><article id="story-4"><details class="story"><summary><h2><small>04 &nbsp; / &nbsp; United Kingdom</small>UK attributes June energy-sector incident to Russia</h2><span class="toggle" aria-hidden="true"></span></summary><p>SecurityWeek reports that the UK government attributed the attack to Russia and described its impact as limited. Officials said energy supplies were not threatened. The public attribution is the development today. Technical details remain sparse.</p><div class="links"><a rel="noreferrer" href="https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/">SecurityWeek · 14 Dec ↗</a> <a href="../../../breaches/uk-energy.html">Incident report · UK energy sector</a></div></details></article><article id="story-5"><details class="story"><summary><h2><small>05 &nbsp; / &nbsp; Data protection</small>Deloitte notifies employees about payroll data access</h2><span class="toggle" aria-hidden="true"></span></summary><p>Reporting published today places the unauthorised access in September. Employee payroll records and personal information were reportedly exposed. Payroll teams should independently verify bank-detail changes using contact information already on file.</p><div class="links"><a rel="noreferrer" href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/">BleepingComputer · 14 Dec ↗</a> <a href="../../../breaches/deloitte-us.html">Incident report · Deloitte US</a></div></details></article><p class="note">Based on publisher feed excerpts and CISA catalogue data collected by 21:05 GMT. Reporting has not been independently confirmed. Defensive recommendations are editorial.</p><nav><a href="../../../digests/2026/12/2026-12-15.html">Newer → · 15 Dec</a></nav></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
+  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
   document.body.classList.toggle('light', light);
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
@@ -225,6 +262,47 @@ if (reverse) {
     timeline.replaceChildren(...Array.from(timeline.children).reverse());
     reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
   };
+}
+
+if (edition) {
+  const tabs = document.querySelectorAll('.tabs a');
+  function markTab() {
+    const active = location.hash === '#archive' ? 2 : 0;
+    tabs.forEach((tab, i) => {
+      if (i === active) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
+  }
+  markTab();
+  window.addEventListener('hashchange', markTab);
+}
+const offlineNotice = document.getElementById('offline');
+function showConnection() { offlineNotice.hidden = navigator.onLine && !offlineNotice.hasAttribute('data-saved'); }
+showConnection();
+window.addEventListener('offline', showConnection);
+window.addEventListener('online', () => {
+  showConnection();
+  if (edition && !search.value && !location.hash) location.reload();
+});
+
+if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'file:') {
+  const worker = new URL('sw.js', document.querySelector('link[rel=manifest]').href);
+  const firstVisit = !navigator.serviceWorker.controller;
+  navigator.serviceWorker.register(worker, {updateViaCache:'none'})
+    .then(() => navigator.serviceWorker.ready)
+    .then(registration => {
+      if (!navigator.onLine) return;
+      if (edition) registration.active.postMessage(document.querySelector('.cta a').href);
+      else if (firstVisit) registration.active.postMessage(location.href);
+    }).catch(() => { /* Ordinary navigation works without offline storage. */ });
+
+  // Refresh the landing page when returning after a break, without interrupting reading.
+  let lastSeen = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) lastSeen = Date.now();
+    else if (edition && navigator.onLine && !location.hash && !search.value &&
+             Date.now() - lastSeen > 10 * 60 * 1000) location.reload();
+  });
 }
 
 function revealLinkedStory() {

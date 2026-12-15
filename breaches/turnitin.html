@@ -1,5 +1,12 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/pulse-180.png">
+<link rel="icon" type="image/png" href="../icons/pulse-192.png">
+<meta name="theme-color" content="#090f1c">
+<meta name="apple-mobile-web-app-title" content="CyberPulse">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="referrer" content="no-referrer"><title>Turnitin · CyberPulse</title><style>:root{color-scheme:dark;--bg:#090f1c;--panel:#111e31;--ink:#eef4ff;--sub:#adbed3;--line:#273950;--mint:#5eead4;--button:#5eead4}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -112,12 +119,47 @@ dd{margin:3px 0 0;font-weight:600}
 .chronology{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:24px}
 .chronology h2{font-size:23px}
 .chronology button{font-size:13px;padding:5px 10px}
+
+.tabs svg{display:none}
+#offline{color:var(--mint);font-size:14px;margin-bottom:16px}
+@media screen{
+  body{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+}
+@media screen and (max-width:740px),screen and (display-mode:standalone) and (max-height:510px){
+  html{scroll-padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .tabs{position:fixed;z-index:10;inset:auto 0 0;width:100%;display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:0;background:var(--bg);border-top:1px solid var(--line);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);font-size:clamp(11px,3vw,13px)}
+  .tabs a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;min-height:63px;padding:7px 0;text-align:center;border-bottom:none;border-top:2px solid transparent}
+  .tabs svg{display:block;color:inherit;width:22px;height:22px;margin:0;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .tabs a[aria-current],.tabs a:hover{border-top-color:currentColor}
+  input,select{font-size:16px}
+  #archive:target h2{color:var(--mint)}
+}
+
+.case-intro{display:flex;align-items:center;gap:24px}
+.case-intro>div{flex:1;min-width:0}
+.locator{margin:0;width:32%;padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+.locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
+.light .locator svg{color:#a3bed1}
+.locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
+.locator strong{color:var(--mint)}
+@media(max-width:700px){
+  .case-intro{display:block}
+  .locator{width:100%;padding:12px}
+  .locator svg{max-width:290px;margin:auto}
+}
 </style></head>
 <body><header><div><div class="masthead"><a class="brand" href="../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
-<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../index.html">Daily briefing</a><a href="../breaches/index.html" aria-current="page">Breach Intelligence</a><a href="../index.html#archive">Archive</a></nav></header>
-<main><a href="index.html">← All incidents</a>
-<section class="casehead"><small>US &nbsp; / &nbsp; Education</small>
-<h1>Turnitin</h1><p>Account details including names and email addresses may have been accessed. Turnitin reported no indication that student papers were accessed.</p>
+<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../index.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>Daily briefing</a><a href="../breaches/index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L20 6V12Q20 18 12 22Q4 18 4 12V6Z M9 12L11 14L15 10"/></svg>Breach Intelligence</a><a href="../index.html#archive"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4H21V9H3Z M5 9V20H19V9 M10 13H14"/></svg>Archive</a></nav></header>
+<main><div id="offline" hidden role="status">Offline · Showing a saved copy</div><a href="index.html">← All incidents</a>
+<section class="casehead"><div class="case-intro"><div><small>US &nbsp; / &nbsp; Education</small>
+<h1>Turnitin</h1><p>Account details including names and email addresses may have been accessed. Turnitin reported no indication that student papers were accessed.</p></div><figure class="locator">
+<svg viewBox="0 0 720 300" aria-hidden="true">
+<path fill="currentColor" fill-rule="evenodd" d="M224,288 230,289 222,291 211,286 218,288 219,286 223,285ZM243,282 244,284 238,284ZM501,279 497,280 498,277ZM651,262 657,262 656,266 652,267 649,261ZM706,262 708,262 705,267 706,268 703,268 700,273 693,272 704,262ZM709,252 714,256 717,255 712,263 709,263 709,253 705,249ZM694,224 693,225 688,220ZM717,215 716,217 715,215ZM719,214 717,213 720,212ZM694,210 695,211 693,211 693,209ZM460,207 461,211 459,211 460,214 455,228 454,230 450,231 447,227 449,212 453,212 456,207 457,208 458,204ZM647,208 651,210 652,217 658,221 659,225 660,224 666,231 666,243 663,246 659,256 655,256 653,258 650,256 647,258 643,257 638,251 636,251 636,249 634,251 636,246 632,250 628,246 629,245 623,243 612,244 607,248 600,248 596,250 590,248 592,244 587,233 588,224 602,219 606,213 607,215 607,213 609,213 611,208 619,210 621,207 620,206 625,204 625,202 627,204 633,204 634,205 631,210 639,215 642,215 643,213 643,205 645,201ZM684,201 685,202 683,202 683,200ZM609,200 607,201 610,197 615,197ZM596,196 598,197 593,198ZM606,196 600,198 601,196ZM577,194 582,193 591,197 589,198 571,194 572,192ZM672,194 669,192 669,190ZM664,191 660,193 657,191 662,191 663,188 665,189ZM621,186 622,188 616,187ZM628,182 629,186 631,187 637,183 651,189 656,193 654,193 654,195 662,201 658,201 649,195 645,199 638,196 635,197 637,192 627,187 626,188 624,186 628,185 621,182ZM610,177 607,180 600,180 602,183 607,182 603,184 606,191 604,191 605,189 603,190 602,185 601,191 599,191 598,184 600,179 602,177ZM617,178 616,182 615,176ZM572,192 569,192 563,186 551,169 557,171 561,176 568,180 567,181 572,186ZM596,176 598,178 596,178 595,182 593,183 592,188 580,186 578,177 586,174 593,166 598,169 595,174ZM613,163 611,169 608,168 607,164 604,166 606,163 608,164 611,162 611,160ZM522,168 519,164 520,160 524,165ZM238,160 236,160 237,158ZM608,159 606,162 606,158ZM597,161 594,163 599,157ZM604,156 606,157 605,159ZM611,156 612,158 610,157 610,160 609,155ZM603,154 603,156 601,153ZM603,143 605,144 603,151 608,152 608,155 604,152 602,153 600,150 601,143ZM206,144 203,144 208,144ZM215,140 222,141 221,142 223,144 212,144 211,143 215,143 213,141ZM581,143 579,144 577,141 582,140ZM49,142 48,139 50,140ZM201,134 209,139 212,139 204,140 206,139 200,136 190,136 192,134ZM205,132 204,133 203,131 204,130ZM602,134 601,136 600,133 603,129 604,131ZM206,127 205,128 204,126ZM629,112 628,114 625,114 626,112ZM429,109 425,111 426,109ZM391,104 390,107 385,105ZM378,98 380,99 379,102 377,102 376,98ZM642,106 641,110 634,111 632,113 630,111 622,112 624,114 623,117 620,117 621,115 619,113 625,109 631,109 633,105 635,106 639,104 640,99 643,97 644,102ZM379,96 378,97 377,95 379,94ZM648,92 651,91 651,93 646,96 643,95 640,97 644,89ZM233,87 236,87 231,87ZM113,83 108,82 103,78 108,79ZM248,79 246,80 254,83 254,87 252,84 249,86 241,85 247,77 249,77ZM95,72 97,72 96,74 98,76 94,73ZM647,79 649,82 646,81 645,84 647,88 644,88 643,73 645,71ZM346,75 343,77 340,76 342,74 341,72 347,70 349,71ZM385,69 384,70 382,68ZM54,66 52,67 51,65 55,64 56,65ZM354,63 352,65 356,65 354,68 356,68 363,75 363,77 348,80 353,77 350,77 349,76 352,75 350,74 354,73 350,70 350,68 349,69 348,64ZM196,55 192,56 193,54ZM17,52 23,53 19,54 16,53ZM190,49 200,53 186,53 188,49ZM331,47 333,50 324,53 314,52 316,51 312,50 316,49 311,49 313,47 319,49 322,47ZM208,46 206,46 208,43 210,44ZM10,47 16,46 20,48 15,49 15,51 2,49 3,48 0,48 0,50 0,42ZM169,42 160,41 166,40ZM3,38 0,37 5,37ZM179,41 179,43 182,41 185,46 189,40 198,43 196,44 197,46 188,47 183,52 176,54 171,60 171,62 174,62 175,66 178,65 195,70 197,76 200,78 203,75 200,71 207,67 203,62 205,60 204,55 212,55 217,58 221,58 221,62 225,64 231,59 237,66 236,67 244,70 249,76 240,80 229,79 218,86 223,83 230,82 232,83 230,84 231,88 234,89 239,86 240,88 229,93 228,91 231,89 228,89 218,94 220,97 212,98 212,101 209,101 210,103 208,106 209,104 207,102 206,104 209,109 197,117 200,126 199,130 197,129 193,120 189,121 187,119 182,119 181,122 174,120 167,123 165,125 166,128 164,134 167,141 171,144 176,143 179,138 186,137 182,148 193,149 194,151 192,158 196,162 203,161 206,163 210,158 213,158 216,155 218,156 216,157 217,162 217,158 220,157 219,156 229,160 236,159 235,160 246,168 254,169 260,177 259,180 263,180 263,182 270,183 271,185 283,187 286,190 289,190 291,195 282,208 282,214 278,224 267,228 263,232 263,236 259,242 255,244 252,249 248,250 243,248 247,253 245,256 235,258 235,262 230,262 230,264 233,265 229,270 225,271 225,273 229,274 222,281 222,284 224,285 220,285 218,288 210,285 209,277 212,274 209,273 211,272 211,268 214,269 215,265 213,264 213,267 211,266 214,259 213,254 217,245 220,220 217,215 207,208 197,189 200,185 198,184 200,178 206,172 204,163 201,162 198,166 198,164 194,164 191,160 188,160 189,158 185,153 183,154 172,148 167,149 152,143 149,140 149,135 141,129 134,118 130,116 131,120 141,134 136,131 136,129 130,125 132,123 128,120 126,115 119,111 111,99 111,83 115,86 114,82 105,78 104,75 92,64 66,58 57,62 56,61 59,57 52,61 52,64 41,69 30,71 45,65 46,62 36,63 35,60 29,59 28,57 31,54 37,53 38,50 27,51 24,49 31,47 37,48 26,43 47,37 51,39 56,38 55,39 85,42 104,39 108,41 117,40 130,42 132,43 129,44 133,45 142,45 144,44 142,43 148,42 157,45 163,43 168,45 172,42 167,40 167,38 170,36 177,40 175,41ZM132,34 131,35 140,34 144,37 145,36 143,34 147,34 151,38 158,41 133,43 125,40 135,39 124,39 123,38 128,37 121,37 130,33ZM207,34 201,35 198,33ZM187,34 188,35 195,32 199,36 204,35 216,37 226,42 222,43 236,46 236,48 232,50 224,47 224,49 231,53 230,55 222,53 228,56 210,51 205,52 203,51 204,49 212,49 211,48 215,45 206,42 208,42 205,40 197,41 180,38 181,34 188,32ZM159,32 165,32 166,33 164,34 167,35 167,37 155,35 159,35 157,33ZM647,34 640,33 644,32ZM174,34 169,36 168,33 179,32ZM119,37 114,38 108,36 112,33 110,31 129,33ZM650,29 638,31 634,29ZM163,27 165,27 164,30 155,29 155,27ZM144,28 149,29 136,31 125,30 129,27 142,29 139,27 141,26ZM475,39 463,36 472,31 471,30 482,27 498,27 477,31 471,35 471,37ZM171,26 177,26 179,27 178,28 182,29 194,28 200,30 180,31 166,26ZM128,25 126,27 114,28 122,25ZM574,26 588,28 579,32 591,32 598,34 614,33 617,34 619,38 623,38 625,36 640,37 638,35 641,34 666,38 678,38 680,39 679,41 696,41 699,43 702,42 700,41 701,40 711,40 720,42 720,50 715,51 719,55 709,56 701,60 687,60 684,64 686,65 686,68 684,68 684,70 681,71 680,74 677,74 674,78 671,69 672,66 687,58 689,55 680,59 679,56 673,57 668,60 670,62 644,62 630,71 638,71 643,74 643,76 640,83 634,90 630,93 621,95 617,100 615,100 619,106 619,109 613,111 612,107 614,106 609,104 611,101 609,100 602,102 604,99 603,98 596,102 595,103 599,106 602,104 605,105 598,110 604,117 603,124 595,133 582,137 581,139 579,138 580,137 576,137 572,140 571,142 578,149 579,153 578,157 573,161 570,163 570,160 560,153 558,162 560,162 561,165 567,170 567,178 561,172 561,168 556,163 558,157 554,146 551,149 548,148 549,144 544,138 543,134 541,134 541,136 534,137 533,140 521,148 520,159 515,164 507,148 505,137 501,138 498,136 499,134 493,129 475,129 474,126 469,127 463,124 460,120 456,120 460,129 462,130 461,129 463,128 463,132 468,132 473,127 474,132 480,135 476,139 476,142 471,144 471,146 447,155 445,150 446,147 429,124 430,121 428,125 425,120 431,134 434,136 435,143 447,155 445,157 451,159 462,156 462,159 455,172 446,179 438,189 438,197 441,201 442,209 430,219 429,221 431,228 425,231 425,237 412,248 400,250 396,248 396,243 389,231 389,224 383,215 387,201 385,192 378,182 380,174 377,170 373,172 369,167 356,171 344,171 338,168 326,154 327,153 325,151 328,144 326,136 331,127 341,120 341,115 345,113 348,108 356,110 361,107 379,105 380,107 382,106 382,110 380,111 383,114 390,115 393,118 399,119 403,114 410,117 429,118 432,107 415,107 413,104 414,102 412,101 427,96 441,98 443,95 433,90 438,85 430,87 430,89 433,90 428,91 425,89 427,88 421,87 415,95 418,98 413,100 412,98 407,99 409,100 405,99 408,104 406,104 407,105 405,107 400,101 398,95 390,92 391,91 387,90 388,89 385,89 385,92 397,99 394,99 392,104 391,100 384,97 378,91 373,94 366,94 366,96 359,101 360,103 356,107 348,108 347,106 342,106 341,94 356,93 358,88 351,83 357,83 356,80 363,80 363,78 368,77 369,74 378,72 376,69 377,66 381,65 382,67 379,69 382,72 390,72 395,70 399,71 403,70 403,65 405,64 408,66 409,63 407,62 418,60 403,59 402,55 411,50 408,48 404,49 394,57 398,60 394,63 392,68 386,69 381,61 374,64 371,63 370,56 398,40 406,40 409,38 423,39 420,40 441,44 442,46 437,48 426,47 430,48 430,51 434,52 433,50 439,51 444,47 448,48 449,46 447,43 453,43 454,45 451,45 453,47 467,42 469,42 467,44 480,43 482,42 480,41 481,40 497,44 498,43 494,41 495,40 493,38 498,34 505,34 505,42 507,43 503,47 505,48 510,44 510,42 507,41 509,39 506,37 510,36 509,34 513,38 512,36 523,36 521,33 534,32 532,31 534,30 562,27 564,25ZM458,97 461,99 459,100 458,105 465,107 468,106 468,102 465,100 466,98 469,98 467,96 466,98 465,94 463,94 461,91 466,89 466,86 458,87 453,91ZM409,24 401,25 403,24 402,23ZM168,24 164,24 163,22 169,23ZM160,23 161,24 150,23 152,23 149,21ZM570,23 559,24 564,21ZM397,21 403,22 392,26 381,21ZM411,19 415,20 400,21 395,19ZM560,22 550,22 542,19 552,17 560,20ZM186,21 188,21 178,24 172,22 174,21 167,20 175,17ZM223,14 236,15 214,21 206,21 209,23 204,24 200,26 204,26 199,28 181,27 184,26 183,24 190,25 184,23 190,21 187,21 186,19 196,19 177,17 195,14ZM306,13 318,15 296,16 316,17 314,18 328,16 336,17 320,20 325,20 321,22 321,25 323,26 317,27 320,28 321,30 319,30 321,31 317,32 319,32 318,33 313,33 315,36 310,35 316,37 316,39 309,37 310,38 307,40 315,40 280,49 279,52 274,55 273,60 263,58 257,53 252,46 254,43 257,43 258,40 251,41 251,38 257,39 248,37 251,35 243,29 223,28 217,26 226,25 213,24 229,21 224,20 236,17 235,16 259,15 271,17 266,15Z"/>
+<g transform="translate(165.0 100.9)" fill="var(--mint)">
+<circle r="30" opacity=".18"/><circle r="21" fill="none" stroke="var(--mint)" stroke-width="2"/>
+<circle r="10" stroke="var(--bg)" stroke-width="4"/></g></svg>
+<figcaption>Report country <strong>US</strong></figcaption></figure></div>
 <dl><div><dt>Last known status</dt><dd>Remediated · 30 Nov 2026</dd></div>
 <div><dt>Access or exposure</dt><dd>Software vulnerability</dd></div>
 <div><dt>Attribution</dt><dd>Unknown</dd></div></dl></section>
@@ -129,6 +171,7 @@ dd{margin:3px 0 0;font-weight:600}
 <div class="links"><a rel="noreferrer" href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">BleepingComputer · 30 Dec 2026 ↗</a></div></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
+  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
   document.body.classList.toggle('light', light);
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
@@ -215,5 +258,46 @@ if (reverse) {
     timeline.replaceChildren(...Array.from(timeline.children).reverse());
     reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
   };
+}
+
+if (edition) {
+  const tabs = document.querySelectorAll('.tabs a');
+  function markTab() {
+    const active = location.hash === '#archive' ? 2 : 0;
+    tabs.forEach((tab, i) => {
+      if (i === active) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
+  }
+  markTab();
+  window.addEventListener('hashchange', markTab);
+}
+const offlineNotice = document.getElementById('offline');
+function showConnection() { offlineNotice.hidden = navigator.onLine && !offlineNotice.hasAttribute('data-saved'); }
+showConnection();
+window.addEventListener('offline', showConnection);
+window.addEventListener('online', () => {
+  showConnection();
+  if (edition && !search.value && !location.hash) location.reload();
+});
+
+if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'file:') {
+  const worker = new URL('sw.js', document.querySelector('link[rel=manifest]').href);
+  const firstVisit = !navigator.serviceWorker.controller;
+  navigator.serviceWorker.register(worker, {updateViaCache:'none'})
+    .then(() => navigator.serviceWorker.ready)
+    .then(registration => {
+      if (!navigator.onLine) return;
+      if (edition) registration.active.postMessage(document.querySelector('.cta a').href);
+      else if (firstVisit) registration.active.postMessage(location.href);
+    }).catch(() => { /* Ordinary navigation works without offline storage. */ });
+
+  // Refresh the landing page when returning after a break, without interrupting reading.
+  let lastSeen = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) lastSeen = Date.now();
+    else if (edition && navigator.onLine && !location.hash && !search.value &&
+             Date.now() - lastSeen > 10 * 60 * 1000) location.reload();
+  });
 }
 </script></body></html>

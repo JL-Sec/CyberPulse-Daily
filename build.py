@@ -111,9 +111,15 @@ def page(title, body, home, tracker=False, briefing=False):
         (root + "breaches/index.html", "Breach Intelligence"),
         (home + "#archive", "Archive"),
     ]
+    icons = [
+        "M3 10L12 3L21 10V21H15V14H9V21H3Z",
+        "M12 3L20 6V12Q20 18 12 22Q4 18 4 12V6Z M9 12L11 14L15 10",
+        "M3 4H21V9H3Z M5 9V20H19V9 M10 13H14",
+    ]
     active = ' aria-current="page"'
     menu = "".join(
-        f'<a href="{href}"{active if idx == int(tracker) else ""}>{label}</a>'
+        f'<a href="{href}"{active if idx == int(tracker) else ""}>'
+        f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{icons[idx]}"/></svg>{label}</a>'
         for idx, (href, label) in enumerate(tabs)
     )
     style = (ROOT / "style.css").read_text(encoding="utf8")
@@ -122,11 +128,18 @@ def page(title, body, home, tracker=False, briefing=False):
         style += (ROOT / "briefing.css").read_text(encoding="utf8")
         script += (ROOT / "briefing.js").read_text(encoding="utf8")
     return f"""<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="{root}icons/pulse-180.png">
+<link rel="icon" type="image/png" href="{root}icons/pulse-192.png">
+<meta name="theme-color" content="#090f1c">
+<meta name="apple-mobile-web-app-title" content="CyberPulse">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="referrer" content="no-referrer"><title>{title} · CyberPulse</title><style>{style}</style></head>
 <body><header><div><div class="masthead"><a class="brand" href="{home}"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
 <button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main">{menu}</nav></header>
-<main>{body}</main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
+<main><div id="offline" hidden role="status">Offline · Showing a saved copy</div>{body}</main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>{script}</script></body></html>"""
 
 
@@ -179,6 +192,27 @@ def pretty(stamp):
     return date.fromisoformat(stamp).strftime("%d %b %Y").lstrip("0")
 
 
+# Natural Earth 1:110m, equirectangular at two units per degree.
+WORLD = json.loads((ROOT / "world.json").read_text(encoding="utf8"))
+
+
+WORLD_HASH = hashlib.sha256((ROOT / "world.json").read_bytes()).hexdigest()
+
+
+def country_map(country):
+    point = WORLD["points"].get(country)
+    if not point:
+        return ""
+    x, y = point
+    return f"""<figure class="locator">
+<svg viewBox="0 0 720 300" aria-hidden="true">
+<path fill="currentColor" fill-rule="evenodd" d="{WORLD["land"]}"/>
+<g transform="translate({x} {y})" fill="var(--mint)">
+<circle r="30" opacity=".18"/><circle r="21" fill="none" stroke="var(--mint)" stroke-width="2"/>
+<circle r="10" stroke="var(--bg)" stroke-width="4"/></g></svg>
+<figcaption>Report country <strong>{safe(country)}</strong></figcaption></figure>"""
+
+
 def case_page(c):
     name, country, sector, access, status, actor, confidence = [
         safe(c[k])
@@ -213,8 +247,8 @@ def case_page(c):
     return page(
         name,
         f"""<a href="index.html">← All incidents</a>
-<section class="casehead"><small>{country} &nbsp; / &nbsp; {sector}</small>
-<h1>{name}</h1><p>{safe(c["impact"])}</p>
+<section class="casehead"><div class="case-intro"><div><small>{country} &nbsp; / &nbsp; {sector}</small>
+<h1>{name}</h1><p>{safe(c["impact"])}</p></div>{country_map(c["country"])}</div>
 <dl><div><dt>Last known status</dt><dd>{status} · {pretty(c["timeline"][-1]["date"])}</dd></div>
 <div><dt>Access or exposure</dt><dd>{access}</dd></div>
 <div><dt>Attribution</dt><dd>{actor}</dd></div></dl></section>
@@ -236,7 +270,7 @@ def tracker_pages(cases, needs_render=None):
         cases.items(), key=lambda pair: pair[1]["timeline"][-1]["date"], reverse=True
     ):
         path = f"breaches/{slug}.html"
-        if needs_render is None or needs_render(path, c):
+        if needs_render is None or needs_render(path, [c, WORLD_HASH]):
             pages[path] = case_page(c)
         stamp = c["timeline"][-1]["date"]
         name, country, sector, access, status, actor = [

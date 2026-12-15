@@ -1,5 +1,6 @@
 const theme = document.getElementById('theme');
 function applyTheme(light) {
+  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
   document.body.classList.toggle('light', light);
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
@@ -86,4 +87,45 @@ if (reverse) {
     timeline.replaceChildren(...Array.from(timeline.children).reverse());
     reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
   };
+}
+
+if (edition) {
+  const tabs = document.querySelectorAll('.tabs a');
+  function markTab() {
+    const active = location.hash === '#archive' ? 2 : 0;
+    tabs.forEach((tab, i) => {
+      if (i === active) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
+  }
+  markTab();
+  window.addEventListener('hashchange', markTab);
+}
+const offlineNotice = document.getElementById('offline');
+function showConnection() { offlineNotice.hidden = navigator.onLine && !offlineNotice.hasAttribute('data-saved'); }
+showConnection();
+window.addEventListener('offline', showConnection);
+window.addEventListener('online', () => {
+  showConnection();
+  if (edition && !search.value && !location.hash) location.reload();
+});
+
+if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'file:') {
+  const worker = new URL('sw.js', document.querySelector('link[rel=manifest]').href);
+  const firstVisit = !navigator.serviceWorker.controller;
+  navigator.serviceWorker.register(worker, {updateViaCache:'none'})
+    .then(() => navigator.serviceWorker.ready)
+    .then(registration => {
+      if (!navigator.onLine) return;
+      if (edition) registration.active.postMessage(document.querySelector('.cta a').href);
+      else if (firstVisit) registration.active.postMessage(location.href);
+    }).catch(() => { /* Ordinary navigation works without offline storage. */ });
+
+  // Refresh the landing page when returning after a break, without interrupting reading.
+  let lastSeen = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) lastSeen = Date.now();
+    else if (edition && navigator.onLine && !location.hash && !search.value &&
+             Date.now() - lastSeen > 10 * 60 * 1000) location.reload();
+  });
 }
