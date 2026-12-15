@@ -296,8 +296,8 @@ def case_page(c):
     return page(
         name,
         f"""<a href="index.html">← All incidents</a>
-<section class="casehead"><div class="case-intro"><small>{country} &nbsp; / &nbsp; {sector}</small>
-<div class="report-heading"><h1>{name}</h1>{share(c["path"], name + " · Breach Intelligence")}</div>
+<section class="casehead"><div class="case-intro"><div class="report-heading"><small>{country} &nbsp; / &nbsp; {sector}</small>
+{share(c["path"], name + " · Breach Intelligence")}</div><h1>{name}</h1>
 {country_map(c["country"])}<p>{safe(c["impact"])}</p></div>
 <dl><div><dt>Last known status</dt><dd>{status} · {pretty(c["timeline"][-1]["date"])}</dd></div>
 <div><dt>Access or exposure</dt><dd>{access}</dd></div>
