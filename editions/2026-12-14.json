@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "overview": "Start with the Vite exposure check. Then find any Windows Server 2016 systems without an upgrade owner ahead of January’s support deadline. The Akira operation disrupted infrastructure, but its scale alone cannot tell us whether the group will resume operations. In the UK, today’s energy-sector headline concerns attribution of a June incident.",
+  "stories": [
+    {
+      "topic": "Web security",
+      "title": "Vite flaw exploited before its CVE was published",
+      "paragraphs": [
+        "SecurityWeek reports that CVE-2026-140097 can allow remote code execution without authentication. CISA added it to its Known Exploited Vulnerabilities catalogue on 11 December. Today’s report adds context about when exploitation began.",
+        "First check — Ask application teams which Vite versions they run, including on shared development systems. Check the vendor’s affected versions and mitigation guidance before closing the issue."
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek · 14 Dec",
+          "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        },
+        {
+          "label": "CISA KEV · 11 Dec",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
+        }
+      ]
+    },
+    {
+      "topic": "Enterprise infrastructure",
+      "title": "Windows Server 2016 approaches its support deadline",
+      "paragraphs": [
+        "Microsoft has reminded administrators that standard security updates end in January 2027, according to BleepingComputer. For each remaining server, record the application owner, migration date and any verified extended update coverage. Prioritise business-critical systems with no funded plan."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 14 Dec",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+        }
+      ]
+    },
+    {
+      "topic": "Ransomware",
+      "title": "International operation disrupts Akira infrastructure",
+      "paragraphs": [
+        "BleepingComputer reports that authorities seized or disrupted more than 300 servers and domains and arrested a suspected member in Romania. The reported seizure of more than €3 million is an asset seizure figure. It does not establish how much any victim paid."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 14 Dec",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        }
+      ]
+    },
+    {
+      "topic": "United Kingdom",
+      "title": "UK attributes June energy-sector incident to Russia",
+      "paragraphs": [
+        "SecurityWeek reports that the UK government attributed the attack to Russia and described its impact as limited. Officials said energy supplies were not threatened. The public attribution is the development today. Technical details remain sparse."
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek · 14 Dec",
+          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
+        }
+      ]
+    },
+    {
+      "topic": "Data protection",
+      "title": "Deloitte notifies employees about payroll data access",
+      "paragraphs": [
+        "Reporting published today places the unauthorised access in September. Employee payroll records and personal information were reportedly exposed. Payroll teams should independently verify bank-detail changes using contact information already on file."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 14 Dec",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+        }
+      ]
+    }
+  ],
+  "note": "Based on publisher feed excerpts and CISA catalogue data collected by 21:05 GMT. Reporting has not been independently confirmed. Defensive recommendations are editorial."
+}

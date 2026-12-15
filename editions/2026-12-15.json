@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "overview": "Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files.",
+  "stories": [
+    {
+      "topic": "Identity",
+      "title": "MIT Kerberos records highlight risks to authentication services",
+      "paragraphs": [
+        "Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins.",
+        "First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory."
+      ],
+      "sources": [
+        {
+          "label": "CVE records · 15 Dec",
+          "url": "https://github.com/CVEProject/cvelistV5/commit/e329d750a71411c269ca67016a4db6f8e0a68860"
+        },
+        {
+          "label": "MIT advisory · verification and administration",
+          "url": "https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt"
+        },
+        {
+          "label": "MIT release information",
+          "url": "https://web.mit.edu/kerberos/krb5-1.22/"
+        }
+      ]
+    },
+    {
+      "topic": "Application infrastructure",
+      "title": "SQL Server driver flaw can interrupt Node.js applications",
+      "paragraphs": [
+        "The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation."
+      ],
+      "sources": [
+        {
+          "label": "Maintainer advisory · 14 Dec",
+          "url": "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg"
+        }
+      ]
+    },
+    {
+      "topic": "Web security",
+      "title": "WordPress UserPro disclosure raises account privilege concerns",
+      "paragraphs": [
+        "CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts."
+      ],
+      "sources": [
+        {
+          "label": "CVE publication · 15 Dec",
+          "url": "https://github.com/CVEProject/cvelistV5/commit/43688e7b79732f8627dc1fddd22047d29bbf0bac"
+        }
+      ]
+    },
+    {
+      "topic": "Industrial security",
+      "title": "Mitsubishi Electric GX Works3 project files need access review",
+      "paragraphs": [
+        "CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance."
+      ],
+      "sources": [
+        {
+          "label": "CVE publication · 15 Dec",
+          "url": "https://github.com/CVEProject/cvelistV5/commit/6f2d8bc37d7e169551203a779aed26a23ab4a983"
+        },
+        {
+          "label": "Mitsubishi Electric advisory",
+          "url": "https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage was limited to CVE and GitHub advisory records. NCSC and wider news feeds could not be checked. Publication dates do not establish incident dates. Active exploitation was not verified."
+}
