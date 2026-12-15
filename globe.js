@@ -110,7 +110,7 @@
     if (!visible || document.hidden || reducedMotion.matches || drag) return;
     idleTimer = setTimeout(() => {
       const origin = lon, start = performance.now();
-      let last = start;
+      let last = start - 60;
       function drift(now) {
         if (!visible || document.hidden || reducedMotion.matches || drag) return;
         if (now - last >= 60) {
@@ -122,7 +122,7 @@
         idleFrame = requestAnimationFrame(drift);
       }
       idleFrame = requestAnimationFrame(drift);
-    }, 1200);
+    }, 500);
   }
 
   function checkVisibility() {
@@ -240,7 +240,7 @@
     const start = performance.now();
     function enter(now) {
       if (drag) { position(lon,lat); return; }
-      const remaining = Math.max(0,1-(now-start)/760);
+      const remaining = Math.max(0,1-(now-start)/450);
       lon = targetLon - remaining**3 * 0.65;
       draw();
       if (remaining) animation = requestAnimationFrame(enter);

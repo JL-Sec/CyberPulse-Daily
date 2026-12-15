@@ -108,7 +108,7 @@ land and admin-0 data. Coordinates are two units per degree from 180°W, 90°N.
 
 Each mapped report includes an interactive globe. Drag it or use the arrow
 keys, then tap the globe or press Home to return to the country.
-After 1.2 seconds of inactivity the globe slowly sweeps 36 degrees each way
+After 0.5 seconds of inactivity the globe slowly sweeps 36 degrees each way
 over a 60-second cycle. Going off screen or
 hiding the tab suspends it. Reduced motion skips both automatic movements. Printing and browsers without canvas
 or JavaScript use the flat map. The globe uses an orthographic projection
