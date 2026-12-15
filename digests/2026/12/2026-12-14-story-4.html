@@ -147,6 +147,7 @@ dd{margin:3px 0 0;font-weight:600}
 
 .case-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;column-gap:24px}
 .case-intro>small{align-self:end}
+@media(min-width:701px){.case-intro{grid-template-rows:1fr auto 1fr}.case-intro>p{align-self:start}}
 .case-intro>p{margin:4px 0 12px}
 .locator{grid-column:2;grid-row:1/4;align-self:center;margin:0;width:clamp(235px,27vw,290px)}
 .locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
@@ -154,8 +155,13 @@ dd{margin:3px 0 0;font-weight:600}
 .locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
 .locator strong{color:var(--mint)}
 @media(max-width:700px){
-  .case-intro{display:flow-root}
-  .locator{float:right;width:clamp(106px,34vw,150px);margin:10px 0 0 14px}
+  .case-intro{grid-template-columns:minmax(0,1fr) clamp(106px,34vw,150px);column-gap:14px;row-gap:8px}
+  .case-intro>small{grid-column:1/-1}
+  .case-intro .report-heading{display:contents}
+  .report-heading h1{align-self:center;margin:0;font-size:clamp(23px,6.6vw,29px)}
+  .report-heading .share{grid-column:2;justify-self:center;align-self:center}
+  .case-intro>p{grid-column:1;grid-row:3;align-self:center;margin:4px 0 40px;line-height:1.5}
+  .case-intro .locator{grid-row:3;width:100%}
   .locator figcaption{display:none}
   .locator svg{max-width:290px;margin:auto}
 }
@@ -179,7 +185,10 @@ dd{margin:3px 0 0;font-weight:600}
 .report-heading,.share-options form,.destinations{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .share,.destinations a,.destinations button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:9px;color:var(--mint);font:600 14px system-ui,sans-serif;text-decoration:none;padding:8px 13px}
 .share:hover,.destinations a:hover{border-color:var(--mint)}
-.share svg{margin-right:7px}
+.share svg{margin:0 7px 0 0;flex:none}
+.report-heading{flex-wrap:nowrap}
+.report-heading h1{min-width:0}
+.report-heading .share{flex:none;line-height:1}
 .story .share{margin-left:auto}
 .share-options{width:min(92%,430px);padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);overflow-wrap:anywhere}
 .share-options::backdrop{background:#030a16a8}

@@ -147,6 +147,7 @@ dd{margin:3px 0 0;font-weight:600}
 
 .case-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;column-gap:24px}
 .case-intro>small{align-self:end}
+@media(min-width:701px){.case-intro{grid-template-rows:1fr auto 1fr}.case-intro>p{align-self:start}}
 .case-intro>p{margin:4px 0 12px}
 .locator{grid-column:2;grid-row:1/4;align-self:center;margin:0;width:clamp(235px,27vw,290px)}
 .locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
@@ -154,8 +155,13 @@ dd{margin:3px 0 0;font-weight:600}
 .locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
 .locator strong{color:var(--mint)}
 @media(max-width:700px){
-  .case-intro{display:flow-root}
-  .locator{float:right;width:clamp(106px,34vw,150px);margin:10px 0 0 14px}
+  .case-intro{grid-template-columns:minmax(0,1fr) clamp(106px,34vw,150px);column-gap:14px;row-gap:8px}
+  .case-intro>small{grid-column:1/-1}
+  .case-intro .report-heading{display:contents}
+  .report-heading h1{align-self:center;margin:0;font-size:clamp(23px,6.6vw,29px)}
+  .report-heading .share{grid-column:2;justify-self:center;align-self:center}
+  .case-intro>p{grid-column:1;grid-row:3;align-self:center;margin:4px 0 40px;line-height:1.5}
+  .case-intro .locator{grid-row:3;width:100%}
   .locator figcaption{display:none}
   .locator svg{max-width:290px;margin:auto}
 }
@@ -179,7 +185,10 @@ dd{margin:3px 0 0;font-weight:600}
 .report-heading,.share-options form,.destinations{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .share,.destinations a,.destinations button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:9px;color:var(--mint);font:600 14px system-ui,sans-serif;text-decoration:none;padding:8px 13px}
 .share:hover,.destinations a:hover{border-color:var(--mint)}
-.share svg{margin-right:7px}
+.share svg{margin:0 7px 0 0;flex:none}
+.report-heading{flex-wrap:nowrap}
+.report-heading h1{min-width:0}
+.report-heading .share{flex:none;line-height:1}
 .story .share{margin-left:auto}
 .share-options{width:min(92%,430px);padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);overflow-wrap:anywhere}
 .share-options::backdrop{background:#030a16a8}
@@ -516,32 +525,56 @@ for (const link of document.querySelectorAll('.share')) {
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let animation, drag;
-  let visible = false, idleTimer;
-
-  // Sweep a small arc so the report country stays in view after centring.
-  function scheduleIdle() {
+  let visible = false, idleTimer, idleFrame;
+  function stopIdle() {
     clearTimeout(idleTimer);
+    cancelAnimationFrame(idleFrame);
+  }
+
+  // Limit redraws and keep the marker in sight when starting from centre.
+  function scheduleIdle() {
+    stopIdle();
     if (!visible || document.hidden || reducedMotion.matches || drag) return;
     idleTimer = setTimeout(() => {
       const origin = lon, start = performance.now();
+      let last = start;
       centre.disabled = false;
       centre.textContent = 'Re-centre globe';
-      function drift() {
-        const elapsed = performance.now() - start;
-        lon = origin + 22 * rad * Math.sin(2 * Math.PI * elapsed / 100000);
-        draw();
-        idleTimer = setTimeout(drift, 100);
+      function drift(now) {
+        if (!visible || document.hidden || reducedMotion.matches || drag) return;
+        if (now - last >= 60) {
+          const phase = (now - start) * 2 * Math.PI / 60000;
+          lon = origin + 36 * rad * Math.asin(0.97 * Math.sin(phase)) / Math.asin(0.97);
+          draw();
+          last = now;
+        }
+        idleFrame = requestAnimationFrame(drift);
       }
-      drift();
-    }, 4000);
+      idleFrame = requestAnimationFrame(drift);
+    }, 1200);
   }
 
+  function checkVisibility() {
+    const rect = globe.getBoundingClientRect();
+    const onScreen = rect.bottom > 0 && rect.top < innerHeight && rect.width > 0;
+    if (visible !== onScreen) {
+      visible = onScreen;
+      scheduleIdle();
+    }
+  }
+  // Safari can restore a page without another intersection callback.
+  function resume() {
+    checkVisibility();
+    scheduleIdle();
+  }
+  window.addEventListener('pageshow', resume);
+  window.addEventListener('pagehide', stopIdle);
+  document.addEventListener('visibilitychange', resume);
   function motionPreference() {
     if (reducedMotion.matches) position(lon, lat);
     scheduleIdle();
   }
   reducedMotion.addEventListener('change', motionPreference);
-  document.addEventListener('visibilitychange', scheduleIdle);
   function position(a,b) {
     cancelAnimationFrame(animation);
     lon = a;
@@ -554,7 +587,7 @@ for (const link of document.querySelectorAll('.share')) {
   centre.onclick = reset;
   globe.onpointerdown = event => {
     if (!event.isPrimary || event.button !== 0) return;
-    clearTimeout(idleTimer);
+    stopIdle();
     globe.setPointerCapture(event.pointerId);
     position(lon, lat); // A touch brakes any ongoing rotation.
     drag = {id:event.pointerId, x:event.clientX, y:event.clientY,
@@ -585,10 +618,9 @@ for (const link of document.querySelectorAll('.share')) {
     if (drag?.id !== event.pointerId) return;
     const {vx, vy, time} = drag;
     drag = null;
-    scheduleIdle();
     const pause = event.timeStamp - time;
     const speed = Math.hypot(vx, vy);
-    if (reducedMotion.matches || pause > 100 || speed < 0.001) return;
+    if (reducedMotion.matches || pause > 100 || speed < 0.001) return scheduleIdle();
 
     // Integrate exponential drag from release so frame rate cannot change travel.
     const decay = 360;
@@ -604,7 +636,7 @@ for (const link of document.querySelectorAll('.share')) {
       draw();
       if (!reducedMotion.matches && speed * gain * remaining > 0.00008) {
         animation = requestAnimationFrame(coast);
-      }
+      } else scheduleIdle();
     }
     cancelAnimationFrame(animation);
     animation = requestAnimationFrame(coast);
@@ -626,11 +658,12 @@ for (const link of document.querySelectorAll('.share')) {
   flat.setAttribute('hidden', '');
   globe.hidden = centre.hidden = false;
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(entries => {
-      visible = entries[entries.length - 1].isIntersecting;
-      scheduleIdle();
-    }).observe(globe);
+    new IntersectionObserver(checkVisibility).observe(globe);
+  } else {
+    window.addEventListener('scroll', checkVisibility, {passive:true});
+    window.addEventListener('resize', checkVisibility);
   }
+  checkVisibility();
   reset();
   if (!reducedMotion.matches) {
     const start = performance.now();

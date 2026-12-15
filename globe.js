@@ -99,32 +99,56 @@
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let animation, drag;
-  let visible = false, idleTimer;
-
-  // Sweep a small arc so the report country stays in view after centring.
-  function scheduleIdle() {
+  let visible = false, idleTimer, idleFrame;
+  function stopIdle() {
     clearTimeout(idleTimer);
+    cancelAnimationFrame(idleFrame);
+  }
+
+  // Limit redraws and keep the marker in sight when starting from centre.
+  function scheduleIdle() {
+    stopIdle();
     if (!visible || document.hidden || reducedMotion.matches || drag) return;
     idleTimer = setTimeout(() => {
       const origin = lon, start = performance.now();
+      let last = start;
       centre.disabled = false;
       centre.textContent = 'Re-centre globe';
-      function drift() {
-        const elapsed = performance.now() - start;
-        lon = origin + 22 * rad * Math.sin(2 * Math.PI * elapsed / 100000);
-        draw();
-        idleTimer = setTimeout(drift, 100);
+      function drift(now) {
+        if (!visible || document.hidden || reducedMotion.matches || drag) return;
+        if (now - last >= 60) {
+          const phase = (now - start) * 2 * Math.PI / 60000;
+          lon = origin + 36 * rad * Math.asin(0.97 * Math.sin(phase)) / Math.asin(0.97);
+          draw();
+          last = now;
+        }
+        idleFrame = requestAnimationFrame(drift);
       }
-      drift();
-    }, 4000);
+      idleFrame = requestAnimationFrame(drift);
+    }, 1200);
   }
 
+  function checkVisibility() {
+    const rect = globe.getBoundingClientRect();
+    const onScreen = rect.bottom > 0 && rect.top < innerHeight && rect.width > 0;
+    if (visible !== onScreen) {
+      visible = onScreen;
+      scheduleIdle();
+    }
+  }
+  // Safari can restore a page without another intersection callback.
+  function resume() {
+    checkVisibility();
+    scheduleIdle();
+  }
+  window.addEventListener('pageshow', resume);
+  window.addEventListener('pagehide', stopIdle);
+  document.addEventListener('visibilitychange', resume);
   function motionPreference() {
     if (reducedMotion.matches) position(lon, lat);
     scheduleIdle();
   }
   reducedMotion.addEventListener('change', motionPreference);
-  document.addEventListener('visibilitychange', scheduleIdle);
   function position(a,b) {
     cancelAnimationFrame(animation);
     lon = a;
@@ -137,7 +161,7 @@
   centre.onclick = reset;
   globe.onpointerdown = event => {
     if (!event.isPrimary || event.button !== 0) return;
-    clearTimeout(idleTimer);
+    stopIdle();
     globe.setPointerCapture(event.pointerId);
     position(lon, lat); // A touch brakes any ongoing rotation.
     drag = {id:event.pointerId, x:event.clientX, y:event.clientY,
@@ -168,10 +192,9 @@
     if (drag?.id !== event.pointerId) return;
     const {vx, vy, time} = drag;
     drag = null;
-    scheduleIdle();
     const pause = event.timeStamp - time;
     const speed = Math.hypot(vx, vy);
-    if (reducedMotion.matches || pause > 100 || speed < 0.001) return;
+    if (reducedMotion.matches || pause > 100 || speed < 0.001) return scheduleIdle();
 
     // Integrate exponential drag from release so frame rate cannot change travel.
     const decay = 360;
@@ -187,7 +210,7 @@
       draw();
       if (!reducedMotion.matches && speed * gain * remaining > 0.00008) {
         animation = requestAnimationFrame(coast);
-      }
+      } else scheduleIdle();
     }
     cancelAnimationFrame(animation);
     animation = requestAnimationFrame(coast);
@@ -209,11 +232,12 @@
   flat.setAttribute('hidden', '');
   globe.hidden = centre.hidden = false;
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(entries => {
-      visible = entries[entries.length - 1].isIntersecting;
-      scheduleIdle();
-    }).observe(globe);
+    new IntersectionObserver(checkVisibility).observe(globe);
+  } else {
+    window.addEventListener('scroll', checkVisibility, {passive:true});
+    window.addEventListener('resize', checkVisibility);
   }
+  checkVisibility();
   reset();
   if (!reducedMotion.matches) {
     const start = performance.now();
