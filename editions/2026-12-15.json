@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "overview": "Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files.",
+  "overview": "Two of the five MIT Kerberos flaws disclosed today could disrupt sign-ins. A separate flaw in a Node.js SQL Server driver could cause applications to freeze or crash. Other disclosures concerned excessive account privileges in the WordPress UserPro plugin and a weakness in how Mitsubishi’s GX Works3 protects engineering projects.",
   "stories": [
     {
       "topic": "Identity",

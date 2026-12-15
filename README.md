@@ -9,6 +9,11 @@ the available evidence. Check current vendor guidance before acting.
 
 1. Add a UTF-8 file named editions/YYYY-MM-DD.json using the existing entries as examples.
    Use a matching ISO date, an overview, a coverage note and one to five stories including the lead.
+   Write the 60-second overview as a short news roundup in two to four sentences.
+   Lead with the most significant development, who was affected and the impact.
+   Distinguish reported claims from confirmed events and disclosure dates from
+   incident dates. Keep remediation and checks in the individual stories.
+   Describe actual source gaps separately in the edition’s coverage note.
    Each story needs a topic, title, paragraphs and sources with label and HTTPS URL.
    Use plain text. Only include material suitable for public distribution.
 2. Run `python3 build.py` from a clean checkout with Python 3.10 or newer.
