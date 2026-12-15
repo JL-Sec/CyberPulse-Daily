@@ -50,3 +50,49 @@ class Site(unittest.TestCase):
         case["sources"][0]["url"] = "javascript:alert(1)"
         with self.assertRaises(ValueError):
             build.case_page(case)
+
+
+class ScheduleAndBuild(unittest.TestCase):
+    def test_schedule(self):
+        from datetime import date, timedelta
+        from reviews import due
+
+        week = [date(2026, 12, 14) + timedelta(days=i) for i in range(7)]
+        self.assertTrue(all(due("Investigating", day) for day in week))
+        self.assertEqual([day for day in week if due("Contained", day)], week[:1])
+        for status in ("Restored", "Remediated", "Impact assessed", "Closed"):
+            self.assertFalse(any(due(status, day) for day in week))
+
+    def test_incremental(self):
+        import json
+        import shutil
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for name in ("style.css", "controls.js", "build.py"):
+                shutil.copy(build.ROOT / name, root)
+            for folder in ("editions", "incidents"):
+                shutil.copytree(build.ROOT / folder, root / folder)
+            with patch.object(build, "ROOT", root):
+                build.build()
+                with (
+                    patch.object(build, "case_page") as render,
+                    patch.object(Path, "write_bytes") as write,
+                ):
+                    build.build()
+                    render.assert_not_called()
+                    write.assert_not_called()
+                report = next((root / "breaches").glob("jagex.html"))
+                original = report.read_bytes()
+                report.write_bytes(b"damaged")
+                build.build()
+                self.assertEqual(report.read_bytes(), original)
+                path = root / "editions/2026-12-14.json"
+                data = json.loads(path.read_text(encoding="utf8"))
+                data["stories"] = data["stories"][:1] * 6
+                path.write_text(json.dumps(data), encoding="utf8")
+                with self.assertRaises(ValueError):
+                    build.build()

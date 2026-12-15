@@ -1,0 +1,54 @@
+{
+  "breaches/1password.html": {
+    "input": "712d4aa9623b2cb556508cdd7a105c49c40f67221f38802a134a7d168ca0a251",
+    "output": "59ac2d0b20277c15ad24fc145acf948cacf6828640135138f3996e2e09212ef2"
+  },
+  "breaches/australia-post.html": {
+    "input": "1ad517570065aa2a860f1c3a1259e82b5802808b4bb490cd626af1b802be6c2d",
+    "output": "65ab69bb29a8314a9a23f16a73f7a17c8a77ef7fcd475cf3397ce01fd79c8d08"
+  },
+  "breaches/barnes-noble.html": {
+    "input": "7abfd0b01e1523c5d71018ce4a10547ef2b30b9533c28cca724f570e5625d0fa",
+    "output": "76d75d7a338c8b5abfda62b6cd314dda926cabb1de084cab379899eb94951065"
+  },
+  "breaches/deloitte-us.html": {
+    "input": "112cb528a2406e1080099e822e893d41f231f235786d5d2e7e79e76b8ce9e030",
+    "output": "cdbeb69171f601b3b816aae501ed0e185e55ecb536052551c90ec17dcac007b5"
+  },
+  "breaches/jagex.html": {
+    "input": "1b5bfeb5620ef5700674262607f26fe0043c358fa9930ba3103e9f4cb0b9c289",
+    "output": "2a29ec4c37e53b37e5675d1b2c6f1928f900171219d0fb2c1316df53889a468d"
+  },
+  "breaches/nestle.html": {
+    "input": "6091fa443ac06b030869e94b28928294a7794e2e5db59753500e6868dc1b5f54",
+    "output": "539b1de8a073f6d5c74dedf2d9595a0b4b89fdae550a93814682bae0dca90f9c"
+  },
+  "breaches/rotterdam.html": {
+    "input": "970dcbccb0106e6f9a271f1a6e01dcb605993ec5ec017cdca75b95c8ee0cd423",
+    "output": "a9eab8c8588096621b5cd1422fbe53ca73affaa28eb8a42572a6b36493f59fdd"
+  },
+  "breaches/ryanair.html": {
+    "input": "ea730c6887e8836ce77885e93bfb7e9e1cba5e1e7e1f28f9e12f20938ca34aa1",
+    "output": "9451677baf70f1124eed1cd267bcd052b6c94bcbf29ddc17f3bedc8202398909"
+  },
+  "breaches/trend-micro.html": {
+    "input": "b10a4589da67d381e1c1650b36edf4615a3d78006cb0dcde68d102f9b56c90fb",
+    "output": "1390491a182d78eefa4b8252b60ae9c2c1ad9bf9184d25d8e3e9abb07be94f5c"
+  },
+  "breaches/turnitin.html": {
+    "input": "c8b6daa24ff6a3ab564ae742d2ea3aa25928683164c24c2c95ae352d9c6669ff",
+    "output": "b8f4ae9c055d8155a5ddafb7fa04e28d36167d22a6996c71c06ac9c69dcaa388"
+  },
+  "breaches/uk-energy.html": {
+    "input": "c6a2fa13300725d4ca25d46107d34f2ac35681dc7c44006d232b18638c18f0ca",
+    "output": "350123c8684f52e93c40bec049df35ee1b070a92c5a736588e50e4a8d4e9f885"
+  },
+  "digests/2026/12/2026-12-14.html": {
+    "input": "89bfdae43575af4543be85b75b40f4418067cccb45abf7d28808625ad74f66ad",
+    "output": "bc905535dcc50880904adedd0a9a9dee9770bb5df30b782c8ced9be6001f7b53"
+  },
+  "digests/2026/12/2026-12-15.html": {
+    "input": "3380ed7477a3d843686043fa88b735cead02ac443f5d50f2854207804e4d7940",
+    "output": "cf34cb5cb1d8187a9519c899eb944b6b19c08bbc37cb25aabd12625b74b51f70"
+  }
+}

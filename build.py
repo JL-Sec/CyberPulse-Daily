@@ -1,5 +1,6 @@
 """Generate a static archive. Requires only Python 3.10+."""
 
+import hashlib
 import json
 import math
 import re
@@ -49,7 +50,7 @@ def load(path, cases):
     raw = json.loads(path.read_text(encoding="utf8"))
     day = date.fromisoformat(raw["date"])
     stamp = day.isoformat()
-    if path.stem != stamp or not 1 <= len(raw["stories"]) <= 6:
+    if path.stem != stamp or not 1 <= len(raw["stories"]) <= 5:
         raise ValueError(f"Check date and story count in {path}")
     articles = []
     headlines = []
@@ -223,13 +224,15 @@ def case_page(c):
     )
 
 
-def tracker_pages(cases):
+def tracker_pages(cases, needs_render=None):
     pages = {}
     rows = []
     for slug, c in sorted(
         cases.items(), key=lambda pair: pair[1]["timeline"][-1]["date"], reverse=True
     ):
-        pages[f"breaches/{slug}.html"] = case_page(c)
+        path = f"breaches/{slug}.html"
+        if needs_render is None or needs_render(path, c):
+            pages[path] = case_page(c)
         stamp = c["timeline"][-1]["date"]
         name, country, sector, access, status, actor = [
             safe(c[k])
@@ -270,13 +273,47 @@ def tracker_pages(cases):
     return pages
 
 
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
 def build():
+    # Persist input and output fingerprints so even a fresh clone can skip reports.
+    manifest = ROOT / ".report-hashes.json"
+    old = json.loads(manifest.read_text(encoding="utf8")) if manifest.exists() else {}
+    shared = [
+        digest((ROOT / name).read_bytes())
+        for name in ("build.py", "style.css", "controls.js")
+    ]
+    state = {}
+
+    def needs_render(path, inputs):
+        key = digest(json.dumps([shared, inputs], sort_keys=True, default=str).encode())
+        dest = ROOT / path
+        if (
+            path in old
+            and old[path]["input"] == key
+            and dest.is_file()
+            and digest(dest.read_bytes()) == old[path]["output"]
+        ):
+            state[path] = old[path]
+            return False
+        state[path] = {"input": key}
+        return True
+
     cases = read_cases()
     days = [
         load(p, cases) for p in sorted((ROOT / "editions").glob("*.json"), reverse=True)
     ]
-    output = tracker_pages(cases)
+    output = tracker_pages(cases, needs_render)
     for i, d in enumerate(days):
+        neighbours = [
+            (days[j]["url"], days[j]["stamp"])
+            for j in (i - 1, i + 1)
+            if 0 <= j < len(days)
+        ]
+        if not needs_render(d["url"], [d, neighbours]):
+            continue
         home = "../../../index.html"
         body = f"""<nav><a href="{home}">← All editions</a><span>{d["meta"]}</span></nav>
 <time datetime="{d["stamp"]}">{d["label"]}</time>
@@ -288,9 +325,15 @@ def build():
         output[d["url"]] = page(d["label"], body + "</nav>", home)
     output["index.html"] = archive(days)
     for path, data in output.items():
+        if path in state:
+            state[path]["output"] = digest(data.encode())
+    output[manifest.name] = json.dumps(state, sort_keys=True, indent=2) + "\n"
+    for path, data in output.items():
         dest = ROOT / path
+        if dest.is_file() and dest.read_bytes() == data.encode():
+            continue
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(data, encoding="utf8")
+        dest.write_bytes(data.encode())
 
 
 if __name__ == "__main__":

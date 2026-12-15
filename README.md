@@ -8,12 +8,12 @@ the available evidence. Check current vendor guidance before acting.
 ## Publish an edition
 
 1. Add a UTF-8 file named editions/YYYY-MM-DD.json using the existing entries as examples.
-   Use a matching ISO date, an overview, a coverage note and one to six stories.
+   Use a matching ISO date, an overview, a coverage note and one to five stories including the lead.
    Each story needs a topic, title, paragraphs and sources with label and HTTPS URL.
    Use plain text. Only include material suitable for public distribution.
 2. Run `python3 build.py` from a clean checkout with Python 3.10 or newer.
    Review the homepage, new digest and navigation changes to the adjacent edition.
-3. Commit the new JSON and all changed generated HTML together. GitHub Pages serves
+3. Commit the new JSON, changed .report-hashes.json and changed HTML together. GitHub Pages serves
    the repository root from main. No external dependencies, analytics or tracking.
 
 The daily research task runs outside GitHub. An unavailable source or missed run
@@ -53,3 +53,18 @@ Run `python3 build.py` and `python3 -m unittest`. Review generated changes
 including breaches/index.html, individual breach reports and any digest
 links. Commit the changed data and generated pages together. The daily task
 checks public updates separately from this offline build.
+
+## Daily review and incremental builds
+
+Run `python3 reviews.py YYYY-MM-DD` with the UK date for the routine review list.
+Active cases are due daily and Contained cases on Mondays. Restored, Remediated,
+Impact assessed, Resolved, Historical and Closed cases have no scheduled review.
+Investigate credible new evidence from normal news monitoring immediately for
+any case. Keep ongoing investigations active even when service has returned.
+Do not infer closure from age or lack of coverage.
+
+The offline build uses `.report-hashes.json` to skip rendering unchanged
+reports across checkouts. It tracks shared code and assets, report inputs,
+cross-links, adjacent editions and output checksums. Commit the updated
+manifest with changes. Missing or altered reports are rebuilt. Indexes are
+computed each build and files are only written when their contents change.
