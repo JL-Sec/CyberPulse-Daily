@@ -251,15 +251,14 @@ def country_map(country):
     x, y = point
     return f"""<figure class="locator" data-x="{x}" data-y="{y}">
 <canvas hidden width="400" height="400" tabindex="0" role="img"
- aria-label="Globe centred on {safe(country)}. Drag or use arrow keys to rotate. Press Home to centre."
+ aria-label="Globe centred on {safe(country)}. Drag or use arrow keys to rotate. Tap or press Home to re-centre."
  data-borders="{safe(LINES["borders"])}" data-polar="{safe(LINES["polar"])}"></canvas>
 <svg viewBox="0 0 720 300" aria-hidden="true">
 <path fill="currentColor" fill-rule="evenodd" d="{WORLD["land"]}"/>
 <g transform="translate({x} {y})" fill="var(--mint)">
 <circle r="30" opacity=".18"/><circle r="21" fill="none" stroke="var(--mint)" stroke-width="2"/>
 <circle r="10" stroke="var(--bg)" stroke-width="4"/></g></svg>
-<figcaption>Report country <strong>{safe(country)}</strong></figcaption>
-<button class="centre" type="button" hidden>Re-centre globe</button></figure>"""
+<figcaption>Report country <strong>{safe(country)}</strong></figcaption></figure>"""
 
 
 def case_page(c):

@@ -3,7 +3,6 @@
   const figure = document.querySelector('.locator');
   const globe = figure.querySelector('canvas');
   const flat = figure.querySelector('svg');
-  const centre = figure.querySelector('.centre');
   const ctx = globe.getContext('2d');
   if (!ctx || typeof Path2D === 'undefined') return;
 
@@ -112,8 +111,6 @@
     idleTimer = setTimeout(() => {
       const origin = lon, start = performance.now();
       let last = start;
-      centre.disabled = false;
-      centre.textContent = 'Re-centre globe';
       function drift(now) {
         if (!visible || document.hidden || reducedMotion.matches || drag) return;
         if (now - last >= 60) {
@@ -153,12 +150,9 @@
     cancelAnimationFrame(animation);
     lon = a;
     lat = Math.max(-Math.PI/2, Math.min(Math.PI/2, b));
-    centre.disabled = lon === targetLon && lat === targetLat;
-    centre.textContent = centre.disabled ? 'Drag to rotate' : 'Re-centre globe';
     animation = requestAnimationFrame(draw);
   }
   function reset() { drag = null; position(targetLon, targetLat); scheduleIdle(); }
-  centre.onclick = reset;
   globe.onpointerdown = event => {
     if (!event.isPrimary || event.button !== 0) return;
     stopIdle();
@@ -175,6 +169,10 @@
   };
   globe.onpointermove = event => {
     if (drag?.id !== event.pointerId) return;
+    if (!drag.moved) {
+      if (Math.hypot(event.clientX - drag.x, event.clientY - drag.y) < 5) return;
+      drag.moved = true;
+    }
     const scale = Math.PI / globe.clientWidth;
     const dx = (drag.x - event.clientX) * scale;
     const dy = (event.clientY - drag.y) * scale;
@@ -190,6 +188,7 @@
   };
   globe.onpointerup = event => {
     if (drag?.id !== event.pointerId) return;
+    if (!drag.moved && event.timeStamp - drag.time < 450) return reset();
     const {vx, vy, time} = drag;
     drag = null;
     const pause = event.timeStamp - time;
@@ -200,8 +199,6 @@
     const decay = 360;
     const gain = Math.min(1, 0.008 / speed) * Math.exp(-pause / 65);
     const start = performance.now(), a = lon, b = lat;
-    centre.disabled = false;
-    centre.textContent = "Re-centre globe";
     function coast(now) {
       const remaining = Math.exp(-Math.max(0, now-start) / decay);
       const travel = gain * decay * (1 - remaining);
@@ -230,7 +227,7 @@
   };
   draw();
   flat.setAttribute('hidden', '');
-  globe.hidden = centre.hidden = false;
+  globe.hidden = false;
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(checkVisibility).observe(globe);
   } else {
