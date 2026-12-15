@@ -46,6 +46,27 @@ def badge(label):
     return f'<span class="badge {colour}">{safe(label)}</span>'
 
 
+SITE = "https://jl-sec.github.io/CyberPulse-Daily/"
+
+
+def share(path, title):
+    return f"""<a class="share" href="{SITE}{safe(path)}" data-title="{title}" aria-label="Share {title}">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2"/></svg>Share</a>"""
+
+
+def preview(path, title, description):
+    url = SITE + safe(path)
+    return f"""<link rel="canonical" href="{url}">
+<meta property="og:site_name" content="CyberPulse">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:image" content="{SITE}icons/pulse-512.png">
+<meta property="og:image:alt" content="CyberPulse">
+<meta name="twitter:card" content="summary">"""
+
+
 def load(path, cases):
     raw = json.loads(path.read_text(encoding="utf8"))
     day = date.fromisoformat(raw["date"])
@@ -53,6 +74,7 @@ def load(path, cases):
     if path.stem != stamp or not 1 <= len(raw["stories"]) <= 5:
         raise ValueError(f"Check date and story count in {path}")
     articles = []
+    stories = []
     headlines = []
     badges = []
     text = [raw["overview"]]
@@ -75,11 +97,23 @@ def load(path, cases):
             case["related"].append(
                 f'<a href="../digests/{stamp[:4]}/{stamp[5:7]}/{stamp}.html#story-{n}">{stamp} · {title}</a>'
             )
+        story_path = f"digests/{stamp[:4]}/{stamp[5:7]}/{stamp}-story-{n}.html"
+        button = share(story_path, title)
+        stories.append(
+            dict(
+                path=story_path,
+                title=title,
+                topic=topic,
+                body=body,
+                description=safe(story["paragraphs"][0]),
+                links=links,
+            )
+        )
         articles.append(
             f'<article id="story-{n}"><details class="story">'
-            f'<summary><h2><small>{n:02} &nbsp; / &nbsp; {topic}</small>{title}</h2>'
+            f"<summary><h2><small>{n:02} &nbsp; / &nbsp; {topic}</small>{title}</h2>"
             f'<span class="toggle" aria-hidden="true"></span></summary>'
-            f'{body}<div class="links">{links}</div></details></article>'
+            f'{body}<div class="links">{links}{button}</div></details></article>'
         )
     topics = list(dict.fromkeys(story["topic"] for story in raw["stories"]))
     title = safe(raw.get("archive_title", ", ".join(topics[:3])))
@@ -100,11 +134,12 @@ def load(path, cases):
         overview=safe(raw["overview"]),
         note=safe(raw["note"]),
         articles=articles,
+        stories=stories,
         search=" ".join([title, *headlines, safe(" ".join(text))]),
     )
 
 
-def page(title, body, home, tracker=False, briefing=False):
+def page(title, body, home, tracker=False, briefing=False, metadata=""):
     root = home.removesuffix("index.html")
     tabs = [
         (home, "Daily briefing"),
@@ -139,6 +174,7 @@ def page(title, body, home, tracker=False, briefing=False):
 <meta name="apple-mobile-web-app-title" content="CyberPulse">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
+{metadata}
 <meta name="referrer" content="no-referrer"><title>{title} · CyberPulse</title><style>{style}</style></head>
 <body><header><div><div class="masthead"><a class="brand" href="{home}"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
 <button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main">{menu}</nav></header>
@@ -186,6 +222,7 @@ def read_cases():
             or item["confidence"] not in ("Confirmed", "Reported", "Alleged", "Unknown")
         ):
             raise ValueError(f"Check incident {p}")
+        item["path"] = f"breaches/{p.stem}.html"
         item["related"] = []
         cases[p.stem] = item
     return cases
@@ -215,7 +252,7 @@ def country_map(country):
     return f"""<figure class="locator" data-x="{x}" data-y="{y}">
 <canvas hidden width="400" height="400" tabindex="0" role="img"
  aria-label="Globe centred on {safe(country)}. Drag or use arrow keys to rotate. Press Home to centre."
- data-borders="{safe(LINES['borders'])}" data-polar="{safe(LINES['polar'])}"></canvas>
+ data-borders="{safe(LINES["borders"])}" data-polar="{safe(LINES["polar"])}"></canvas>
 <svg viewBox="0 0 720 300" aria-hidden="true">
 <path fill="currentColor" fill-rule="evenodd" d="{WORLD["land"]}"/>
 <g transform="translate({x} {y})" fill="var(--mint)">
@@ -260,7 +297,7 @@ def case_page(c):
         name,
         f"""<a href="index.html">← All incidents</a>
 <section class="casehead"><div class="case-intro"><div><small>{country} &nbsp; / &nbsp; {sector}</small>
-<h1>{name}</h1><p>{safe(c["impact"])}</p></div>{country_map(c["country"])}</div>
+<div class="report-heading"><h1>{name}</h1>{share(c["path"], name + " · Breach Intelligence")}</div><p>{safe(c["impact"])}</p></div>{country_map(c["country"])}</div>
 <dl><div><dt>Last known status</dt><dd>{status} · {pretty(c["timeline"][-1]["date"])}</dd></div>
 <div><dt>Access or exposure</dt><dd>{access}</dd></div>
 <div><dt>Attribution</dt><dd>{actor}</dd></div></dl></section>
@@ -272,6 +309,11 @@ def case_page(c):
 <div class="links">{evidence}</div>{related}""",
         "../index.html",
         True,
+        metadata=preview(
+            c["path"],
+            name + " · Breach Intelligence",
+            "Updated " + pretty(c["timeline"][-1]["date"]) + " · " + safe(c["impact"]),
+        ),
     )
 
 
@@ -328,6 +370,24 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def story_page(day, story, number):
+    title = story["title"]
+    stamp = day["stamp"]
+    link = f"{stamp}.html#story-{number}"
+    body = f"""<nav><a href="{link}">← Full briefing</a>{share(story["path"], title)}</nav>
+<article><small>{story["topic"]} · <time datetime="{stamp}">{day["label"]}</time></small>
+<h1>{title}</h1>{story["body"]}<div class="links">{story["links"]}</div></article>
+<p class="note">{day["note"]}</p>"""
+    return page(
+        title,
+        body,
+        "../../../index.html",
+        metadata=preview(
+            story["path"], title, pretty(stamp) + " · " + story["description"]
+        ),
+    )
+
+
 def build():
     # Persist input and output fingerprints so even a fresh clone can skip reports.
     manifest = ROOT / ".report-hashes.json"
@@ -357,8 +417,13 @@ def build():
         load(p, cases) for p in sorted((ROOT / "editions").glob("*.json"), reverse=True)
     ]
     output = tracker_pages(cases, needs_render)
-    assets = [digest((ROOT / name).read_bytes()) for name in ("briefing.css", "briefing.js")]
+    assets = [
+        digest((ROOT / name).read_bytes()) for name in ("briefing.css", "briefing.js")
+    ]
     for i, d in enumerate(days):
+        for number, story in enumerate(d["stories"], 1):
+            if needs_render(story["path"], [story, d["label"], d["note"]]):
+                output[story["path"]] = story_page(d, story, number)
         neighbours = [
             (days[j]["url"], days[j]["stamp"])
             for j in (i - 1, i + 1)

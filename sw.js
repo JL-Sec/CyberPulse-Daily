@@ -9,7 +9,7 @@ function pageKey(url) {
   if (!url.startsWith(root)) return null;
   let path = url.slice(root.length).split(/[?#]/)[0];
   if (!path || path === 'breaches/') path += 'index.html';
-  return /^(index|breaches\/[a-z0-9-]+|digests\/\d{4}\/\d{2}\/\d{4}-\d\d-\d\d)\.html$/.test(path)
+  return /^(index|breaches\/[a-z0-9-]+|digests\/\d{4}\/\d{2}\/\d{4}-\d\d-\d\d(?:-story-[1-5])?)\.html$/.test(path)
     ? root + path : null;
 }
 

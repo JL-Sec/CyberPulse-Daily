@@ -112,3 +112,18 @@ Reduced motion skips the opening turn. Printing and browsers without canvas
 or JavaScript use the flat map. The globe uses an orthographic projection
 and embeds Natural Earth country boundaries and Antarctic outlines from
 `globe.json` at the same scale as `world.json`. No tiles are fetched.
+
+## Share a story or report
+
+Open a story and choose Share, or use Share by a breach report’s title.
+The device share sheet lists available apps. Browsers without native sharing
+offer WhatsApp, email and copy link. With JavaScript disabled, copy the
+Share link directly. CyberPulse does not send messages automatically.
+
+Every build creates individual story pages under
+`digests/YYYY/MM/YYYY-MM-DD-story-N.html`. Commit those pages with each
+edition. Preserve existing story order when correcting a published edition
+so shared links keep pointing to the same story. Each page includes its own
+Open Graph headline, dated description and CyberPulse icon. Report previews
+use the last timeline update. Preview appearance and caching vary by app.
+If the public site moves, update SITE in build.py and rebuild.

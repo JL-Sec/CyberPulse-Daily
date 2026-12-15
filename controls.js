@@ -130,3 +130,55 @@ if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'fi
              Date.now() - lastSeen > 10 * 60 * 1000) location.reload();
   });
 }
+
+// Only open a destination after the reader chooses it.
+function shareOptions(title, url) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'share-options';
+  dialog.setAttribute('aria-labelledby', 'share-heading');
+  dialog.innerHTML = `<form method="dialog"><h2 id="share-heading">Share</h2>
+    <button aria-label="Close share options">Close</button></form>
+    <p></p><div class="destinations"><a target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a>Email</a><button type="button">Copy link</button></div>
+    <input readonly aria-label="Public link"><div role="status"></div>`;
+  dialog.querySelector('p').textContent = title;
+  const [whatsapp, email] = dialog.querySelectorAll('a');
+  whatsapp.href = 'https://wa.me/?text=' + encodeURIComponent(title + '\n' + url);
+  email.href = 'mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(url);
+  const input = dialog.querySelector('input');
+  input.value = url;
+  input.onclick = () => input.select();
+  const status = dialog.querySelector('[role=status]');
+  dialog.querySelector('.destinations button').onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      status.textContent = 'Link copied';
+    } catch {
+      input.focus();
+      input.select();
+      status.textContent = 'Copy the selected link.';
+    }
+  };
+  dialog.onclose = () => dialog.remove();
+  document.body.append(dialog);
+  dialog.showModal();
+}
+
+for (const link of document.querySelectorAll('.share')) {
+  link.addEventListener('click', async event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const title = link.dataset.title;
+    const url = link.href;
+    if (navigator.share) {
+      try {
+        await navigator.share({title, text: title, url});
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    if (typeof HTMLDialogElement !== 'undefined') shareOptions(title, url);
+    else window.prompt('Copy this link', url);
+  });
+}

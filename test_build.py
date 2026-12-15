@@ -80,6 +80,26 @@ class Site(unittest.TestCase):
                 self.assertIn("prefers-reduced-motion", report)
                 self.assertIn(build.GLOBE_JS, report)
 
+    def test_public_share_targets(self):
+        cases = build.read_cases()
+        for path in (build.ROOT / "editions").glob("*.json"):
+            day = build.load(path, cases)
+            for number, story in enumerate(day["stories"], 1):
+                url = build.SITE + story["path"]
+                html = (build.ROOT / story["path"]).read_text(encoding="utf8")
+                self.assertIn(
+                    f'class="share" href="{url}"', day["articles"][number - 1]
+                )
+                self.assertIn(f'property="og:url" content="{url}"', html)
+                self.assertIn(f'property="og:title" content="{story["title"]}"', html)
+                self.assertIn(story["body"], html)
+                self.assertIn(f'.html#story-{number}"', html)
+        for case in cases.values():
+            url = build.SITE + case["path"]
+            html = (build.ROOT / case["path"]).read_text(encoding="utf8")
+            self.assertIn(f'class="share" href="{url}"', html)
+            self.assertIn(f'property="og:url" content="{url}"', html)
+
     def test_links(self):
         pages = {p: Links(p) for p in build.ROOT.rglob("*.html")}
         self.assertIn(build.ROOT / "breaches/index.html", pages)

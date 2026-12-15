@@ -156,3 +156,16 @@ dd{margin:3px 0 0;font-weight:600}
   .light .locator{background:linear-gradient(#f6fbff,#fff)}
   .light .locator canvas{box-shadow:0 4px 14px #21476424,0 0 0 1px #668da5}
 }
+
+.report-heading,.share-options form,.destinations{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.share,.destinations a,.destinations button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:9px;color:var(--mint);font:600 14px system-ui,sans-serif;text-decoration:none;padding:8px 13px}
+.share:hover,.destinations a:hover{border-color:var(--mint)}
+.share svg{margin-right:7px}
+.story .share{margin-left:auto}
+.share-options{width:min(92%,430px);padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);overflow-wrap:anywhere}
+.share-options::backdrop{background:#030a16a8}
+.share-options h2{margin:0}
+.share-options input{margin:18px 0 0;width:100%;font-size:16px;background:var(--bg)}
+.share-options [role=status]{color:var(--mint);font-size:14px;margin-top:8px}
+.destinations>*{flex:auto}
+@media print{.share,.share-options{display:none!important}}
