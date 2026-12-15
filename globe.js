@@ -99,16 +99,12 @@
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let animation, drag;
-  const pauseButton = document.createElement('button');
-  pauseButton.type = 'button';
-  pauseButton.className = 'idle-motion';
-  pauseButton.textContent = 'Pause motion';
-  let paused = false, visible = false, idleTimer;
+  let visible = false, idleTimer;
 
   // Sweep a small arc so the report country stays in view after centring.
   function scheduleIdle() {
     clearTimeout(idleTimer);
-    if (!visible || document.hidden || reducedMotion.matches || paused || drag) return;
+    if (!visible || document.hidden || reducedMotion.matches || drag) return;
     idleTimer = setTimeout(() => {
       const origin = lon, start = performance.now();
       centre.disabled = false;
@@ -123,13 +119,7 @@
     }, 4000);
   }
 
-  pauseButton.onclick = () => {
-    paused = !paused;
-    pauseButton.textContent = paused ? 'Resume motion' : 'Pause motion';
-    scheduleIdle();
-  };
   function motionPreference() {
-    pauseButton.hidden = reducedMotion.matches;
     if (reducedMotion.matches) position(lon, lat);
     scheduleIdle();
   }
@@ -219,8 +209,6 @@
   flat.setAttribute('hidden', '');
   globe.hidden = centre.hidden = false;
   if ('IntersectionObserver' in window) {
-    figure.append(pauseButton);
-    pauseButton.hidden = reducedMotion.matches;
     new IntersectionObserver(entries => {
       visible = entries[entries.length - 1].isIntersecting;
       scheduleIdle();

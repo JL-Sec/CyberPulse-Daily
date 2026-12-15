@@ -127,23 +127,25 @@ dd{margin:3px 0 0;font-weight:600}
   #archive:target h2{color:var(--mint)}
 }
 
-.case-intro{display:flex;align-items:center;gap:24px}
-.case-intro>div{flex:1;min-width:0}
-.locator{margin:0;width:32%;padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+.case-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;column-gap:24px}
+.case-intro>small{align-self:end}
+.case-intro>p{margin:4px 0 12px}
+.locator{grid-column:2;grid-row:1/4;align-self:center;margin:0;width:clamp(235px,27vw,290px)}
 .locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
 .light .locator svg{color:#7396ad}
 .locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
 .locator strong{color:var(--mint)}
 @media(max-width:700px){
-  .case-intro{display:block}
-  .locator{width:100%;padding:12px}
+  .case-intro{display:flow-root}
+  .locator{float:right;width:clamp(106px,34vw,150px);margin:10px 0 0 14px}
+  .locator figcaption{display:none}
   .locator svg{max-width:290px;margin:auto}
 }
 
 @media screen {
   .light header,.light .tabs{background:var(--panel)}
   .light header{box-shadow:0 2px 8px #14334a08}
-  .light .hero,.light aside,.light dl,.light .locator{box-shadow:0 4px 14px #14334a0a}
+  .light .hero,.light aside,.light dl{box-shadow:0 4px 14px #14334a0a}
   .light .hero{--radar-line:#00796d20;--radar-fill:#00796d12}
   .light .cta a{color:#fff}
   .light .cta a:hover{filter:none;background:#005c55}
@@ -153,7 +155,6 @@ dd{margin:3px 0 0;font-weight:600}
   .light .badge{background:color-mix(in srgb,var(--tone) 8%,white);border-color:color-mix(in srgb,var(--tone) 23%,white)}
   .light .story .toggle{background:#e0f4ef;border-color:#8dc9bf}
   .light .story[open] .toggle,.light .story summary:hover .toggle{background:var(--mint);color:white}
-  .light .locator{background:linear-gradient(#f6fbff,#fff)}
   .light .locator canvas{box-shadow:0 4px 14px #21476424,0 0 0 1px #668da5}
 }
 
