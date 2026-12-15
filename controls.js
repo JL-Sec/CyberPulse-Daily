@@ -28,3 +28,14 @@ if (search) {
     status.textContent = term ? matches + ' matching edition' + (matches === 1 ? '' : 's') : initial;
   };
 }
+const edition = document.querySelector('.edition-date time');
+if (edition) {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).formatToParts(new Date());
+  const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  if (edition.dateTime === [uk.year, uk.month, uk.day].join('-')) {
+    document.getElementById('edition-heading').textContent = 'Today’s briefing';
+    document.querySelector('.cta a').textContent = 'Read today’s briefing →';
+  }
+}

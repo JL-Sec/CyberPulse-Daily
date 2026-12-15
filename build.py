@@ -37,9 +37,11 @@ def load(path):
     if path.stem != stamp or not 1 <= len(raw["stories"]) <= 6:
         raise ValueError(f"Check date and story count in {path}")
     articles = []
+    headlines = []
     text = [raw["overview"]]
     for n, story in enumerate(raw["stories"], 1):
         title = safe(story["title"])
+        headlines.append(safe(story.get("short_title", story["title"])))
         topic = safe(story["topic"])
         if not story["paragraphs"] or not story["sources"]:
             raise ValueError(f"Missing text or sources in {path}")
@@ -48,9 +50,10 @@ def load(path):
         links = " ".join(source(s) for s in story["sources"])
         level = 1 if n == 1 else 2
         articles.append(
-            f'<article><small>{n:02} &nbsp; / &nbsp; {topic}</small><h{level}>{title}</h{level}>{body}<div class="links">{links}</div></article>'
+            f'<article id="story-{n}"><small>{n:02} &nbsp; / &nbsp; {topic}</small><h{level}>{title}</h{level}>{body}<div class="links">{links}</div></article>'
         )
-    title = safe(raw["stories"][0]["title"])
+    topics = list(dict.fromkeys(story["topic"] for story in raw["stories"]))
+    title = safe(raw.get("archive_title", ", ".join(topics[:3])))
     minutes = math.ceil(len(" ".join(text).split()) / 210)
     count = len(articles)
     meta = f"{count} {'story' if count == 1 else 'stories'} &nbsp; · &nbsp; {minutes} min read"
@@ -58,6 +61,7 @@ def load(path):
         day=day,
         stamp=stamp,
         title=title,
+        headlines=headlines,
         meta=meta,
         count=count,
         month=day.strftime("%B %Y"),
@@ -66,7 +70,7 @@ def load(path):
         overview=safe(raw["overview"]),
         note=safe(raw["note"]),
         articles=articles,
-        search=safe(" ".join(text)),
+        search=" ".join([title, *headlines, safe(" ".join(text))]),
     )
 
 
@@ -76,7 +80,7 @@ def page(title, body, home):
     return f"""<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>{title} · CyberPulse</title><style>{style}</style></head>
-<body><header><div><a class="brand" href="{home}"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a>
+<body><header><div><div class="masthead"><a class="brand" href="{home}"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
 <button hidden id="theme">Light mode</button></div></header>
 <main>{body}</main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>{script}</script></body></html>"""
@@ -84,10 +88,16 @@ def page(title, body, home):
 
 def archive(days):
     latest = days[0]
-    body = f"""<section class="hero"><small>Latest briefing &nbsp; / &nbsp; {latest["label"]}</small>
-<h1>{latest["title"]}</h1><p>{latest["overview"]}</p>
-<div class="cta"><a href="{latest["url"]}">Read briefing &nbsp; →</a><span>{latest["meta"]}</span></div></section>
-<div class="bar"><h2>Edition archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
+    links = "".join(
+        f'<li><a href="{latest["url"]}#story-{number}">{headline}</a></li>'
+        for number, headline in enumerate(latest["headlines"], 1)
+    )
+    body = f"""<h1 class="edition-date"><time datetime="{latest["stamp"]}">{latest["day"]:%A, %d %B %Y}</time></h1>
+<section class="hero" aria-labelledby="edition-heading">
+<div class="edition-top"><h2 id="edition-heading">Latest briefing</h2><span>{latest["meta"]}</span></div>
+<ol>{links}</ol>
+<div class="cta"><a href="{latest["url"]}">Read briefing &nbsp; →</a></div></section>
+<div class="bar"><h2>Intelligence archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
 <p id="status" role="status">{len(days)} editions · {sum(d["count"] for d in days)} stories</p>"""
     month = None
     for d in days:
@@ -98,7 +108,7 @@ def archive(days):
             body += f'<section class="month"><h3>{month}</h3>'
         body += f"""<a class="row" href="{d["url"]}" data-text="{d["stamp"]} {d["label"]} {d["search"]}">
 <time datetime="{d["stamp"]}">{d["day"]:%d %b}</time><div>{d["title"]}<sub>{d["meta"]}</sub></div><span>↗</span></a>"""
-    return page("Daily briefings", body + "</section>", "index.html")
+    return page("Daily Cyber Intelligence", body + "</section>", "index.html")
 
 
 def build():

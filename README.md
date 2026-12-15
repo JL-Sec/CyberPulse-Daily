@@ -20,3 +20,10 @@ The daily research task runs outside GitHub. An unavailable source or missed run
 does not remove prior editions. To correct an edition, edit its JSON and rebuild.
 Search and theme switching use optional inline JavaScript. All editions are
 readable offline with JavaScript disabled.
+
+For the archive, include an `archive_title` on the edition (two or three key
+subjects such as "Kerberos, Node.js & WordPress") and a compact `short_title`
+on each story. The homepage uses these for the archive row and clickable
+contents. Keep the full `title` for the report. Older entries without these
+fields fall back to topics and full headlines. The latest edition is labelled
+“Today’s briefing” only when its date matches the current London date.
