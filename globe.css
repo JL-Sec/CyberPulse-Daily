@@ -1,10 +1,10 @@
 
-.locator canvas{display:block;width:min(100%,196px);height:auto;margin:4px auto 12px;cursor:grab;touch-action:none;border-radius:50%;box-shadow:0 0 18px #31cec933,0 0 0 1px #5eead455}
+.locator canvas{display:block;width:min(85%,166.6px);height:auto;margin:4px auto 12px;cursor:grab;touch-action:none;border-radius:50%;box-shadow:0 0 18px #31cec933,0 0 0 1px #5eead455}
 .locator canvas:active{cursor:grabbing}
 .locator .centre{display:block;margin:6px auto 0;background:none;color:var(--mint);border:0;padding:6px 10px;font-size:13px}
 .locator .centre:disabled{color:var(--sub);cursor:default}
 .locator .centre:disabled:hover{outline:0}
-@media(max-width:700px){.locator canvas{width:166px}}
+@media(max-width:700px){.locator canvas{width:min(100%,141.1px)}}
 @media print{
   .locator canvas,.locator .centre{display:none}
   .locator svg[hidden]{display:block!important}

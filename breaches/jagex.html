@@ -149,12 +149,12 @@ dd{margin:3px 0 0;font-weight:600}
   .locator svg{max-width:290px;margin:auto}
 }
 
-.locator canvas{display:block;width:min(100%,196px);height:auto;margin:4px auto 12px;cursor:grab;touch-action:none;border-radius:50%;box-shadow:0 0 18px #31cec933,0 0 0 1px #5eead455}
+.locator canvas{display:block;width:min(85%,166.6px);height:auto;margin:4px auto 12px;cursor:grab;touch-action:none;border-radius:50%;box-shadow:0 0 18px #31cec933,0 0 0 1px #5eead455}
 .locator canvas:active{cursor:grabbing}
 .locator .centre{display:block;margin:6px auto 0;background:none;color:var(--mint);border:0;padding:6px 10px;font-size:13px}
 .locator .centre:disabled{color:var(--sub);cursor:default}
 .locator .centre:disabled:hover{outline:0}
-@media(max-width:700px){.locator canvas{width:166px}}
+@media(max-width:700px){.locator canvas{width:min(100%,141.1px)}}
 @media print{
   .locator canvas,.locator .centre{display:none}
   .locator svg[hidden]{display:block!important}
@@ -402,6 +402,7 @@ if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'fi
     ctx.restore();
   }
 
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let animation, drag;
   function position(a,b) {
     cancelAnimationFrame(animation);
@@ -411,18 +412,59 @@ if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'fi
     centre.textContent = centre.disabled ? 'Drag to rotate' : 'Re-centre globe';
     animation = requestAnimationFrame(draw);
   }
-  function reset() { position(targetLon, targetLat); }
+  function reset() { drag = null; position(targetLon, targetLat); }
   centre.onclick = reset;
   globe.onpointerdown = event => {
     if (!event.isPrimary || event.button !== 0) return;
     globe.setPointerCapture(event.pointerId);
-    drag = {x:event.clientX, y:event.clientY, lon, lat};
+    position(lon, lat); // A touch brakes any ongoing rotation.
+    drag = {id:event.pointerId, x:event.clientX, y:event.clientY,
+            time:event.timeStamp, vx:0, vy:0};
   };
-  globe.onlostpointercapture = () => { drag = null; };
+  globe.onlostpointercapture = globe.onpointercancel = event => {
+    if (drag?.id === event.pointerId) drag = null;
+  };
   globe.onpointermove = event => {
-    if (!drag || !event.isPrimary) return;
+    if (drag?.id !== event.pointerId) return;
     const scale = Math.PI / globe.clientWidth;
-    position(drag.lon - (event.clientX-drag.x)*scale, drag.lat + (event.clientY-drag.y)*scale);
+    const dx = (drag.x - event.clientX) * scale;
+    const dy = (event.clientY - drag.y) * scale;
+    const dt = Math.max(1, event.timeStamp - drag.time);
+    // Smooth the last few pointer samples, in radians per millisecond.
+    const weight = 1 - Math.exp(-dt / 40);
+    drag.vx += weight * (dx / dt - drag.vx);
+    drag.vy += weight * (dy / dt - drag.vy);
+    drag.x = event.clientX;
+    drag.y = event.clientY;
+    drag.time = event.timeStamp;
+    position(lon + dx, lat + dy);
+  };
+  globe.onpointerup = event => {
+    if (drag?.id !== event.pointerId) return;
+    const {vx, vy, time} = drag;
+    drag = null;
+    const pause = event.timeStamp - time;
+    const speed = Math.hypot(vx, vy);
+    if (reducedMotion.matches || pause > 100 || speed < 0.001) return;
+
+    // Integrate exponential drag from release so frame rate cannot change travel.
+    const decay = 360;
+    const gain = Math.min(1, 0.008 / speed) * Math.exp(-pause / 65);
+    const start = performance.now(), a = lon, b = lat;
+    centre.disabled = false;
+    centre.textContent = "Re-centre globe";
+    function coast(now) {
+      const remaining = Math.exp(-Math.max(0, now-start) / decay);
+      const travel = gain * decay * (1 - remaining);
+      lon = a + vx * travel;
+      lat = Math.max(-Math.PI/2, Math.min(Math.PI/2, b + vy * travel));
+      draw();
+      if (!reducedMotion.matches && speed * gain * remaining > 0.00008) {
+        animation = requestAnimationFrame(coast);
+      }
+    }
+    cancelAnimationFrame(animation);
+    animation = requestAnimationFrame(coast);
   };
   globe.onkeydown = event => {
     const step = 10*rad;
@@ -440,7 +482,7 @@ if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'fi
   flat.setAttribute('hidden', '');
   globe.hidden = centre.hidden = false;
   reset();
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (!reducedMotion.matches) {
     const start = performance.now();
     function enter(now) {
       if (drag) { position(lon,lat); return; }
