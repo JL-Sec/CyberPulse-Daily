@@ -1,0 +1,138 @@
+
+(() => {
+  const figure = document.querySelector('.locator');
+  const globe = figure.querySelector('canvas');
+  const flat = figure.querySelector('svg');
+  const centre = figure.querySelector('.centre');
+  const ctx = globe.getContext('2d');
+  if (!ctx || typeof Path2D === 'undefined') return;
+
+  // Paint the existing equirectangular map once, at two pixels per map unit.
+  const texture = document.createElement('canvas');
+  texture.width = 1440;
+  texture.height = 720;
+  const map = texture.getContext('2d');
+  if (!map) return;
+  map.scale(2, 2);
+  map.fillStyle = '#102842';
+  map.fillRect(0, 0, 720, 360);
+  const land = new Path2D(flat.querySelector('path').getAttribute('d') + globe.dataset.polar);
+  map.fillStyle = '#436888';
+  map.fill(land, 'evenodd');
+  map.strokeStyle = '#78a2b8';
+  map.lineWidth = 0.6;
+  map.stroke(land);
+  map.strokeStyle = '#243f5e';
+  map.lineWidth = 0.85;
+  map.stroke(new Path2D(globe.dataset.borders));
+  map.strokeStyle = '#b4e5f332';
+  map.lineWidth = 0.65;
+  for (let i = 0; i < 720; i += 30) {
+    map.moveTo(i, 0); map.lineTo(i, 360);
+    if (i < 360) { map.moveTo(0, i); map.lineTo(720, i); }
+  }
+  map.stroke();
+  const pixels = map.getImageData(0, 0, 1440, 720).data;
+  const rad = Math.PI / 180;
+  const targetLon = (Number(figure.dataset.x) / 2 - 180) * rad;
+  const targetLat = (90 - Number(figure.dataset.y) / 2) * rad;
+  let lon = targetLon, lat = targetLat;
+  const r = globe.width / 2;
+  const frame = ctx.createImageData(2 * r, 2 * r);
+
+  function draw() {
+    const s = Math.sin(lat), c = Math.cos(lat);
+    const out = frame.data;
+    // Inverse orthographic projection of each visible pixel onto the sphere.
+    for (let j = 0; j < 2 * r; j++) {
+      const y = 1 - (j + 0.5) / r;
+      for (let i = 0; i < 2 * r; i++) {
+        const x = (i + 0.5) / r - 1;
+        const depth = 1 - x*x - y*y;
+        if (depth < 0) continue;
+        const z = Math.sqrt(depth);
+        const u = ((lon + Math.atan2(x, z*c - y*s)) / rad + 180) * 4;
+        const v = (90 - Math.asin(y*c + z*s) / rad) * 4;
+        const src = 4 * (Math.min(719, Math.floor(v)) * 1440 + (Math.floor(u) % 1440 + 1440) % 1440);
+        const dst = 4 * (j * 2*r + i);
+        const light = 0.48 + 0.72 * Math.max(0, 0.86*z + 0.36*y - 0.36*x);
+        const rim = (1-z)**4;
+        out[dst] = pixels[src]*light + rim*44;
+        out[dst+1] = pixels[src+1]*light + rim*150;
+        out[dst+2] = pixels[src+2]*light + rim*165;
+        out[dst+3] = 255;
+      }
+    }
+    ctx.putImageData(frame, 0, 0);
+    const delta = targetLon - lon;
+    const north = Math.sin(targetLat), forward = Math.cos(targetLat)*Math.cos(delta);
+    const facing = north*s + forward*c;
+    if (facing <= 0) return;
+    const x = r*(1 + Math.cos(targetLat)*Math.sin(delta));
+    const y = r*(1 - north*c + forward*s);
+    ctx.save();
+    ctx.globalAlpha = Math.min(1, facing*8);
+    ctx.shadowColor = '#30ffe0';
+    ctx.shadowBlur = 16;
+    ctx.strokeStyle = '#61ffe1';
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(x,y,22,0,2*Math.PI); ctx.stroke();
+    ctx.fillStyle = '#61ffe1';
+    ctx.beginPath(); ctx.arc(x,y,10,0,2*Math.PI); ctx.fill();
+    ctx.strokeStyle = '#092439';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  let animation, drag;
+  function position(a,b) {
+    cancelAnimationFrame(animation);
+    lon = a;
+    lat = Math.max(-Math.PI/2, Math.min(Math.PI/2, b));
+    centre.disabled = lon === targetLon && lat === targetLat;
+    centre.textContent = centre.disabled ? 'Drag to rotate' : 'Re-centre globe';
+    animation = requestAnimationFrame(draw);
+  }
+  function reset() { position(targetLon, targetLat); }
+  centre.onclick = reset;
+  globe.onpointerdown = event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    globe.setPointerCapture(event.pointerId);
+    drag = {x:event.clientX, y:event.clientY, lon, lat};
+  };
+  globe.onlostpointercapture = () => { drag = null; };
+  globe.onpointermove = event => {
+    if (!drag || !event.isPrimary) return;
+    const scale = Math.PI / globe.clientWidth;
+    position(drag.lon - (event.clientX-drag.x)*scale, drag.lat + (event.clientY-drag.y)*scale);
+  };
+  globe.onkeydown = event => {
+    const step = 10*rad;
+    switch (event.key) {
+      case 'ArrowLeft': position(lon-step,lat); break;
+      case 'ArrowRight': position(lon+step,lat); break;
+      case 'ArrowUp': position(lon,lat+step); break;
+      case 'ArrowDown': position(lon,lat-step); break;
+      case 'Home': reset(); break;
+      default: return;
+    }
+    event.preventDefault();
+  };
+  draw();
+  flat.setAttribute('hidden', '');
+  globe.hidden = centre.hidden = false;
+  reset();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const start = performance.now();
+    function enter(now) {
+      if (drag) { position(lon,lat); return; }
+      const remaining = Math.max(0,1-(now-start)/760);
+      lon = targetLon - remaining**3 * 0.65;
+      draw();
+      if (remaining) animation = requestAnimationFrame(enter);
+    }
+    cancelAnimationFrame(animation);
+    animation = requestAnimationFrame(enter);
+  }
+})();

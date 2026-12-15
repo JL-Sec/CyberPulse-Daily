@@ -105,3 +105,10 @@ fall back to the text label. No geolocation, external map service or API key
 is required. The simplified outlines and approximate label points are derived
 from [Natural Earth](https://www.naturalearthdata.com/) public-domain 1:110m
 land and admin-0 data. Coordinates are two units per degree from 180°W, 90°N.
+
+Each mapped report includes an interactive globe. Drag it or use the arrow
+keys, then select Re-centre globe or press Home to return to the country.
+Reduced motion skips the opening turn. Printing and browsers without canvas
+or JavaScript use the flat map. The globe uses an orthographic projection
+and embeds Natural Earth country boundaries and Antarctic outlines from
+`globe.json` at the same scale as `world.json`. No tiles are fetched.

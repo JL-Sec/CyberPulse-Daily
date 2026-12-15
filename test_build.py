@@ -68,6 +68,18 @@ class Site(unittest.TestCase):
         ):
             self.assertIn(f"<strong>{country}</strong>", build.country_map(country))
 
+    def test_globes(self):
+        cases = build.read_cases()
+        pages = build.tracker_pages(cases)
+        self.assertNotIn("<canvas", pages["breaches/index.html"])
+        for slug, case in cases.items():
+            report = pages[f"breaches/{slug}.html"]
+            if case["country"] in build.WORLD["points"]:
+                self.assertIn("<canvas hidden", report)
+                self.assertIn('viewBox="0 0 720 300"', report)
+                self.assertIn("prefers-reduced-motion", report)
+                self.assertIn(build.GLOBE_JS, report)
+
     def test_links(self):
         pages = {p: Links(p) for p in build.ROOT.rglob("*.html")}
         self.assertIn(build.ROOT / "breaches/index.html", pages)
