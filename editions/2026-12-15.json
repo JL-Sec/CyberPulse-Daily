@@ -4,10 +4,9 @@
   "stories": [
     {
       "topic": "Identity",
-      "title": "MIT Kerberos records highlight risks to authentication services",
+      "title": "Two MIT Kerberos flaws could disrupt sign-ins",
       "paragraphs": [
-        "Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins.",
-        "First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory."
+        "Two of the five MIT Kerberos flaws published on 15 December could interrupt the service that handles sign-ins. The disclosures concern MIT krb5 and do not establish whether Microsoft Active Directory is affected."
       ],
       "sources": [
         {
@@ -30,7 +29,7 @@
       "topic": "Application infrastructure",
       "title": "SQL Server driver flaw can interrupt Node.js applications",
       "paragraphs": [
-        "The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation."
+        "The Node.js SQL Server driver tedious could cause applications to freeze or crash when connected to a malicious or impersonated server. The project published a high-severity advisory on 14 December."
       ],
       "sources": [
         {
@@ -45,7 +44,7 @@
       "topic": "Web security",
       "title": "WordPress UserPro disclosure raises account privilege concerns",
       "paragraphs": [
-        "CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts."
+        "A flaw in social sign-in could give users more permissions than intended on WordPress sites running UserPro through version 5.1.17. The vulnerability is tracked as CVE-2026-120523."
       ],
       "sources": [
         {
@@ -58,9 +57,9 @@
     },
     {
       "topic": "Industrial security",
-      "title": "Mitsubishi Electric GX Works3 project files need access review",
+      "title": "Authentication flaw affects Mitsubishi Electric GX Works3",
       "paragraphs": [
-        "CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance."
+        "A local authentication weakness in Mitsubishi Electric’s GX Works3 engineering software could affect sensitive industrial control projects. The disclosure identifies the flaw as CVE-2026-128787."
       ],
       "sources": [
         {

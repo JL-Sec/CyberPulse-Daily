@@ -6,8 +6,7 @@
       "topic": "Web security",
       "title": "Vite flaw exploited before its CVE was published",
       "paragraphs": [
-        "SecurityWeek reports that CVE-2026-140097 can allow remote code execution without authentication. CISA added it to its Known Exploited Vulnerabilities catalogue on 11 December. Today’s report adds context about when exploitation began.",
-        "First check — Ask application teams which Vite versions they run, including on shared development systems. Check the vendor’s affected versions and mitigation guidance before closing the issue."
+        "SecurityWeek reports that attackers exploited a Vite flaw before its CVE record was published. The flaw allows remote code execution without authentication. CISA added CVE-2026-140097 to its Known Exploited Vulnerabilities catalogue on 11 December."
       ],
       "sources": [
         {
@@ -26,7 +25,7 @@
       "topic": "Enterprise infrastructure",
       "title": "Windows Server 2016 approaches its support deadline",
       "paragraphs": [
-        "Microsoft has reminded administrators that standard security updates end in January 2027, according to BleepingComputer. For each remaining server, record the application owner, migration date and any verified extended update coverage. Prioritise business-critical systems with no funded plan."
+        "Microsoft has reminded customers that standard security updates for Windows Server 2016 end in January 2027, according to BleepingComputer."
       ],
       "sources": [
         {

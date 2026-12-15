@@ -12,7 +12,10 @@ the available evidence. Check current vendor guidance before acting.
    Write the 60-second overview as a short news roundup in two to four sentences.
    Lead with the most significant development, who was affected and the impact.
    Distinguish reported claims from confirmed events and disclosure dates from
-   incident dates. Keep remediation and checks in the individual stories.
+   incident dates. Keep vulnerability and support stories to a short news paragraph.
+   Cover affected products, impact and credible evidence of exploitation.
+   Omit routine checks, remediation instructions and administrator task lists.
+   Link to the advisory for technical guidance.
    Describe actual source gaps separately in the edition’s coverage note.
    Each story needs a topic, title, paragraphs and sources with label and HTTPS URL.
    Use plain text. Only include material suitable for public distribution.
