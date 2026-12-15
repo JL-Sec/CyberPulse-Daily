@@ -9,3 +9,5 @@
   .locator canvas,.locator .centre{display:none}
   .locator svg[hidden]{display:block!important}
 }
+.locator .zoom-hint{display:block;text-align:center;font:12px/1.4 system-ui,sans-serif;color:var(--sub);text-transform:none;letter-spacing:normal}
+@media print{.locator .zoom-hint{display:none}}

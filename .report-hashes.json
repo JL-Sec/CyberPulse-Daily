@@ -1,47 +1,47 @@
 {
   "breaches/1password.html": {
-    "input": "c0edc1cdf0e6189fccb72d65843aa7e956c9a16baf9339329b3e131b0b6f16d9",
-    "output": "7fc037fdce840fa6ca0e555dab66a27f1635bdf402a8602bb20c79546b912cdf"
+    "input": "f45289cb819d9e90616a2bf42995e73d1888094423f25bff7f6fa16ff5f9ac7a",
+    "output": "11d36b91778228c5fa37e37fa9a6c62b8c4b15ba9d1175db133bec37b40c188e"
   },
   "breaches/australia-post.html": {
-    "input": "64471200aaa509e81aa4c136a235635a953735982a6f3f0e7ec29bf70028fae1",
-    "output": "fe40a5c0f56b615c3377aab8aa07e83c7ed94d4e40d27b2708d9f671af01d880"
+    "input": "f846e2665d9f6f0c6df94d95d59bb1f26fa5605a4ce9e55cfe8ae3c65df1cf51",
+    "output": "08c97baca8bd28640f942de8c0bb448b3fcf907a4eda04dfe86c08f5e60e907c"
   },
   "breaches/barnes-noble.html": {
-    "input": "eb6903e94f91bb7d437e5f683759f94334b2ca549857049dc8ca7bf65507bd69",
-    "output": "11b6d9d3abf1c30ab077aa6e1561a9b2d3330575563fd5ab6a96f15aec66d5f1"
+    "input": "cf6e786be6dfbfbf7cabd22e9889f20f65225d1be032419ec6968316d513ab91",
+    "output": "2a573e0ca26370a28b12f4073137ce64556d21f4e811c91574cb9b8e8f8849e8"
   },
   "breaches/deloitte-us.html": {
-    "input": "a7d21d35badf58e577bac562239f2f4636ef8c81855c9680c48f090b20431351",
-    "output": "41a6bb47d42ef0ee35dc03371a30a4f2f3e19770c58bae1a1c0c244cc00a4fce"
+    "input": "55859fd136b8e335f627d71ec827882a82a3a9451e45ddc08873bcc0aa31cfe9",
+    "output": "34bdbdcff310c4c6fd54fe38e91ea306bc95e9dbdff28803488eeaae5ffd22fe"
   },
   "breaches/jagex.html": {
-    "input": "f2b362e2829691bf3960525c19021cde362d5e76193f174b0ea4d51959a80d6c",
-    "output": "b77c8636171f0041006630297790d140404d6febc2a223407d1b59b04247930f"
+    "input": "5e51fa8ce3465ac26d8f8a419cb07412275f6b28c8fb7d94c370019db779489a",
+    "output": "a40d119aed75a786e52fa9c9cd4975cb280fc351fef2ce0ee5e1c1624956455e"
   },
   "breaches/nestle.html": {
-    "input": "2e31a9b8a0d32f3f4e9c33153d0aa2a913033c23ebf242b3b64953affab0e8d6",
-    "output": "0ccd0d4f1e3c3488380212f15188770cbebc5c0268550f1a701aaff20e7c52d4"
+    "input": "aa499888e4815f45efeb04f7ab4d47e802e01351cd7f3e2d281f876e4de03735",
+    "output": "dd3dee763ea7f345602286551a14e6c88b86178147c03a03f7c3c3a8c5889cdf"
   },
   "breaches/rotterdam.html": {
-    "input": "af6ce8cf9717db82885e6e7d0bac3b3b71583f13c9b21ad4f55614b34276ff0a",
-    "output": "30cc52aff3d17f9d147d8a4d6338713f058719277582817f5c55e6e0422f6103"
+    "input": "2e4e74cfb51da10f7d4b1806975464a60997693452d4e4befc5be5aa77bc3fdb",
+    "output": "79db1532c84a3a1c0299511c05e6764f14d6dab43d41c4faef6369fa5147c5bb"
   },
   "breaches/ryanair.html": {
-    "input": "4113ef9fd0fb5cfe92055e930e5df7e7738cc404f48b6c325d3382b445412313",
-    "output": "65facd13b19d1c6dc15a58a6516a2446676a81de4beb785e4ba87ea7c7d70f5c"
+    "input": "cf8526f2b5cc138136d484640710fbcd48a681c58ddd475c569fa1e61350fae7",
+    "output": "4278118204d2924e78030ac587076c684bf3751b25812b782f9d8b7ffe9c2af9"
   },
   "breaches/trend-micro.html": {
-    "input": "bd8ae910a8b6dc27928d698e50baf71c454385388edc42d31aaf1c55bce896c8",
-    "output": "072fdf782dc7a1e527caa07cc4995c7fefbb83e42d950bf2a88cceec20f82959"
+    "input": "118c89fa083364c5f9cd119f55ed7454f33908619ddd66bca249ca6f56473bda",
+    "output": "1ca7cd07bdbe9e25f8d5e0e28c70b62ffd7bf125ac5724cb646854a86c98094b"
   },
   "breaches/turnitin.html": {
-    "input": "b92d8a0b7778935c42169dc949734de5bcb723dfd3234da6069516b49b00267a",
-    "output": "708a1bea3dfe3495c4d86330f34e158eb24bcae8f2a63d6f8b4d4582be082c1f"
+    "input": "fcbea720737bb5fcd1f618762d17443a3e984b612391ab1c0294af6070d82d39",
+    "output": "d98571eb332a342d31f912798a1347da4cb73c86f3569b0a7f20348a77d9a2b4"
   },
   "breaches/uk-energy.html": {
-    "input": "b6fc1b8a47954f373a3d8167e0850ccb1413ae2c24bb8477ef9efbf7e92b62fc",
-    "output": "fbe96afa5a1149269d05ce93dfddf5ecefeba763893864a003661ad785a34fd6"
+    "input": "e1b57cc74c0391fbc0f0830ed2d2fb9fab7516b3803c2d4443d7c94e68993ad1",
+    "output": "4d0ca35cb450004bf439c79d1a09a1e3254522ee19fd848adf6c514b0b5c77db"
   },
   "digests/2026/12/2026-12-14.html": {
     "input": "638df2753ec434ea9d7cb4b35af62faca76c210c9c1cb47635ab382a3092483f",
