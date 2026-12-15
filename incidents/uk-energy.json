@@ -1,0 +1,25 @@
+{
+  "name": "UK energy sector",
+  "country": "UK",
+  "sector": "Energy",
+  "access": "Unknown",
+  "actor": "Russian FSB (UK assessment)",
+  "status": "Impact assessed",
+  "confidence": "Reported",
+  "impact": "The UK government described limited impact and no threat to energy supplies. Data theft has not been established.",
+  "how": "The government has not named the target or explained how access was obtained. Attribution is an official assessment, disputed by Russia.",
+  "priority": "Test continuity plans for loss of corporate systems and document dependencies on operational networks.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "The UK attributed a June 2026 incident to the Russian FSB with high confidence. Russia denied responsibility."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP via SecurityWeek · 14 Dec 2026",
+      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
+    }
+  ]
+}

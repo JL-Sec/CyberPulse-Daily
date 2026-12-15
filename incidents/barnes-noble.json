@@ -1,0 +1,29 @@
+{
+  "name": "Barnes & Noble",
+  "country": "US",
+  "sector": "Retail",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "status": "Notifying",
+  "confidence": "Reported",
+  "impact": "Customer contact and order details were exposed. The retailer said payment information was unaffected.",
+  "how": "Yotpo handled product reviews for the retailer. The notice places the exposure at that provider. Its entry route remains unknown.",
+  "priority": "Check which order fields review providers receive and remove any unnecessary fields.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "The retailer warned customers about the Yotpo incident and possible order-related phishing."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "BleepingComputer reported that the retailer also took its Press site offline. The number affected was unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 15 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    }
+  ]
+}

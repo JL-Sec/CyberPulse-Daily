@@ -1,0 +1,33 @@
+{
+  "name": "Jagex",
+  "country": "UK",
+  "sector": "Gaming",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "status": "Restored",
+  "confidence": "Confirmed",
+  "impact": "RuneScape users may have had email addresses, password hashes and authenticator information exposed. Jagex found no initial evidence of payment data access.",
+  "how": "Jagex detected unauthorised access to internal systems. It did not identify the original route in its announcement.",
+  "priority": "Check that emergency session revocation covers all login flows and protect account recovery with additional verification.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-11-28",
+      "event": "Jagex detected access, took login servers offline and reset authentication tokens."
+    },
+    {
+      "date": "2026-11-30",
+      "event": "BleepingComputer reported that access had returned and players were advised to change passwords."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Jagex · 28 Nov 2026",
+      "url": "https://secure.runescape.com/m=news/november-28-downtime"
+    },
+    {
+      "label": "BleepingComputer · 30 Nov 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+    }
+  ]
+}

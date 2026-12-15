@@ -70,17 +70,59 @@ article{scroll-margin-top:16px}
   .cta a{width:100%;text-align:center}
   .bar{margin-top:20px}
 }
+
+.tabs{width:min(92%,960px);margin:0 auto;justify-content:flex-start;gap:clamp(10px,3vw,32px);font-weight:600}
+.tabs a{color:var(--sub);padding:10px 0;text-decoration:none;border-bottom:2px solid transparent}
+.tabs a:hover,.tabs a[aria-current]{border-color:var(--mint);color:var(--mint)}
+.hero li a{grid-template-columns:30px 1fr auto}
+.badge{--tone:var(--mint);display:inline-block;justify-self:start;font-size:12px;font-weight:650;line-height:1.5;padding:3px 10px;border-radius:20px;color:var(--tone);background:color-mix(in srgb,var(--tone) 10%,var(--panel));border:1px solid color-mix(in srgb,var(--tone) 32%,var(--panel))}
+.violet{--tone:#c8b5ff}.blue{--tone:#90caff}.gold{--tone:#ffcf78}.rose{--tone:#ff9faa}
+.light .violet{--tone:#6032aa}.light .blue{--tone:#095b97}.light .gold{--tone:#834807}.light .rose{--tone:#a22346}
+.hero .badge{margin-left:14px}
+#filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+#filters input{flex:2 1 215px;min-width:0}
+select{font:inherit;font-size:14px;padding:10px 8px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;flex:1 1 125px;min-width:0}
+#total,.columns,.incident time,.route,dt,details{font-size:14px;color:var(--sub)}
+.incident{display:grid;align-items:center;grid-template-columns:1.5fr 1fr 1fr 112px;gap:12px;border-bottom:1px solid var(--line);padding:16px 12px}
+a.incident{color:var(--ink);text-decoration:none;background:var(--panel)}
+a.incident:hover strong,summary{color:var(--mint);cursor:pointer}
+.incident time{text-align:right}
+.incident sub{margin:0;font-size:13px}
+details{margin-top:22px}
+.casehead{margin-top:22px;border-top:1px solid var(--line);padding-top:24px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+dd{margin:3px 0 0;font-weight:600}
+.casehead~h2{margin-top:32px;font-size:23px}
+.history{list-style:none;padding:0 0 0 18px;border-left:2px solid var(--line);margin:24px 6px}
+.history li{position:relative}
+.history li:before{content:"";position:absolute;top:7px;left:-24px;width:10px;height:10px;background:var(--mint);border-radius:100%}
+.history p{margin:4px 0 20px}
+.recent{color:var(--mint);font-size:12px}
+@media(max-width:740px){
+  .incident{grid-template-columns:1fr auto;gap:6px;padding:14px 10px}
+  .columns{display:none}
+  .incident .badge{grid-column:2;grid-row:1;justify-self:end}
+  dl{grid-template-columns:1fr}
+  .tabs{font-size:clamp(12px,3.5vw,14px);justify-content:space-between;gap:5px}
+  .hero li a{grid-template-columns:26px 1fr}
+  .hero .badge{grid-column:2;margin:6px 0 0}
+}
+@media print{#filters,.tabs{display:none}.badge{color:#111}.incident,.history li{break-inside:avoid}}
+.when{text-align:right}
+.chronology{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:24px}
+.chronology h2{font-size:23px}
+.chronology button{font-size:13px;padding:5px 10px}
 </style></head>
 <body><header><div><div class="masthead"><a class="brand" href="index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
-<button hidden id="theme">Light mode</button></div></header>
+<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="index.html" aria-current="page">Daily briefing</a><a href="breaches/index.html">Breach Intelligence</a><a href="index.html#archive">Archive</a></nav></header>
 <main><h1 class="edition-date"><time datetime="2026-12-15">Tuesday, 15 December 2026</time></h1>
 <section class="hero" aria-labelledby="edition-heading">
 <div class="edition-top"><h2 id="edition-heading">Latest briefing</h2><span>4 stories &nbsp; · &nbsp; 2 min read</span></div>
-<ol><li><a href="digests/2026/12/2026-12-15.html#story-1">Five MIT Kerberos vulnerabilities disclosed</a></li><li><a href="digests/2026/12/2026-12-15.html#story-2">Node.js SQL Server driver flaw can disrupt applications</a></li><li><a href="digests/2026/12/2026-12-15.html#story-3">WordPress UserPro privilege escalation</a></li><li><a href="digests/2026/12/2026-12-15.html#story-4">Mitsubishi GX Works3 project file security</a></li></ol>
+<ol><li><a href="digests/2026/12/2026-12-15.html#story-1"><span>Five MIT Kerberos vulnerabilities disclosed</span><span class="badge violet">Identity</span></a></li><li><a href="digests/2026/12/2026-12-15.html#story-2"><span>Node.js SQL Server driver flaw can disrupt applications</span><span class="badge blue">App security</span></a></li><li><a href="digests/2026/12/2026-12-15.html#story-3"><span>WordPress UserPro privilege escalation</span><span class="badge mint">Web security</span></a></li><li><a href="digests/2026/12/2026-12-15.html#story-4"><span>Mitsubishi GX Works3 project file security</span><span class="badge gold">Industrial</span></a></li></ol>
 <div class="cta"><a href="digests/2026/12/2026-12-15.html">Read briefing &nbsp; →</a></div></section>
-<div class="bar"><h2>Intelligence archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
-<p id="status" role="status">2 editions · 9 stories</p><section class="month"><h3>December 2026</h3><a class="row" href="digests/2026/12/2026-12-15.html" data-text="2026-12-15 Tuesday 15 December 2026 Kerberos, Node.js &amp; WordPress Five MIT Kerberos vulnerabilities disclosed Node.js SQL Server driver flaw can disrupt applications WordPress UserPro privilege escalation Mitsubishi GX Works3 project file security Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files. MIT Kerberos records highlight risks to authentication services Identity Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins. First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory. SQL Server driver flaw can interrupt Node.js applications Application infrastructure The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation. WordPress UserPro disclosure raises account privilege concerns Web security CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts. Mitsubishi Electric GX Works3 project files need access review Industrial security CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance.">
-<time datetime="2026-12-15">15 Dec</time><div>Kerberos, Node.js &amp; WordPress<sub>4 stories &nbsp; · &nbsp; 2 min read</sub></div><span>↗</span></a><a class="row" href="digests/2026/12/2026-12-14.html" data-text="2026-12-14 Monday 14 December 2026 Vite, Akira &amp; Windows Server Vite flaw exploited before CVE publication Windows Server 2016 support deadline International operation disrupts Akira ransomware UK attributes June energy-sector incident to Russia Deloitte payroll data breach Start with the Vite exposure check. Then find any Windows Server 2016 systems without an upgrade owner ahead of January’s support deadline. The Akira operation disrupted infrastructure, but its scale alone cannot tell us whether the group will resume operations. In the UK, today’s energy-sector headline concerns attribution of a June incident. Vite flaw exploited before its CVE was published Web security SecurityWeek reports that CVE-2026-140097 can allow remote code execution without authentication. CISA added it to its Known Exploited Vulnerabilities catalogue on 11 December. Today’s report adds context about when exploitation began. First check — Ask application teams which Vite versions they run, including on shared development systems. Check the vendor’s affected versions and mitigation guidance before closing the issue. Windows Server 2016 approaches its support deadline Enterprise infrastructure Microsoft has reminded administrators that standard security updates end in January 2027, according to BleepingComputer. For each remaining server, record the application owner, migration date and any verified extended update coverage. Prioritise business-critical systems with no funded plan. International operation disrupts Akira infrastructure Ransomware BleepingComputer reports that authorities seized or disrupted more than 300 servers and domains and arrested a suspected member in Romania. The reported seizure of more than €3 million is an asset seizure figure. It does not establish how much any victim paid. UK attributes June energy-sector incident to Russia United Kingdom SecurityWeek reports that the UK government attributed the attack to Russia and described its impact as limited. Officials said energy supplies were not threatened. The public attribution is the development today. Technical details remain sparse. Deloitte notifies employees about payroll data access Data protection Reporting published today places the unauthorised access in September. Employee payroll records and personal information were reportedly exposed. Payroll teams should independently verify bank-detail changes using contact information already on file.">
+<div class="bar" id="archive"><h2>Intelligence archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
+<p id="status" role="status">2 editions · 9 stories</p><section class="month"><h3>December 2026</h3><a class="row" href="digests/2026/12/2026-12-15.html" data-text="2026-12-15 Tuesday 15 December 2026 Kerberos, Node.js &amp; WordPress Five MIT Kerberos vulnerabilities disclosed Node.js SQL Server driver flaw can disrupt applications WordPress UserPro privilege escalation Mitsubishi GX Works3 project file security Start with MIT Kerberos availability, then check Node.js applications that connect to SQL Server. For public websites, prioritise the UserPro plugin. Industrial teams should review who can access GX Works3 engineering files. MIT Kerberos records highlight risks to authentication services Identity Five CVE records published on 15 December cover service availability, verification of authorisation data, administrative controls and RPC protection in MIT krb5. Two describe conditions that can interrupt the key distribution centre, potentially disrupting sign-ins. First check — Identify which identity services use MIT krb5. Confirm with your Linux distributor whether its packages include the fixes covered by upstream releases 1.22.3 and 1.22.4. These records alone do not establish exposure in Microsoft Active Directory. Identity SQL Server driver flaw can interrupt Node.js applications Application infrastructure The tedious project published a high-severity advisory at 22:07 GMT on 14 December. A malicious or impersonated SQL Server could cause a connected application to hang or crash. Check direct and indirect dependencies for the fixed release, 20.4.1, and verify server certificate validation. App security WordPress UserPro disclosure raises account privilege concerns Web security CVE-2026-120523 concerns social sign-in in UserPro through version 5.1.17. Affected sites could grant excessive privileges. Check the installed version, review vendor guidance and investigate unexpected administrator accounts. Web security Mitsubishi Electric GX Works3 project files need access review Industrial security CVE-2026-128787 describes a local authentication weakness that could affect sensitive control projects. Review access to engineering workstations and project storage against the vendor’s guidance. Industrial">
+<time datetime="2026-12-15">15 Dec</time><div>Kerberos, Node.js &amp; WordPress<sub>4 stories &nbsp; · &nbsp; 2 min read</sub></div><span>↗</span></a><a class="row" href="digests/2026/12/2026-12-14.html" data-text="2026-12-14 Monday 14 December 2026 Vite, Akira &amp; Windows Server Vite flaw exploited before CVE publication Windows Server 2016 support deadline International operation disrupts Akira ransomware UK attributes June energy-sector incident to Russia Deloitte payroll data breach Start with the Vite exposure check. Then find any Windows Server 2016 systems without an upgrade owner ahead of January’s support deadline. The Akira operation disrupted infrastructure, but its scale alone cannot tell us whether the group will resume operations. In the UK, today’s energy-sector headline concerns attribution of a June incident. Vite flaw exploited before its CVE was published Web security SecurityWeek reports that CVE-2026-140097 can allow remote code execution without authentication. CISA added it to its Known Exploited Vulnerabilities catalogue on 11 December. Today’s report adds context about when exploitation began. First check — Ask application teams which Vite versions they run, including on shared development systems. Check the vendor’s affected versions and mitigation guidance before closing the issue. Web security Windows Server 2016 approaches its support deadline Enterprise infrastructure Microsoft has reminded administrators that standard security updates end in January 2027, according to BleepingComputer. For each remaining server, record the application owner, migration date and any verified extended update coverage. Prioritise business-critical systems with no funded plan. Windows International operation disrupts Akira infrastructure Ransomware BleepingComputer reports that authorities seized or disrupted more than 300 servers and domains and arrested a suspected member in Romania. The reported seizure of more than €3 million is an asset seizure figure. It does not establish how much any victim paid. Ransomware UK attributes June energy-sector incident to Russia United Kingdom SecurityWeek reports that the UK government attributed the attack to Russia and described its impact as limited. Officials said energy supplies were not threatened. The public attribution is the development today. Technical details remain sparse. UK security Deloitte notifies employees about payroll data access Data protection Reporting published today places the unauthorised access in September. Employee payroll records and personal information were reportedly exposed. Payroll teams should independently verify bank-detail changes using contact information already on file. Breach">
 <time datetime="2026-12-14">14 Dec</time><div>Vite, Akira &amp; Windows Server<sub>5 stories &nbsp; · &nbsp; 2 min read</sub></div><span>↗</span></a></section></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
@@ -113,14 +155,62 @@ if (search) {
   };
 }
 const edition = document.querySelector('.edition-date time');
-if (edition) {
+const filters = document.getElementById('filters');
+if (edition || filters) {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
   }).formatToParts(new Date());
   const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
-  if (edition.dateTime === [uk.year, uk.month, uk.day].join('-')) {
+  const today = [uk.year, uk.month, uk.day].join('-');
+  for (const row of document.querySelectorAll('[data-update]')) {
+    const ago = (Date.parse(today) - Date.parse(row.dataset.update)) / 86400000;
+    if (ago === 0 || ago === 1) {
+      const label = document.createElement('div');
+      label.className = 'recent';
+      label.textContent = ago ? 'Updated yesterday' : 'Updated today';
+      row.querySelector('time').after(label);
+    }
+  }
+  if (edition && edition.dateTime === today) {
     document.getElementById('edition-heading').textContent = 'Today’s briefing';
     document.querySelector('.cta a').textContent = 'Read today’s briefing →';
   }
+}
+
+if (filters) {
+  const query = filters.querySelector('input');
+  const choices = [...filters.querySelectorAll('select')];
+  const cases = [...document.querySelectorAll('a.incident')];
+  const total = document.getElementById('total');
+  function refresh() {
+    let count = 0;
+    const term = query.value.trim().toLowerCase();
+    for (const row of cases) {
+      const text = row.textContent + ' ' + row.dataset.actor;
+      row.hidden = !text.toLowerCase().includes(term) ||
+        choices.some(s => s.value && row.dataset[s.dataset.key] !== s.value);
+      if (!row.hidden) count++;
+    }
+    total.textContent = count ? count + (count === 1 ? ' incident' : ' incidents') : 'No matching incidents. Try resetting the filters.';
+  }
+  filters.hidden = false;
+  filters.oninput = refresh;
+  filters.querySelector('button').onclick = () => {
+    query.value = '';
+    choices.forEach(s => { s.value = ''; });
+    refresh();
+    query.focus();
+  };
+  refresh();
+}
+
+const reverse = document.getElementById('reverse');
+if (reverse) {
+  const timeline = document.querySelector('.history');
+  reverse.hidden = timeline.children.length < 2;
+  reverse.onclick = () => {
+    timeline.replaceChildren(...Array.from(timeline.children).reverse());
+    reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
+  };
 }
 </script></body></html>

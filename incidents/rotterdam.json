@@ -1,0 +1,33 @@
+{
+  "name": "Port of Rotterdam Authority",
+  "country": "Netherlands",
+  "sector": "Transport",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "status": "Investigating",
+  "confidence": "Confirmed",
+  "impact": "Employee contact and job information was exposed. The authority said shipping traffic was unaffected.",
+  "how": "The authority identified unauthorised access to employee data. The intrusion date, entry route and number affected remain unclear.",
+  "priority": "Prepare the service desk for impersonation using staff names and roles. Verify urgent requests by callback.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "event": "The authority announced an investigation and said it had secured systems and informed employees."
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Reporting confirmed that the authority had seen no indications of an impact on other port operators."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Port of Rotterdam Authority · 30 Nov 2026",
+      "url": "https://www.portofrotterdam.com/nl/nieuws-en-persberichten/havenbedrijf-rotterdam-onderzoekt-cyberincident"
+    },
+    {
+      "label": "BleepingComputer · 3 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    }
+  ]
+}

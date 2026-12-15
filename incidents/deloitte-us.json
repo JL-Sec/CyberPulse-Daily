@@ -1,0 +1,33 @@
+{
+  "name": "Deloitte US",
+  "country": "US",
+  "sector": "Professional services",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "status": "Contained",
+  "confidence": "Reported",
+  "impact": "Internal payroll records included personal and financial details. Deloitte said client systems were unaffected.",
+  "how": "A third party accessed personnel records. The company has not identified the entry route or the number of employees affected.",
+  "priority": "Require independent confirmation of payroll changes through a contact channel already on file.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-09-21",
+      "event": "Deloitte detected access to payroll data on the day it occurred and blocked further activity."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Deloitte sent letters to affected employees."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Deloitte confirmed containment to BleepingComputer. It reported no evidence of misuse."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 14 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    }
+  ]
+}

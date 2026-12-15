@@ -1,0 +1,33 @@
+{
+  "name": "Australia Post",
+  "country": "Australia",
+  "sector": "Transport",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "status": "Contained",
+  "confidence": "Confirmed",
+  "impact": "The exposure affected about five million customers as well as current and former staff. Operations continued.",
+  "how": "Customer names, addresses and email addresses were taken. The initial access method was not disclosed.",
+  "priority": "Direct customers to check deliveries through official channels and monitor impersonation reports.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "event": "Australia Post detected the incident, according to BleepingComputer."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "The operator announced containment and began notifications while assessing the full scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Australia Post · 8 Dec 2026",
+      "url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident"
+    },
+    {
+      "label": "BleepingComputer · 08 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    }
+  ]
+}

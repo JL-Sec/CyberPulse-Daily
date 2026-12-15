@@ -1,0 +1,34 @@
+{
+  "name": "Trend Micro",
+  "country": "Japan",
+  "sector": "Technology",
+  "access": "Web vulnerability",
+  "actor": "Unknown",
+  "status": "Contained",
+  "confidence": "Confirmed",
+  "impact": "Partner portal credentials and contact details were exposed. Trend Micro reported no impact on products or services.",
+  "how": "Trend Micro traced the disclosure to one IIS resource server affected by NemesIIS. The exact intrusion date and number of customers remain unknown.",
+  "priority": "Review partner sign-ins, replace reused passwords and verify that internet-facing servers are covered by patch monitoring.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "event": "The IIS vulnerability became public. This dates the wider campaign, not the intrusion."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Trend Micro disclosed the exposure, reset affected passwords and reported no detected misuse of those credentials."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Trend Micro · 15 Dec 2026",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+    },
+    {
+      "label": "BleepingComputer · 15 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    }
+  ],
+  "attack": "T1190"
+}

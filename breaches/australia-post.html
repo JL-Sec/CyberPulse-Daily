@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Australia Post · CyberPulse</title><style>:root{color-scheme:dark;--bg:#090f1c;--panel:#111e31;--ink:#eef4ff;--sub:#adbed3;--line:#273950;--mint:#5eead4;--button:#5eead4}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}
+body.light{color-scheme:light;--bg:#f7fafc;--panel:white;--ink:#112139;--sub:#495c70;--line:#cfdae4;--mint:#006d65}
+header>div,main,footer{width:min(92%,960px);margin:auto}
+header{border-bottom:1px solid var(--line)}
+header>div,.bar,nav,.cta,.links{display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-content:space-between}
+header>div{padding:18px 0}
+a,small,.brand span,svg,time,.row span{color:var(--mint)}
+a{text-underline-offset:4px}
+a:hover{color:var(--ink)}
+.brand{display:flex;align-items:center;font-weight:800;font-size:24px;letter-spacing:-1px;text-decoration:none;color:var(--ink)}
+svg{margin-right:9px}
+button,input{background:var(--panel);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;padding:9px 14px;border-radius:8px}
+button{cursor:pointer}
+button:hover,:focus-visible{outline:2px solid var(--mint)}
+input{width:min(100%,330px)}
+main{margin:32px auto 48px;overflow-wrap:anywhere}
+.hero,aside{background:var(--panel);padding:clamp(22px,4vw,42px);border-radius:18px;border:1px solid var(--line)}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero:before{content:"";position:absolute;z-index:-1;width:460px;height:460px;right:-180px;top:-150px;border-radius:50%;background:repeating-radial-gradient(circle,#5eead432 0 1px,transparent 2px 23px),conic-gradient(transparent 55%,#5eead421 70%,transparent 70%);mask-image:radial-gradient(black,transparent 72%)}
+h1,h2{line-height:1.15;letter-spacing:-.035em;margin:12px 0;text-wrap:balance}
+h1{font-size:clamp(29px,4vw,44px);max-width:32ch}
+h2{font-size:clamp(22px,3vw,28px)}
+small,h3{font:700 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.4px}
+p{max-width:74ch}
+.hero p,.cta span,sub,footer,.note,nav span,#status{color:var(--sub)}
+.cta,.links{justify-content:flex-start;margin-top:22px;font-size:14px}
+.cta a{background:var(--button);color:#08211e;padding:11px 18px;border-radius:9px;text-decoration:none;font-weight:750}
+.cta a:hover{filter:brightness(1.08)}
+.bar{margin-top:32px}
+#status{font-size:14px;margin:0}
+h3{margin:28px 0 8px;color:var(--mint)}
+.row{display:grid;grid-template-columns:76px 1fr 24px;align-items:center;gap:16px;border-top:1px solid var(--line);padding:20px 4px;text-decoration:none;color:var(--ink);font-size:18px;font-weight:650}
+.row:hover div{color:var(--mint)}
+time,sub,nav,.note,footer{font-size:14px;font-weight:450}
+sub{display:block;margin-top:4px}
+article,footer{border-top:1px solid var(--line);padding:24px 0}
+article:first-of-type{border:none;padding-top:8px}
+aside{padding:18px 24px;margin-bottom:22px;border-left:3px solid var(--mint)}
+aside p{margin:6px 0}
+nav{margin:20px 0 28px}
+@media(max-width:600px){.row{grid-template-columns:52px 1fr 16px;font-size:16px;gap:10px}.bar{gap:0}input{width:100%;margin-bottom:10px}main{margin-top:18px}.brand{font-size:20px}.hero:before{opacity:.35}}
+@media print{body,body.light{--bg:white;--ink:#111;--mint:#065951;--panel:white;--sub:#333}nav,button,input,.hero:before{display:none}article,aside{break-inside:avoid}}
+.masthead .brand{font-size:32px;line-height:1.15;letter-spacing:-1.5px}
+.masthead small{display:block;color:var(--sub);font-size:10px;letter-spacing:1.65px;margin-top:4px}
+.edition-date{margin:0 0 16px;font-size:clamp(21px,3vw,28px);max-width:none}
+.edition-date time{font:inherit;color:inherit}
+.hero{padding:clamp(18px,3vw,30px)}
+.edition-top{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+.edition-top h2{margin:0;text-transform:uppercase;color:var(--mint);font:700 13px/1.5 ui-monospace,monospace;letter-spacing:1.4px}
+.edition-top h2:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;margin:0 10px 1px 0}
+.edition-top span{font-size:14px;color:var(--sub)}
+.hero ol{list-style:none;padding:0;margin:14px 0 0;counter-reset:story}
+.hero li{counter-increment:story;border-top:1px solid var(--line)}
+.hero li a{display:grid;grid-template-columns:30px 1fr;align-items:baseline;padding:10px 0;text-decoration:none;color:var(--ink);font-weight:550;line-height:1.45}
+.hero li a:before{content:counter(story,decimal-leading-zero);font:12px ui-monospace,monospace;color:var(--mint)}
+.hero li a:hover{text-decoration:underline}
+.hero .cta{margin-top:14px}
+article{scroll-margin-top:16px}
+@media(max-width:600px){
+  .masthead .brand{font-size:25px}
+  .masthead small{font-size:9px;letter-spacing:1px}
+  header button{font-size:13px;padding:8px 10px}
+  header>div{gap:8px}
+  .hero li a{font-size:15px;grid-template-columns:26px 1fr}
+  .cta a{width:100%;text-align:center}
+  .bar{margin-top:20px}
+}
+
+.tabs{width:min(92%,960px);margin:0 auto;justify-content:flex-start;gap:clamp(10px,3vw,32px);font-weight:600}
+.tabs a{color:var(--sub);padding:10px 0;text-decoration:none;border-bottom:2px solid transparent}
+.tabs a:hover,.tabs a[aria-current]{border-color:var(--mint);color:var(--mint)}
+.hero li a{grid-template-columns:30px 1fr auto}
+.badge{--tone:var(--mint);display:inline-block;justify-self:start;font-size:12px;font-weight:650;line-height:1.5;padding:3px 10px;border-radius:20px;color:var(--tone);background:color-mix(in srgb,var(--tone) 10%,var(--panel));border:1px solid color-mix(in srgb,var(--tone) 32%,var(--panel))}
+.violet{--tone:#c8b5ff}.blue{--tone:#90caff}.gold{--tone:#ffcf78}.rose{--tone:#ff9faa}
+.light .violet{--tone:#6032aa}.light .blue{--tone:#095b97}.light .gold{--tone:#834807}.light .rose{--tone:#a22346}
+.hero .badge{margin-left:14px}
+#filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+#filters input{flex:2 1 215px;min-width:0}
+select{font:inherit;font-size:14px;padding:10px 8px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;flex:1 1 125px;min-width:0}
+#total,.columns,.incident time,.route,dt,details{font-size:14px;color:var(--sub)}
+.incident{display:grid;align-items:center;grid-template-columns:1.5fr 1fr 1fr 112px;gap:12px;border-bottom:1px solid var(--line);padding:16px 12px}
+a.incident{color:var(--ink);text-decoration:none;background:var(--panel)}
+a.incident:hover strong,summary{color:var(--mint);cursor:pointer}
+.incident time{text-align:right}
+.incident sub{margin:0;font-size:13px}
+details{margin-top:22px}
+.casehead{margin-top:22px;border-top:1px solid var(--line);padding-top:24px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+dd{margin:3px 0 0;font-weight:600}
+.casehead~h2{margin-top:32px;font-size:23px}
+.history{list-style:none;padding:0 0 0 18px;border-left:2px solid var(--line);margin:24px 6px}
+.history li{position:relative}
+.history li:before{content:"";position:absolute;top:7px;left:-24px;width:10px;height:10px;background:var(--mint);border-radius:100%}
+.history p{margin:4px 0 20px}
+.recent{color:var(--mint);font-size:12px}
+@media(max-width:740px){
+  .incident{grid-template-columns:1fr auto;gap:6px;padding:14px 10px}
+  .columns{display:none}
+  .incident .badge{grid-column:2;grid-row:1;justify-self:end}
+  dl{grid-template-columns:1fr}
+  .tabs{font-size:clamp(12px,3.5vw,14px);justify-content:space-between;gap:5px}
+  .hero li a{grid-template-columns:26px 1fr}
+  .hero .badge{grid-column:2;margin:6px 0 0}
+}
+@media print{#filters,.tabs{display:none}.badge{color:#111}.incident,.history li{break-inside:avoid}}
+.when{text-align:right}
+.chronology{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:24px}
+.chronology h2{font-size:23px}
+.chronology button{font-size:13px;padding:5px 10px}
+</style></head>
+<body><header><div><div class="masthead"><a class="brand" href="../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
+<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../index.html">Daily briefing</a><a href="../breaches/index.html" aria-current="page">Breach Intelligence</a><a href="../index.html#archive">Archive</a></nav></header>
+<main><a href="index.html">← All incidents</a>
+<section class="casehead"><small>Australia &nbsp; / &nbsp; Transport</small>
+<h1>Australia Post</h1><p>The exposure affected about five million customers as well as current and former staff. Operations continued.</p>
+<dl><div><dt>Last known status</dt><dd>Contained · 8 Dec 2026</dd></div>
+<div><dt>Access or exposure</dt><dd>Unknown</dd></div>
+<div><dt>Attribution</dt><dd>Unknown</dd></div></dl></section>
+<h2>How it happened</h2><p>Customer names, addresses and email addresses were taken. The initial access method was not disclosed.</p>
+<div class="chronology"><h2>Incident timeline</h2><button hidden id="reverse">Newest first</button></div><ol class="history"><li><time datetime="2026-12-04">4 Dec 2026</time><p>Australia Post detected the incident, according to BleepingComputer.</p></li><li><time datetime="2026-12-08">8 Dec 2026</time><p>The operator announced containment and began notifications while assessing the full scope.</p></li></ol>
+<aside><small>Defensive priority</small><p>Direct customers to check deliveries through official channels and monitor impersonation reports.</p></aside>
+<h2>Evidence</h2><p>Confirmed · Sources reviewed 15 Dec 2026</p>
+<p class="note">Confidence concerns the incident itself. Attribution and scope may change. Dates include disclosures and follow-up reporting.</p>
+<div class="links"><a rel="noreferrer" href="https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident">Australia Post · 8 Dec 2026 ↗</a> <a rel="noreferrer" href="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/">BleepingComputer · 08 Dec 2026 ↗</a></div></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
+<script>const theme = document.getElementById('theme');
+function applyTheme(light) {
+  document.body.classList.toggle('light', light);
+  theme.textContent = light ? 'Dark mode' : 'Light mode';
+}
+try { applyTheme(localStorage.getItem('pulse-mode') === 'light'); } catch {}
+theme.hidden = false;
+theme.onclick = () => {
+  const light = !document.body.classList.contains('light');
+  applyTheme(light);
+  try { localStorage.setItem('pulse-mode', light ? 'light' : 'dark'); } catch {}
+};
+const search = document.getElementById('search');
+if (search) {
+  const status = document.getElementById('status');
+  const initial = status.textContent;
+  search.hidden = false;
+  search.oninput = () => {
+    const term = search.value.trim().toLowerCase();
+    let matches = 0;
+    for (const row of document.querySelectorAll('.row')) {
+      row.hidden = !row.dataset.text.toLowerCase().includes(term);
+      if (!row.hidden) matches++;
+    }
+    for (const month of document.querySelectorAll('.month')) {
+      month.hidden = !month.querySelector('.row:not([hidden])');
+    }
+    status.textContent = term ? matches + ' matching edition' + (matches === 1 ? '' : 's') : initial;
+  };
+}
+const edition = document.querySelector('.edition-date time');
+const filters = document.getElementById('filters');
+if (edition || filters) {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).formatToParts(new Date());
+  const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  const today = [uk.year, uk.month, uk.day].join('-');
+  for (const row of document.querySelectorAll('[data-update]')) {
+    const ago = (Date.parse(today) - Date.parse(row.dataset.update)) / 86400000;
+    if (ago === 0 || ago === 1) {
+      const label = document.createElement('div');
+      label.className = 'recent';
+      label.textContent = ago ? 'Updated yesterday' : 'Updated today';
+      row.querySelector('time').after(label);
+    }
+  }
+  if (edition && edition.dateTime === today) {
+    document.getElementById('edition-heading').textContent = 'Today’s briefing';
+    document.querySelector('.cta a').textContent = 'Read today’s briefing →';
+  }
+}
+
+if (filters) {
+  const query = filters.querySelector('input');
+  const choices = [...filters.querySelectorAll('select')];
+  const cases = [...document.querySelectorAll('a.incident')];
+  const total = document.getElementById('total');
+  function refresh() {
+    let count = 0;
+    const term = query.value.trim().toLowerCase();
+    for (const row of cases) {
+      const text = row.textContent + ' ' + row.dataset.actor;
+      row.hidden = !text.toLowerCase().includes(term) ||
+        choices.some(s => s.value && row.dataset[s.dataset.key] !== s.value);
+      if (!row.hidden) count++;
+    }
+    total.textContent = count ? count + (count === 1 ? ' incident' : ' incidents') : 'No matching incidents. Try resetting the filters.';
+  }
+  filters.hidden = false;
+  filters.oninput = refresh;
+  filters.querySelector('button').onclick = () => {
+    query.value = '';
+    choices.forEach(s => { s.value = ''; });
+    refresh();
+    query.focus();
+  };
+  refresh();
+}
+
+const reverse = document.getElementById('reverse');
+if (reverse) {
+  const timeline = document.querySelector('.history');
+  reverse.hidden = timeline.children.length < 2;
+  reverse.onclick = () => {
+    timeline.replaceChildren(...Array.from(timeline.children).reverse());
+    reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
+  };
+}
+</script></body></html>

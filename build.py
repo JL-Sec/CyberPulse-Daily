@@ -30,7 +30,22 @@ def source(item):
     return f'<a rel="noreferrer" href="{safe(link)}">{safe(item["label"])} ↗</a>'
 
 
-def load(path):
+def badge(label):
+    colour = {
+        "Identity": "violet",
+        "Active Directory": "violet",
+        "Breach": "rose",
+        "Ransomware": "rose",
+        "Tool update": "blue",
+        "Windows": "blue",
+        "App security": "blue",
+        "Industrial": "gold",
+        "UK security": "gold",
+    }.get(label, "mint")
+    return f'<span class="badge {colour}">{safe(label)}</span>'
+
+
+def load(path, cases):
     raw = json.loads(path.read_text(encoding="utf8"))
     day = date.fromisoformat(raw["date"])
     stamp = day.isoformat()
@@ -38,6 +53,7 @@ def load(path):
         raise ValueError(f"Check date and story count in {path}")
     articles = []
     headlines = []
+    badges = []
     text = [raw["overview"]]
     for n, story in enumerate(raw["stories"], 1):
         title = safe(story["title"])
@@ -48,6 +64,16 @@ def load(path):
         text.extend([story["title"], story["topic"], *story["paragraphs"]])
         body = "".join(f"<p>{safe(p)}</p>" for p in story["paragraphs"])
         links = " ".join(source(s) for s in story["sources"])
+        tag = story.get("tag", story["topic"])
+        badges.append(badge(tag))
+        text.append(tag)
+        if "incident" in story:
+            slug = story["incident"]
+            case = cases[slug]
+            links += f' <a href="../../../breaches/{slug}.html">Incident report · {safe(case["name"])}</a>'
+            case["related"].append(
+                f'<a href="../digests/{stamp[:4]}/{stamp[5:7]}/{stamp}.html#story-{n}">{stamp} · {title}</a>'
+            )
         level = 1 if n == 1 else 2
         articles.append(
             f'<article id="story-{n}"><small>{n:02} &nbsp; / &nbsp; {topic}</small><h{level}>{title}</h{level}>{body}<div class="links">{links}</div></article>'
@@ -62,6 +88,7 @@ def load(path):
         stamp=stamp,
         title=title,
         headlines=headlines,
+        badges=badges,
         meta=meta,
         count=count,
         month=day.strftime("%B %Y"),
@@ -74,14 +101,25 @@ def load(path):
     )
 
 
-def page(title, body, home):
+def page(title, body, home, tracker=False):
+    root = home.removesuffix("index.html")
+    tabs = [
+        (home, "Daily briefing"),
+        (root + "breaches/index.html", "Breach Intelligence"),
+        (home + "#archive", "Archive"),
+    ]
+    active = ' aria-current="page"'
+    menu = "".join(
+        f'<a href="{href}"{active if idx == int(tracker) else ""}>{label}</a>'
+        for idx, (href, label) in enumerate(tabs)
+    )
     style = (ROOT / "style.css").read_text(encoding="utf8")
     script = (ROOT / "controls.js").read_text(encoding="utf8")
     return f"""<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>{title} · CyberPulse</title><style>{style}</style></head>
 <body><header><div><div class="masthead"><a class="brand" href="{home}"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
-<button hidden id="theme">Light mode</button></div></header>
+<button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main">{menu}</nav></header>
 <main>{body}</main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>{script}</script></body></html>"""
 
@@ -89,7 +127,7 @@ def page(title, body, home):
 def archive(days):
     latest = days[0]
     links = "".join(
-        f'<li><a href="{latest["url"]}#story-{number}">{headline}</a></li>'
+        f'<li><a href="{latest["url"]}#story-{number}"><span>{headline}</span>{latest["badges"][number - 1]}</a></li>'
         for number, headline in enumerate(latest["headlines"], 1)
     )
     body = f"""<h1 class="edition-date"><time datetime="{latest["stamp"]}">{latest["day"]:%A, %d %B %Y}</time></h1>
@@ -97,7 +135,7 @@ def archive(days):
 <div class="edition-top"><h2 id="edition-heading">Latest briefing</h2><span>{latest["meta"]}</span></div>
 <ol>{links}</ol>
 <div class="cta"><a href="{latest["url"]}">Read briefing &nbsp; →</a></div></section>
-<div class="bar"><h2>Intelligence archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
+<div class="bar" id="archive"><h2>Intelligence archive</h2><input hidden id="search" type="search" aria-label="Search all editions" placeholder="Search headlines, topics or dates…"></div>
 <p id="status" role="status">{len(days)} editions · {sum(d["count"] for d in days)} stories</p>"""
     month = None
     for d in days:
@@ -111,9 +149,133 @@ def archive(days):
     return page("Daily Cyber Intelligence", body + "</section>", "index.html")
 
 
+def read_cases():
+    cases = {}
+    for p in sorted((ROOT / "incidents").glob("*.json")):
+        item = json.loads(p.read_text(encoding="utf8"))
+        dates = [date.fromisoformat(e["date"]) for e in item["timeline"]]
+        if (
+            not re.fullmatch("[a-z0-9-]+", p.stem)
+            or p.stem == "index"
+            or not item["sources"]
+            or not dates
+            or dates != sorted(dates)
+            or dates[-1] > date.fromisoformat(item["reviewed"])
+            or item["confidence"] not in ("Confirmed", "Reported", "Alleged", "Unknown")
+        ):
+            raise ValueError(f"Check incident {p}")
+        item["related"] = []
+        cases[p.stem] = item
+    return cases
+
+
+def pretty(stamp):
+    return date.fromisoformat(stamp).strftime("%d %b %Y").lstrip("0")
+
+
+def case_page(c):
+    name, country, sector, access, status, actor, confidence = [
+        safe(c[k])
+        for k in (
+            "name",
+            "country",
+            "sector",
+            "access",
+            "status",
+            "actor",
+            "confidence",
+        )
+    ]
+    timeline = "".join(
+        f'<li><time datetime="{e["date"]}">{pretty(e["date"])}</time><p>{safe(e["event"])}</p></li>'
+        for e in c["timeline"]
+    )
+    evidence = " ".join(source(s) for s in c["sources"])
+    related = (
+        '<h2>In the briefing</h2><div class="links">'
+        + " ".join(c["related"])
+        + "</div>"
+        if c["related"]
+        else ""
+    )
+    mapping = ""
+    if "attack" in c:
+        code = c["attack"]
+        if not re.fullmatch("T[0-9]{4}", code):
+            raise ValueError("Invalid technique")
+        mapping = f'<p>Analyst mapping · <a href="https://attack.mitre.org/techniques/{code}/">MITRE ATT&amp;CK {code}</a></p>'
+    return page(
+        name,
+        f"""<a href="index.html">← All incidents</a>
+<section class="casehead"><small>{country} &nbsp; / &nbsp; {sector}</small>
+<h1>{name}</h1><p>{safe(c["impact"])}</p>
+<dl><div><dt>Last known status</dt><dd>{status} · {pretty(c["timeline"][-1]["date"])}</dd></div>
+<div><dt>Access or exposure</dt><dd>{access}</dd></div>
+<div><dt>Attribution</dt><dd>{actor}</dd></div></dl></section>
+<h2>How it happened</h2><p>{safe(c["how"])}</p>{mapping}
+<div class="chronology"><h2>Incident timeline</h2><button hidden id="reverse">Newest first</button></div><ol class="history">{timeline}</ol>
+<aside><small>Defensive priority</small><p>{safe(c["priority"])}</p></aside>
+<h2>Evidence</h2><p>{confidence} · Sources reviewed {pretty(c["reviewed"])}</p>
+<p class="note">Confidence concerns the incident itself. Attribution and scope may change. Dates include disclosures and follow-up reporting.</p>
+<div class="links">{evidence}</div>{related}""",
+        "../index.html",
+        True,
+    )
+
+
+def tracker_pages(cases):
+    pages = {}
+    rows = []
+    for slug, c in sorted(
+        cases.items(), key=lambda pair: pair[1]["timeline"][-1]["date"], reverse=True
+    ):
+        pages[f"breaches/{slug}.html"] = case_page(c)
+        stamp = c["timeline"][-1]["date"]
+        name, country, sector, access, status, actor = [
+            safe(c[k])
+            for k in ("name", "country", "sector", "access", "status", "actor")
+        ]
+        tone = (
+            "gold"
+            if status in ("Investigating", "Notifying")
+            else "mint"
+            if status in ("Restored", "Contained", "Remediated")
+            else "blue"
+        )
+        rows.append(f"""<a class="incident" href="{slug}.html" data-country="{country}" data-sector="{sector}" data-state="{status}" data-actor="{actor}" data-update="{stamp}">
+<strong>{name}<sub>{country} · {sector}</sub></strong><span class="route">{access}</span><span class="badge {tone}">{status}</span><div class="when"><time datetime="{stamp}">{pretty(stamp)}</time></div></a>""")
+    filters = ""
+    for field, key, label in [
+        ("country", "country", "countries"),
+        ("sector", "sector", "sectors"),
+        ("state", "status", "statuses"),
+    ]:
+        options = "".join(
+            f"<option>{safe(value)}</option>"
+            for value in sorted({c[key] for c in cases.values()})
+        )
+        filters += f'<select aria-label="Filter by {key}" data-key="{field}"><option value="">All {label}</option>{options}</select>'
+    pages["breaches/index.html"] = page(
+        "Breach Intelligence",
+        f"""<small>Incident tracker</small>
+<h1>Breach Intelligence</h1><p class="note">Follow disclosures, investigations and recovery. Status reflects the last cited update, which may be earlier than the latest review.</p>
+<div id="filters" hidden><input type="search" aria-label="Search incidents" placeholder="Organisation, actor or access…">{filters}<button type="button">Reset</button></div>
+<p id="total" role="status">{len(rows)} incidents</p>
+<div class="incident columns" aria-hidden="true"><span>Organisation</span><span>Access or exposure</span><span>Last known status</span><span>Last update</span></div>
+{"".join(rows)}
+<details><summary>How we assess evidence</summary><p>Confirmed means we checked a primary statement. Reported relies on published journalism. Alleged means a claim is unverified. Unknown means the evidence is insufficient. Supplier exposure identifies where data was held, without assuming how the supplier was compromised.</p></details>""",
+        "../index.html",
+        True,
+    )
+    return pages
+
+
 def build():
-    days = [load(p) for p in sorted((ROOT / "editions").glob("*.json"), reverse=True)]
-    output = {}
+    cases = read_cases()
+    days = [
+        load(p, cases) for p in sorted((ROOT / "editions").glob("*.json"), reverse=True)
+    ]
+    output = tracker_pages(cases)
     for i, d in enumerate(days):
         home = "../../../index.html"
         body = f"""<nav><a href="{home}">← All editions</a><span>{d["meta"]}</span></nav>

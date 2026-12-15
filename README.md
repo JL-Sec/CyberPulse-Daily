@@ -27,3 +27,29 @@ on each story. The homepage uses these for the archive row and clickable
 contents. Keep the full `title` for the report. Older entries without these
 fields fall back to topics and full headlines. The latest edition is labelled
 “Today’s briefing” only when its date matches the current London date.
+
+## Breach Intelligence
+
+Each file in `incidents/` represents one incident. Use a permanent lower-case
+slug with letters, numbers and hyphens. Follow the existing JSON examples.
+Keep a chronological timeline of dated events and a dated HTTPS source list.
+Use the actual disclosure date when the compromise date is unknown and call
+out approximate dates in prose. The final event sets the last update and
+sort order. Set `reviewed` to the UK date the evidence was checked. Do not
+advance a timeline just because another day has passed.
+
+Use Confirmed for a checked primary statement, Reported for journalism,
+Alleged for unverified claims and Unknown for insufficient evidence. Qualify
+attribution separately. Use Unknown for undisclosed facts. Optional `attack`
+is an analyst mapping to a supported MITRE ATT&CK technique such as T1078.
+Keep lessons defensive. Never publish personal records or leaked material.
+
+In an edition story, use `incident` with the matching slug to link both ways.
+Use a short `tag` such as Identity, Active Directory, App security, Web security,
+Breach, Ransomware, Industrial, UK security, Windows or Tool update. Without a
+tag the homepage uses the topic. Colours describe subjects, not severity.
+
+Run `python3 build.py` and `python3 -m unittest`. Review generated changes
+including breaches/index.html, individual breach reports and any digest
+links. Commit the changed data and generated pages together. The daily task
+checks public updates separately from this offline build.

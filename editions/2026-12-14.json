@@ -19,7 +19,8 @@
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
         }
       ],
-      "short_title": "Vite flaw exploited before CVE publication"
+      "short_title": "Vite flaw exploited before CVE publication",
+      "tag": "Web security"
     },
     {
       "topic": "Enterprise infrastructure",
@@ -33,7 +34,8 @@
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
         }
       ],
-      "short_title": "Windows Server 2016 support deadline"
+      "short_title": "Windows Server 2016 support deadline",
+      "tag": "Windows"
     },
     {
       "topic": "Ransomware",
@@ -47,7 +49,8 @@
           "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
         }
       ],
-      "short_title": "International operation disrupts Akira ransomware"
+      "short_title": "International operation disrupts Akira ransomware",
+      "tag": "Ransomware"
     },
     {
       "topic": "United Kingdom",
@@ -61,7 +64,9 @@
           "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
         }
       ],
-      "short_title": "UK attributes June energy-sector incident to Russia"
+      "short_title": "UK attributes June energy-sector incident to Russia",
+      "tag": "UK security",
+      "incident": "uk-energy"
     },
     {
       "topic": "Data protection",
@@ -75,7 +80,9 @@
           "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
         }
       ],
-      "short_title": "Deloitte payroll data breach"
+      "short_title": "Deloitte payroll data breach",
+      "tag": "Breach",
+      "incident": "deloitte-us"
     }
   ],
   "note": "Based on publisher feed excerpts and CISA catalogue data collected by 21:05 GMT. Reporting has not been independently confirmed. Defensive recommendations are editorial.",

@@ -29,13 +29,61 @@ if (search) {
   };
 }
 const edition = document.querySelector('.edition-date time');
-if (edition) {
+const filters = document.getElementById('filters');
+if (edition || filters) {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
   }).formatToParts(new Date());
   const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
-  if (edition.dateTime === [uk.year, uk.month, uk.day].join('-')) {
+  const today = [uk.year, uk.month, uk.day].join('-');
+  for (const row of document.querySelectorAll('[data-update]')) {
+    const ago = (Date.parse(today) - Date.parse(row.dataset.update)) / 86400000;
+    if (ago === 0 || ago === 1) {
+      const label = document.createElement('div');
+      label.className = 'recent';
+      label.textContent = ago ? 'Updated yesterday' : 'Updated today';
+      row.querySelector('time').after(label);
+    }
+  }
+  if (edition && edition.dateTime === today) {
     document.getElementById('edition-heading').textContent = 'Today’s briefing';
     document.querySelector('.cta a').textContent = 'Read today’s briefing →';
   }
+}
+
+if (filters) {
+  const query = filters.querySelector('input');
+  const choices = [...filters.querySelectorAll('select')];
+  const cases = [...document.querySelectorAll('a.incident')];
+  const total = document.getElementById('total');
+  function refresh() {
+    let count = 0;
+    const term = query.value.trim().toLowerCase();
+    for (const row of cases) {
+      const text = row.textContent + ' ' + row.dataset.actor;
+      row.hidden = !text.toLowerCase().includes(term) ||
+        choices.some(s => s.value && row.dataset[s.dataset.key] !== s.value);
+      if (!row.hidden) count++;
+    }
+    total.textContent = count ? count + (count === 1 ? ' incident' : ' incidents') : 'No matching incidents. Try resetting the filters.';
+  }
+  filters.hidden = false;
+  filters.oninput = refresh;
+  filters.querySelector('button').onclick = () => {
+    query.value = '';
+    choices.forEach(s => { s.value = ''; });
+    refresh();
+    query.focus();
+  };
+  refresh();
+}
+
+const reverse = document.getElementById('reverse');
+if (reverse) {
+  const timeline = document.querySelector('.history');
+  reverse.hidden = timeline.children.length < 2;
+  reverse.onclick = () => {
+    timeline.replaceChildren(...Array.from(timeline.children).reverse());
+    reverse.textContent = reverse.textContent === 'Newest first' ? 'Oldest first' : 'Newest first';
+  };
 }

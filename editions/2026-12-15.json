@@ -23,7 +23,8 @@
           "url": "https://web.mit.edu/kerberos/krb5-1.22/"
         }
       ],
-      "short_title": "Five MIT Kerberos vulnerabilities disclosed"
+      "short_title": "Five MIT Kerberos vulnerabilities disclosed",
+      "tag": "Identity"
     },
     {
       "topic": "Application infrastructure",
@@ -37,7 +38,8 @@
           "url": "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg"
         }
       ],
-      "short_title": "Node.js SQL Server driver flaw can disrupt applications"
+      "short_title": "Node.js SQL Server driver flaw can disrupt applications",
+      "tag": "App security"
     },
     {
       "topic": "Web security",
@@ -51,7 +53,8 @@
           "url": "https://github.com/CVEProject/cvelistV5/commit/43688e7b79732f8627dc1fddd22047d29bbf0bac"
         }
       ],
-      "short_title": "WordPress UserPro privilege escalation"
+      "short_title": "WordPress UserPro privilege escalation",
+      "tag": "Web security"
     },
     {
       "topic": "Industrial security",
@@ -69,7 +72,8 @@
           "url": "https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf"
         }
       ],
-      "short_title": "Mitsubishi GX Works3 project file security"
+      "short_title": "Mitsubishi GX Works3 project file security",
+      "tag": "Industrial"
     }
   ],
   "note": "Coverage was limited to CVE and GitHub advisory records. NCSC and wider news feeds could not be checked. Publication dates do not establish incident dates. Active exploitation was not verified.",

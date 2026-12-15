@@ -1,0 +1,29 @@
+{
+  "name": "Ryanair",
+  "country": "Ireland",
+  "sector": "Transport",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "status": "Investigating",
+  "confidence": "Reported",
+  "impact": "Around 500,000 passengers had contact and booking details exposed. Ryanair said payment details were unaffected.",
+  "how": "The reported access occurred in payment provider APEXX’s database. Ryanair said its own systems were unaffected. The initial entry route is unclear.",
+  "priority": "Verify booking changes independently of references in emails and review provider access to passenger data.",
+  "reviewed": "2026-12-15",
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "event": "Unauthorised access to the provider database occurred around this date, according to the airline."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Ryanair confirmed the scale of exposure. It suspended processing via APEXX and restricted affected booking changes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 11 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    }
+  ]
+}
