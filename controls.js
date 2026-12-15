@@ -1,7 +1,8 @@
 const theme = document.getElementById('theme');
 function applyTheme(light) {
-  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
+  document.querySelector('meta[name=theme-color]').content = light ? '#ffffff' : '#090f1c';
   document.body.classList.toggle('light', light);
+  window.dispatchEvent(new CustomEvent('pulse-theme', {detail:light}));
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
 try { applyTheme(localStorage.getItem('pulse-mode') === 'light'); } catch {}

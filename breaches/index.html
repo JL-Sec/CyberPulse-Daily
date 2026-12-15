@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}
-body.light{color-scheme:light;--bg:#f7fafc;--panel:white;--ink:#112139;--sub:#495c70;--line:#cfdae4;--mint:#006d65}
+body.light{color-scheme:light;--bg:#eef3f8;--panel:#fff;--ink:#142942;--sub:#475e74;--line:#cedae5;--mint:#006961;--button:#007469}
 header>div,main,footer{width:min(92%,960px);margin:auto}
 header{border-bottom:1px solid var(--line)}
 header>div,.bar,nav,.cta,.links{display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-content:space-between}
@@ -28,7 +28,7 @@ input{width:min(100%,330px)}
 main{margin:32px auto 48px;overflow-wrap:anywhere}
 .hero,aside{background:var(--panel);padding:clamp(22px,4vw,42px);border-radius:18px;border:1px solid var(--line)}
 .hero{position:relative;isolation:isolate;overflow:hidden}
-.hero:before{content:"";position:absolute;z-index:-1;width:460px;height:460px;right:-180px;top:-150px;border-radius:50%;background:repeating-radial-gradient(circle,#5eead432 0 1px,transparent 2px 23px),conic-gradient(transparent 55%,#5eead421 70%,transparent 70%);mask-image:radial-gradient(black,transparent 72%)}
+.hero:before{content:"";position:absolute;z-index:-1;width:460px;height:460px;right:-180px;top:-150px;border-radius:50%;background:repeating-radial-gradient(circle,var(--radar-line,#5eead432) 0 1px,transparent 2px 23px),conic-gradient(transparent 55%,var(--radar-fill,#5eead421) 70%,transparent 70%);mask-image:radial-gradient(black,transparent 72%)}
 h1,h2{line-height:1.15;letter-spacing:-.035em;margin:12px 0;text-wrap:balance}
 h1{font-size:clamp(29px,4vw,44px);max-width:32ch}
 h2{font-size:clamp(22px,3vw,28px)}
@@ -140,13 +140,30 @@ dd{margin:3px 0 0;font-weight:600}
 .case-intro>div{flex:1;min-width:0}
 .locator{margin:0;width:32%;padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
 .locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
-.light .locator svg{color:#a3bed1}
+.light .locator svg{color:#7396ad}
 .locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
 .locator strong{color:var(--mint)}
 @media(max-width:700px){
   .case-intro{display:block}
   .locator{width:100%;padding:12px}
   .locator svg{max-width:290px;margin:auto}
+}
+
+@media screen {
+  .light header,.light .tabs{background:var(--panel)}
+  .light header{box-shadow:0 2px 8px #14334a08}
+  .light .hero,.light aside,.light dl,.light .locator{box-shadow:0 4px 14px #14334a0a}
+  .light .hero{--radar-line:#00796d20;--radar-fill:#00796d12}
+  .light .cta a{color:#fff}
+  .light .cta a:hover{filter:none;background:#005c55}
+  .light :is(input,select,#theme,#filters button,.chronology button){border-color:#8195a7}
+  .light input::placeholder{color:var(--sub);opacity:1}
+  .light :is(#theme,#filters button,.chronology button):hover,.light a.incident:hover{background:#e1f3f0}
+  .light .badge{background:color-mix(in srgb,var(--tone) 8%,white);border-color:color-mix(in srgb,var(--tone) 23%,white)}
+  .light .story .toggle{background:#e0f4ef;border-color:#8dc9bf}
+  .light .story[open] .toggle,.light .story summary:hover .toggle{background:var(--mint);color:white}
+  .light .locator{background:linear-gradient(#f6fbff,#fff)}
+  .light .locator canvas{box-shadow:0 4px 14px #21476424,0 0 0 1px #668da5}
 }
 </style></head>
 <body><header><div><div class="masthead"><a class="brand" href="../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
@@ -171,8 +188,9 @@ dd{margin:3px 0 0;font-weight:600}
 <details><summary>How we assess evidence</summary><p>Confirmed means we checked a primary statement. Reported relies on published journalism. Alleged means a claim is unverified. Unknown means the evidence is insufficient. Supplier exposure identifies where data was held, without assuming how the supplier was compromised.</p></details></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
-  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
+  document.querySelector('meta[name=theme-color]').content = light ? '#ffffff' : '#090f1c';
   document.body.classList.toggle('light', light);
+  window.dispatchEvent(new CustomEvent('pulse-theme', {detail:light}));
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
 try { applyTheme(localStorage.getItem('pulse-mode') === 'light'); } catch {}

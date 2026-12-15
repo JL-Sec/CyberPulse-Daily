@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}
-body.light{color-scheme:light;--bg:#f7fafc;--panel:white;--ink:#112139;--sub:#495c70;--line:#cfdae4;--mint:#006d65}
+body.light{color-scheme:light;--bg:#eef3f8;--panel:#fff;--ink:#142942;--sub:#475e74;--line:#cedae5;--mint:#006961;--button:#007469}
 header>div,main,footer{width:min(92%,960px);margin:auto}
 header{border-bottom:1px solid var(--line)}
 header>div,.bar,nav,.cta,.links{display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-content:space-between}
@@ -28,7 +28,7 @@ input{width:min(100%,330px)}
 main{margin:32px auto 48px;overflow-wrap:anywhere}
 .hero,aside{background:var(--panel);padding:clamp(22px,4vw,42px);border-radius:18px;border:1px solid var(--line)}
 .hero{position:relative;isolation:isolate;overflow:hidden}
-.hero:before{content:"";position:absolute;z-index:-1;width:460px;height:460px;right:-180px;top:-150px;border-radius:50%;background:repeating-radial-gradient(circle,#5eead432 0 1px,transparent 2px 23px),conic-gradient(transparent 55%,#5eead421 70%,transparent 70%);mask-image:radial-gradient(black,transparent 72%)}
+.hero:before{content:"";position:absolute;z-index:-1;width:460px;height:460px;right:-180px;top:-150px;border-radius:50%;background:repeating-radial-gradient(circle,var(--radar-line,#5eead432) 0 1px,transparent 2px 23px),conic-gradient(transparent 55%,var(--radar-fill,#5eead421) 70%,transparent 70%);mask-image:radial-gradient(black,transparent 72%)}
 h1,h2{line-height:1.15;letter-spacing:-.035em;margin:12px 0;text-wrap:balance}
 h1{font-size:clamp(29px,4vw,44px);max-width:32ch}
 h2{font-size:clamp(22px,3vw,28px)}
@@ -140,13 +140,30 @@ dd{margin:3px 0 0;font-weight:600}
 .case-intro>div{flex:1;min-width:0}
 .locator{margin:0;width:32%;padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
 .locator svg{display:block;width:100%;margin:0;color:#456681;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8.333% 20%}
-.light .locator svg{color:#a3bed1}
+.light .locator svg{color:#7396ad}
 .locator figcaption{margin-top:8px;display:flex;justify-content:space-between;gap:6px;color:var(--sub);font-size:13px;flex-wrap:wrap}
 .locator strong{color:var(--mint)}
 @media(max-width:700px){
   .case-intro{display:block}
   .locator{width:100%;padding:12px}
   .locator svg{max-width:290px;margin:auto}
+}
+
+@media screen {
+  .light header,.light .tabs{background:var(--panel)}
+  .light header{box-shadow:0 2px 8px #14334a08}
+  .light .hero,.light aside,.light dl,.light .locator{box-shadow:0 4px 14px #14334a0a}
+  .light .hero{--radar-line:#00796d20;--radar-fill:#00796d12}
+  .light .cta a{color:#fff}
+  .light .cta a:hover{filter:none;background:#005c55}
+  .light :is(input,select,#theme,#filters button,.chronology button){border-color:#8195a7}
+  .light input::placeholder{color:var(--sub);opacity:1}
+  .light :is(#theme,#filters button,.chronology button):hover,.light a.incident:hover{background:#e1f3f0}
+  .light .badge{background:color-mix(in srgb,var(--tone) 8%,white);border-color:color-mix(in srgb,var(--tone) 23%,white)}
+  .light .story .toggle{background:#e0f4ef;border-color:#8dc9bf}
+  .light .story[open] .toggle,.light .story summary:hover .toggle{background:var(--mint);color:white}
+  .light .locator{background:linear-gradient(#f6fbff,#fff)}
+  .light .locator canvas{box-shadow:0 4px 14px #21476424,0 0 0 1px #668da5}
 }
 article,article:first-of-type{padding:0}
 .story{margin:0;color:var(--ink);font:inherit}
@@ -175,8 +192,9 @@ article,article:first-of-type{padding:0}
 <article id="story-1"><details class="story"><summary><h2><small>01 &nbsp; / &nbsp; Identity</small>Two MIT Kerberos flaws could disrupt sign-ins</h2><span class="toggle" aria-hidden="true"></span></summary><p>Two of the five MIT Kerberos flaws published on 15 December could interrupt the service that handles sign-ins. The disclosures concern MIT krb5 and do not establish whether Microsoft Active Directory is affected.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/e329d750a71411c269ca67016a4db6f8e0a68860">CVE records · 15 Dec ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt">MIT advisory · verification and administration ↗</a> <a rel="noreferrer" href="https://web.mit.edu/kerberos/krb5-1.22/">MIT release information ↗</a></div></details></article><article id="story-2"><details class="story"><summary><h2><small>02 &nbsp; / &nbsp; Application infrastructure</small>SQL Server driver flaw can interrupt Node.js applications</h2><span class="toggle" aria-hidden="true"></span></summary><p>The Node.js SQL Server driver tedious could cause applications to freeze or crash when connected to a malicious or impersonated server. The project published a high-severity advisory on 14 December.</p><div class="links"><a rel="noreferrer" href="https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg">Maintainer advisory · 14 Dec ↗</a></div></details></article><article id="story-3"><details class="story"><summary><h2><small>03 &nbsp; / &nbsp; Web security</small>WordPress UserPro disclosure raises account privilege concerns</h2><span class="toggle" aria-hidden="true"></span></summary><p>A flaw in social sign-in could give users more permissions than intended on WordPress sites running UserPro through version 5.1.17. The vulnerability is tracked as CVE-2026-120523.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/43688e7b79732f8627dc1fddd22047d29bbf0bac">CVE publication · 15 Dec ↗</a></div></details></article><article id="story-4"><details class="story"><summary><h2><small>04 &nbsp; / &nbsp; Industrial security</small>Authentication flaw affects Mitsubishi Electric GX Works3</h2><span class="toggle" aria-hidden="true"></span></summary><p>A local authentication weakness in Mitsubishi Electric’s GX Works3 engineering software could affect sensitive industrial control projects. The disclosure identifies the flaw as CVE-2026-128787.</p><div class="links"><a rel="noreferrer" href="https://github.com/CVEProject/cvelistV5/commit/6f2d8bc37d7e169551203a779aed26a23ab4a983">CVE publication · 15 Dec ↗</a> <a rel="noreferrer" href="https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf">Mitsubishi Electric advisory ↗</a></div></details></article><p class="note">Coverage was limited to CVE and GitHub advisory records. NCSC and wider news feeds could not be checked. Publication dates do not establish incident dates. Active exploitation was not verified.</p><nav><a href="../../../digests/2026/12/2026-12-14.html">← Older · 14 Dec</a></nav></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
-  document.querySelector('meta[name=theme-color]').content = light ? '#f7fafc' : '#090f1c';
+  document.querySelector('meta[name=theme-color]').content = light ? '#ffffff' : '#090f1c';
   document.body.classList.toggle('light', light);
+  window.dispatchEvent(new CustomEvent('pulse-theme', {detail:light}));
   theme.textContent = light ? 'Dark mode' : 'Light mode';
 }
 try { applyTheme(localStorage.getItem('pulse-mode') === 'light'); } catch {}
