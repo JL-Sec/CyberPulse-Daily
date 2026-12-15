@@ -108,7 +108,9 @@ land and admin-0 data. Coordinates are two units per degree from 180°W, 90°N.
 
 Each mapped report includes an interactive globe. Drag it or use the arrow
 keys, then select Re-centre globe or press Home to return to the country.
-Reduced motion skips the opening turn. Printing and browsers without canvas
+After four seconds of inactivity the globe slowly sweeps 22 degrees each way
+over a 100-second cycle. Pause motion stops the drift. Going off screen or
+hiding the tab suspends it. Reduced motion skips both automatic movements. Printing and browsers without canvas
 or JavaScript use the flat map. The globe uses an orthographic projection
 and embeds Natural Earth country boundaries and Antarctic outlines from
 `globe.json` at the same scale as `world.json`. No tiles are fetched.
