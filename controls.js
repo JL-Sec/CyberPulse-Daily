@@ -32,52 +32,119 @@ if (search) {
 }
 const edition = document.querySelector('.edition-date time');
 const filters = document.getElementById('filters');
-if (edition || filters) {
+function londonDate(now) {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
-  }).formatToParts(new Date());
+  }).formatToParts(now);
   const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
-  const today = [uk.year, uk.month, uk.day].join('-');
-  for (const row of document.querySelectorAll('[data-update]')) {
-    const ago = (Date.parse(today) - Date.parse(row.dataset.update)) / 86400000;
-    if (ago === 0 || ago === 1) {
-      const label = document.createElement('div');
-      label.className = 'recent';
-      label.textContent = ago ? 'Updated yesterday' : 'Updated today';
-      row.querySelector('time').after(label);
-    }
-  }
-  if (edition && edition.dateTime === today) {
+  return [uk.year, uk.month, uk.day].join('-');
+}
+
+if (edition && edition.dateTime === londonDate(Date.now())) {
     document.getElementById('edition-heading').textContent = 'Today’s briefing';
     document.querySelector('.cta a').textContent = 'Read today’s briefing →';
-  }
 }
 
 if (filters) {
   const query = filters.querySelector('input');
   const choices = [...filters.querySelectorAll('select')];
-  const cases = [...document.querySelectorAll('a.incident')];
+  const reports = document.getElementById('reports');
+  const cases = [...reports.querySelectorAll('a.incident')];
+  const order = document.getElementById('order');
   const total = document.getElementById('total');
+  const ukDay = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'Europe/London', day:'numeric', month:'short', year:'numeric'
+  });
+  const dateOnly = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'UTC', day:'numeric', month:'short', year:'numeric'
+  });
+  function statusRank(row) {
+    const state = row.dataset.state;
+    if (state === 'Investigating') return 0;
+    return ['Ongoing','Active','Notifying','Recovering','Recovery unconfirmed'].includes(state) ? 1 : 2;
+  }
+  const sorts = {
+    latest: () => 0, // The static page is already ordered by activity.
+    oldest: (a,b) => a.dataset.activity.localeCompare(b.dataset.activity),
+    disclosure: (a,b) => b.dataset.disclosed.localeCompare(a.dataset.disclosed),
+    name: (a,b) => a.dataset.name.localeCompare(b.dataset.name,'en-GB'),
+    active: (a,b) => statusRank(a) - statusRank(b)
+  };
+
+  let displayedDay;
   function refresh() {
-    let count = 0;
+    const now = Date.now();
+    const today = ukDay.format(now);
+    // Subtract a calendar day, including on UK clock-change weekends.
+    displayedDay = londonDate(now);
+    const yesterday = dateOnly.format(Date.parse(displayedDay) - 86400000);
     const term = query.value.trim().toLowerCase();
-    for (const row of cases) {
-      const text = row.textContent + ' ' + row.dataset.actor;
+    const content = document.createDocumentFragment();
+    const byDisclosure = order.value === 'disclosure';
+    document.getElementById('date-label').textContent = byDisclosure ? 'First disclosure' : 'CyberPulse activity';
+    let count = 0, previous = '';
+    for (const row of [...cases].sort(sorts[order.value])) {
+      const data = row.dataset;
+      const day = ukDay.format(Date.parse(data.activity));
+      const age = now - Date.parse(data.activity);
+      const badge = row.querySelector('.fresh');
+      badge.hidden = age < 0 || age >= 86400000;
+      badge.textContent = data.kind === 'Added' ? 'NEW' : 'UPDATED';
+      const time = row.querySelector('time');
+      if (byDisclosure) {
+        time.textContent = data.disclosed ? 'Disclosed ' + dateOnly.format(Date.parse(data.disclosed)) : 'Disclosure unknown';
+        if (data.disclosed) time.dateTime = data.disclosed;
+        else time.removeAttribute('datetime');
+      } else {
+        time.dateTime = data.activity;
+        time.textContent = data.kind + ' ' + day;
+      }
+      const text = [data.name,data.actor,data.country,data.sector,data.state,row.querySelector('.route').textContent].join(' ');
       row.hidden = !text.toLowerCase().includes(term) ||
-        choices.some(s => s.value && row.dataset[s.dataset.key] !== s.value);
-      if (!row.hidden) count++;
+        choices.some(s => s.value && data[s.dataset.key] !== s.value);
+      if (!row.hidden) {
+        count++;
+        const group = day === today ? 'Today' : day === yesterday ? 'Yesterday' : 'Earlier incidents';
+        if (order.value === 'latest' && group !== previous) {
+          const heading = document.createElement('h3');
+          heading.textContent = group;
+          content.append(heading);
+          previous = group;
+        }
+      }
+      content.append(row);
     }
+    reports.replaceChildren(content);
     total.textContent = count ? count + (count === 1 ? ' incident' : ' incidents') : 'No matching incidents. Try resetting the filters.';
   }
   filters.hidden = false;
-  filters.oninput = refresh;
+  document.getElementById('order-label').hidden = false;
+  filters.oninput = order.onchange = refresh;
   filters.querySelector('button').onclick = () => {
     query.value = '';
     choices.forEach(s => { s.value = ''; });
+    order.value = 'latest';
     refresh();
     query.focus();
   };
-  refresh();
+  let timer;
+  function syncDates() {
+    clearTimeout(timer);
+    if (document.hidden) return;
+    const now = Date.now();
+    if (displayedDay !== londonDate(now)) refresh();
+    // Keep keyboard focus on the current row when badges expire.
+    let delay = 60000;
+    for (const row of cases) {
+      const age = now - Date.parse(row.dataset.activity);
+      row.querySelector('.fresh').hidden = age < 0 || age >= 86400000;
+      if (age >= 0 && age < 86400000) delay = Math.min(delay, 86400000 - age);
+    }
+    timer = setTimeout(syncDates, delay);
+  }
+  document.addEventListener('visibilitychange', syncDates);
+  window.addEventListener('pageshow', syncDates);
+  syncDates();
 }
 
 const reverse = document.getElementById('reverse');

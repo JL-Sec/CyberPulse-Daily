@@ -122,6 +122,41 @@ class Site(unittest.TestCase):
             self.assertIn(f'href="{slug}.html"', generated["breaches/index.html"])
             self.assertEqual(report.count("<li>"), len(case["timeline"]))
 
+    def test_activity_order(self):
+        cases = build.read_cases()
+        a, b = list(cases)[:2]
+        cases = {a: cases[a], b: cases[b]}
+        for day, case in enumerate(cases.values(), 1):
+            case.pop("updated_at", None)
+            case["added_at"] = f"2026-12-0{day}T12:00:00Z"
+        cases[a]["reviewed"] = "2026-12-04"
+
+        def position_order():
+            page = build.tracker_pages(cases)["breaches/index.html"]
+            return sorted(cases, key=lambda slug: page.index(f'href="{slug}.html"'))
+
+        self.assertEqual(position_order(), [b, a])
+        cases[a]["updated_at"] = "2026-12-03T12:00:00Z"
+        self.assertEqual(position_order(), [a, b])
+        for invalid in ("2026-12-01T12:00:00Z", "2026-12-01", "2026-02-30T00:00:00Z"):
+            cases[a]["updated_at"] = invalid
+            with self.assertRaises(ValueError):
+                build.activity(cases[a])
+
+    def test_breach_requires_report(self):
+        import json
+        import tempfile
+        path = next((build.ROOT / "editions").glob("*.json"))
+        edition = json.loads(path.read_text(encoding="utf8"))
+        story = edition["stories"][0]
+        story["tag"] = "Breach"
+        story.pop("incident", None)
+        with tempfile.TemporaryDirectory() as folder:
+            draft = type(path)(folder) / path.name
+            draft.write_text(json.dumps(edition), encoding="utf8")
+            with self.assertRaisesRegex(ValueError, "needs an incident report"):
+                build.load(draft, {})
+
     def test_escaping(self):
         self.assertIn("&lt;svg", build.badge("<svg>"))
         case = next(iter(build.read_cases().values()))

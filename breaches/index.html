@@ -91,7 +91,7 @@ article{scroll-margin-top:16px}
 #filters input{flex:2 1 215px;min-width:0}
 select{font:inherit;font-size:14px;padding:10px 8px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;flex:1 1 125px;min-width:0}
 #total,.columns,.incident time,.route,dt,details{font-size:14px;color:var(--sub)}
-.incident{display:grid;align-items:center;grid-template-columns:1.5fr 1fr 1fr 112px;gap:12px;border-bottom:1px solid var(--line);padding:16px 12px}
+.incident{display:grid;align-items:center;grid-template-columns:1.5fr 1fr 1fr 172px;gap:12px;border-bottom:1px solid var(--line);padding:16px 12px}
 a.incident{color:var(--ink);text-decoration:none;background:var(--panel)}
 a.incident:hover strong,summary{color:var(--mint);cursor:pointer}
 .incident time{text-align:right}
@@ -105,7 +105,21 @@ dd{margin:3px 0 0;font-weight:600}
 .history li{position:relative}
 .history li:before{content:"";position:absolute;top:7px;left:-24px;width:10px;height:10px;background:var(--mint);border-radius:100%}
 .history p{margin:4px 0 20px}
-.recent{color:var(--mint);font-size:12px}
+.sortbar,.sortbar label{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;color:var(--sub);font-size:14px}
+.sortbar{margin:14px 0}
+.sortbar select{flex:auto}
+#total{margin:0}
+#reports h3{margin:16px 0 6px}
+.fresh{display:inline-block;vertical-align:middle;padding:2px 6px;border-radius:5px;font:700 10px/1.4 system-ui;letter-spacing:.6px;color:var(--mint);background:color-mix(in srgb,currentColor 11%,transparent)}
+[data-kind="Updated"] .fresh{color:#90caff}
+.light [data-kind="Updated"] .fresh{color:#095b97}
+.columns span:last-child{text-align:right}
+@media(max-width:740px){
+  .sortbar label{flex:auto}
+  .sortbar select{min-width:0;width:170px}
+  .incident .when time,.incident .when sub{font-size:12px}
+}
+@media print{#order-label{display:none}}
 @media(max-width:740px){
   .incident{grid-template-columns:1fr auto;gap:6px;padding:14px 10px}
   .columns{display:none}
@@ -193,25 +207,29 @@ dd{margin:3px 0 0;font-weight:600}
 <body><header><div><div class="masthead"><a class="brand" href="../index.html"><svg viewBox="0 0 36 28" width="36" height="28" aria-hidden="true"><path d="M1 15h8l5-12 7 22 5-14 3 4h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Cyber<span>Pulse</span></a><small>Daily Cyber Intelligence</small></div>
 <button hidden id="theme">Light mode</button></div><nav class="tabs" aria-label="Main"><a href="../index.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>Daily briefing</a><a href="../breaches/index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L20 6V12Q20 18 12 22Q4 18 4 12V6Z M9 12L11 14L15 10"/></svg>Breach Intelligence</a><a href="../index.html#archive"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4H21V9H3Z M5 9V20H19V9 M10 13H14"/></svg>Archive</a></nav></header>
 <main><div id="offline" hidden role="status">Offline · Showing a saved copy</div><small>Incident tracker</small>
-<h1>Breach Intelligence</h1><p class="note">Follow disclosures, investigations and recovery. Status reflects the last cited update, which may be earlier than the latest review.</p>
+<h1>Breach Intelligence</h1><p class="note">New reports and significant developments appear first. NEW and UPDATED badges last 24 hours. Routine checks don’t change the order.</p>
 <div id="filters" hidden><input type="search" aria-label="Search incidents" placeholder="Organisation, actor or access…"><select aria-label="Filter by country" data-key="country"><option value="">All countries</option><option>Australia</option><option>Canada</option><option>Germany</option><option>Ireland</option><option>Japan</option><option>Netherlands</option><option>Spain</option><option>Switzerland</option><option>UK</option><option>US</option></select><select aria-label="Filter by sector" data-key="sector"><option value="">All sectors</option><option>Education</option><option>Energy</option><option>Gaming</option><option>Industrial</option><option>Payments</option><option>Professional services</option><option>Retail</option><option>Technology</option><option>Transport</option></select><select aria-label="Filter by status" data-key="state"><option value="">All statuses</option><option>Contained</option><option>Impact assessed</option><option>Investigating</option><option>Notifying</option><option>Recovering</option><option>Recovery unconfirmed</option><option>Remediated</option><option>Restored</option></select><button type="button">Reset</button></div>
-<p id="total" role="status">14 incidents</p>
-<div class="incident columns" aria-hidden="true"><span>Organisation</span><span>Access or exposure</span><span>Last known status</span><span>Last update</span></div>
-<a class="incident" href="barnes-noble.html" data-country="US" data-sector="Retail" data-state="Notifying" data-actor="Unknown" data-update="2026-12-15">
-<strong>Barnes &amp; Noble<sub>US · Retail</sub></strong><span class="route">Supplier exposure</span><span class="badge gold">Notifying</span><div class="when"><time datetime="2026-12-15">15 Dec 2026</time></div></a><a class="incident" href="deutz-serdia.html" data-country="Germany" data-sector="Industrial" data-state="Recovery unconfirmed" data-actor="Unknown" data-update="2026-12-15">
-<strong>DEUTZ SerDia<sub>Germany · Industrial</sub></strong><span class="route">Software supply chain</span><span class="badge blue">Recovery unconfirmed</span><div class="when"><time datetime="2026-12-15">15 Dec 2026</time></div></a><a class="incident" href="redsys.html" data-country="Spain" data-sector="Payments" data-state="Contained" data-actor="Unknown" data-update="2026-12-15">
-<strong>Redsys<sub>Spain · Payments</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15">15 Dec 2026</time></div></a><a class="incident" href="trend-micro.html" data-country="Japan" data-sector="Technology" data-state="Contained" data-actor="Unknown" data-update="2026-12-15">
-<strong>Trend Micro<sub>Japan · Technology</sub></strong><span class="route">Web vulnerability</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15">15 Dec 2026</time></div></a><a class="incident" href="woolworths-december.html" data-country="Australia" data-sector="Retail" data-state="Recovering" data-actor="Unknown" data-update="2026-12-15">
-<strong>Woolworths Group<sub>Australia · Retail</sub></strong><span class="route">Unknown</span><span class="badge blue">Recovering</span><div class="when"><time datetime="2026-12-15">15 Dec 2026</time></div></a><a class="incident" href="deloitte-us.html" data-country="US" data-sector="Professional services" data-state="Contained" data-actor="Unknown" data-update="2026-12-14">
-<strong>Deloitte US<sub>US · Professional services</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-14">14 Dec 2026</time></div></a><a class="incident" href="uk-energy.html" data-country="UK" data-sector="Energy" data-state="Impact assessed" data-actor="Russian FSB (UK assessment)" data-update="2026-12-14">
-<strong>UK energy sector<sub>UK · Energy</sub></strong><span class="route">Unknown</span><span class="badge blue">Impact assessed</span><div class="when"><time datetime="2026-12-14">14 Dec 2026</time></div></a><a class="incident" href="ryanair.html" data-country="Ireland" data-sector="Transport" data-state="Investigating" data-actor="Unknown" data-update="2026-12-11">
-<strong>Ryanair<sub>Ireland · Transport</sub></strong><span class="route">Supplier exposure</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-11">11 Dec 2026</time></div></a><a class="incident" href="nestle.html" data-country="Switzerland" data-sector="Retail" data-state="Investigating" data-actor="Emperador and The CABAL (alleged)" data-update="2026-12-10">
-<strong>Nestlé<sub>Switzerland · Retail</sub></strong><span class="route">Unknown</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-10">10 Dec 2026</time></div></a><a class="incident" href="australia-post.html" data-country="Australia" data-sector="Transport" data-state="Contained" data-actor="Unknown" data-update="2026-12-08">
-<strong>Australia Post<sub>Australia · Transport</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-08">8 Dec 2026</time></div></a><a class="incident" href="rotterdam.html" data-country="Netherlands" data-sector="Transport" data-state="Investigating" data-actor="Unknown" data-update="2026-12-03">
-<strong>Port of Rotterdam Authority<sub>Netherlands · Transport</sub></strong><span class="route">Unknown</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-03">3 Dec 2026</time></div></a><a class="incident" href="1password.html" data-country="Canada" data-sector="Technology" data-state="Contained" data-actor="Unknown" data-update="2026-12-01">
-<strong>1Password<sub>Canada · Technology</sub></strong><span class="route">Compromised account</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-01">1 Dec 2026</time></div></a><a class="incident" href="jagex.html" data-country="UK" data-sector="Gaming" data-state="Restored" data-actor="Unknown" data-update="2026-11-30">
-<strong>Jagex<sub>UK · Gaming</sub></strong><span class="route">Unknown</span><span class="badge mint">Restored</span><div class="when"><time datetime="2026-11-30">30 Nov 2026</time></div></a><a class="incident" href="turnitin.html" data-country="US" data-sector="Education" data-state="Remediated" data-actor="Unknown" data-update="2026-11-30">
-<strong>Turnitin<sub>US · Education</sub></strong><span class="route">Software vulnerability</span><span class="badge mint">Remediated</span><div class="when"><time datetime="2026-11-30">30 Nov 2026</time></div></a>
+<div class="sortbar"><p id="total" role="status">14 incidents</p>
+<label hidden id="order-label">Sort by <select id="order">
+<option value="latest">Latest activity</option><option value="disclosure">Latest disclosed</option>
+<option value="oldest">Oldest first</option><option value="name">Organisation A–Z</option>
+<option value="active">Active investigations first</option></select></label></div>
+<div class="incident columns" aria-hidden="true"><span>Organisation</span><span>Access or exposure</span><span>Last known status</span><span id="date-label">CyberPulse activity</span></div>
+<div id="reports"><a class="incident" href="deutz-serdia.html" data-country="Germany" data-sector="Industrial" data-state="Recovery unconfirmed" data-actor="Unknown" data-name="DEUTZ SerDia" data-activity="2026-12-16T07:07:17Z" data-kind="Added" data-disclosed="2026-12-14">
+<strong>DEUTZ SerDia <span class="fresh" hidden></span><sub>Germany · Industrial</sub></strong><span class="route">Software supply chain</span><span class="badge blue">Recovery unconfirmed</span><div class="when"><time datetime="2026-12-16T07:07:17Z">Added 16 Dec 2026</time><sub>Evidence 15 Dec 2026</sub></div></a><a class="incident" href="redsys.html" data-country="Spain" data-sector="Payments" data-state="Contained" data-actor="Unknown" data-name="Redsys" data-activity="2026-12-16T07:07:17Z" data-kind="Added" data-disclosed="2026-12-14">
+<strong>Redsys <span class="fresh" hidden></span><sub>Spain · Payments</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-16T07:07:17Z">Added 16 Dec 2026</time><sub>Evidence 15 Dec 2026</sub></div></a><a class="incident" href="woolworths-december.html" data-country="Australia" data-sector="Retail" data-state="Recovering" data-actor="Unknown" data-name="Woolworths Group" data-activity="2026-12-16T07:07:17Z" data-kind="Added" data-disclosed="2026-12-04">
+<strong>Woolworths Group <span class="fresh" hidden></span><sub>Australia · Retail</sub></strong><span class="route">Unknown</span><span class="badge blue">Recovering</span><div class="when"><time datetime="2026-12-16T07:07:17Z">Added 16 Dec 2026</time><sub>Evidence 15 Dec 2026</sub></div></a><a class="incident" href="barnes-noble.html" data-country="US" data-sector="Retail" data-state="Notifying" data-actor="Unknown" data-name="Barnes &amp; Noble" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-14">
+<strong>Barnes &amp; Noble <span class="fresh" hidden></span><sub>US · Retail</sub></strong><span class="route">Supplier exposure</span><span class="badge gold">Notifying</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 15 Dec 2026</sub></div></a><a class="incident" href="trend-micro.html" data-country="Japan" data-sector="Technology" data-state="Contained" data-actor="Unknown" data-name="Trend Micro" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-15">
+<strong>Trend Micro <span class="fresh" hidden></span><sub>Japan · Technology</sub></strong><span class="route">Web vulnerability</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 15 Dec 2026</sub></div></a><a class="incident" href="deloitte-us.html" data-country="US" data-sector="Professional services" data-state="Contained" data-actor="Unknown" data-name="Deloitte US" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-11">
+<strong>Deloitte US <span class="fresh" hidden></span><sub>US · Professional services</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 14 Dec 2026</sub></div></a><a class="incident" href="uk-energy.html" data-country="UK" data-sector="Energy" data-state="Impact assessed" data-actor="Russian FSB (UK assessment)" data-name="UK energy sector" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-14">
+<strong>UK energy sector <span class="fresh" hidden></span><sub>UK · Energy</sub></strong><span class="route">Unknown</span><span class="badge blue">Impact assessed</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 14 Dec 2026</sub></div></a><a class="incident" href="ryanair.html" data-country="Ireland" data-sector="Transport" data-state="Investigating" data-actor="Unknown" data-name="Ryanair" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-11">
+<strong>Ryanair <span class="fresh" hidden></span><sub>Ireland · Transport</sub></strong><span class="route">Supplier exposure</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 11 Dec 2026</sub></div></a><a class="incident" href="nestle.html" data-country="Switzerland" data-sector="Retail" data-state="Investigating" data-actor="Emperador and The CABAL (alleged)" data-name="Nestlé" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-08">
+<strong>Nestlé <span class="fresh" hidden></span><sub>Switzerland · Retail</sub></strong><span class="route">Unknown</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 10 Dec 2026</sub></div></a><a class="incident" href="australia-post.html" data-country="Australia" data-sector="Transport" data-state="Contained" data-actor="Unknown" data-name="Australia Post" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-12-08">
+<strong>Australia Post <span class="fresh" hidden></span><sub>Australia · Transport</sub></strong><span class="route">Unknown</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 8 Dec 2026</sub></div></a><a class="incident" href="rotterdam.html" data-country="Netherlands" data-sector="Transport" data-state="Investigating" data-actor="Unknown" data-name="Port of Rotterdam Authority" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-11-30">
+<strong>Port of Rotterdam Authority <span class="fresh" hidden></span><sub>Netherlands · Transport</sub></strong><span class="route">Unknown</span><span class="badge gold">Investigating</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 3 Dec 2026</sub></div></a><a class="incident" href="1password.html" data-country="Canada" data-sector="Technology" data-state="Contained" data-actor="Unknown" data-name="1Password" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-11-25">
+<strong>1Password <span class="fresh" hidden></span><sub>Canada · Technology</sub></strong><span class="route">Compromised account</span><span class="badge mint">Contained</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 1 Dec 2026</sub></div></a><a class="incident" href="jagex.html" data-country="UK" data-sector="Gaming" data-state="Restored" data-actor="Unknown" data-name="Jagex" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-11-28">
+<strong>Jagex <span class="fresh" hidden></span><sub>UK · Gaming</sub></strong><span class="route">Unknown</span><span class="badge mint">Restored</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 30 Nov 2026</sub></div></a><a class="incident" href="turnitin.html" data-country="US" data-sector="Education" data-state="Remediated" data-actor="Unknown" data-name="Turnitin" data-activity="2026-12-15T21:19:38Z" data-kind="Added" data-disclosed="2026-11-23">
+<strong>Turnitin <span class="fresh" hidden></span><sub>US · Education</sub></strong><span class="route">Software vulnerability</span><span class="badge mint">Remediated</span><div class="when"><time datetime="2026-12-15T21:19:38Z">Added 15 Dec 2026</time><sub>Evidence 30 Nov 2026</sub></div></a></div>
 <details><summary>How we assess evidence</summary><p>Confirmed means we checked a primary statement. Reported relies on published journalism. Alleged means a claim is unverified. Unknown means the evidence is insufficient. Supplier exposure identifies where data was held, without assuming how the supplier was compromised.</p></details></main><footer>CyberPulse &nbsp; / &nbsp; Independent cybersecurity digest · UK time</footer>
 <script>const theme = document.getElementById('theme');
 function applyTheme(light) {
@@ -247,52 +265,119 @@ if (search) {
 }
 const edition = document.querySelector('.edition-date time');
 const filters = document.getElementById('filters');
-if (edition || filters) {
+function londonDate(now) {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
-  }).formatToParts(new Date());
+  }).formatToParts(now);
   const uk = Object.fromEntries(parts.map(part => [part.type, part.value]));
-  const today = [uk.year, uk.month, uk.day].join('-');
-  for (const row of document.querySelectorAll('[data-update]')) {
-    const ago = (Date.parse(today) - Date.parse(row.dataset.update)) / 86400000;
-    if (ago === 0 || ago === 1) {
-      const label = document.createElement('div');
-      label.className = 'recent';
-      label.textContent = ago ? 'Updated yesterday' : 'Updated today';
-      row.querySelector('time').after(label);
-    }
-  }
-  if (edition && edition.dateTime === today) {
+  return [uk.year, uk.month, uk.day].join('-');
+}
+
+if (edition && edition.dateTime === londonDate(Date.now())) {
     document.getElementById('edition-heading').textContent = 'Today’s briefing';
     document.querySelector('.cta a').textContent = 'Read today’s briefing →';
-  }
 }
 
 if (filters) {
   const query = filters.querySelector('input');
   const choices = [...filters.querySelectorAll('select')];
-  const cases = [...document.querySelectorAll('a.incident')];
+  const reports = document.getElementById('reports');
+  const cases = [...reports.querySelectorAll('a.incident')];
+  const order = document.getElementById('order');
   const total = document.getElementById('total');
+  const ukDay = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'Europe/London', day:'numeric', month:'short', year:'numeric'
+  });
+  const dateOnly = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'UTC', day:'numeric', month:'short', year:'numeric'
+  });
+  function statusRank(row) {
+    const state = row.dataset.state;
+    if (state === 'Investigating') return 0;
+    return ['Ongoing','Active','Notifying','Recovering','Recovery unconfirmed'].includes(state) ? 1 : 2;
+  }
+  const sorts = {
+    latest: () => 0, // The static page is already ordered by activity.
+    oldest: (a,b) => a.dataset.activity.localeCompare(b.dataset.activity),
+    disclosure: (a,b) => b.dataset.disclosed.localeCompare(a.dataset.disclosed),
+    name: (a,b) => a.dataset.name.localeCompare(b.dataset.name,'en-GB'),
+    active: (a,b) => statusRank(a) - statusRank(b)
+  };
+
+  let displayedDay;
   function refresh() {
-    let count = 0;
+    const now = Date.now();
+    const today = ukDay.format(now);
+    // Subtract a calendar day, including on UK clock-change weekends.
+    displayedDay = londonDate(now);
+    const yesterday = dateOnly.format(Date.parse(displayedDay) - 86400000);
     const term = query.value.trim().toLowerCase();
-    for (const row of cases) {
-      const text = row.textContent + ' ' + row.dataset.actor;
+    const content = document.createDocumentFragment();
+    const byDisclosure = order.value === 'disclosure';
+    document.getElementById('date-label').textContent = byDisclosure ? 'First disclosure' : 'CyberPulse activity';
+    let count = 0, previous = '';
+    for (const row of [...cases].sort(sorts[order.value])) {
+      const data = row.dataset;
+      const day = ukDay.format(Date.parse(data.activity));
+      const age = now - Date.parse(data.activity);
+      const badge = row.querySelector('.fresh');
+      badge.hidden = age < 0 || age >= 86400000;
+      badge.textContent = data.kind === 'Added' ? 'NEW' : 'UPDATED';
+      const time = row.querySelector('time');
+      if (byDisclosure) {
+        time.textContent = data.disclosed ? 'Disclosed ' + dateOnly.format(Date.parse(data.disclosed)) : 'Disclosure unknown';
+        if (data.disclosed) time.dateTime = data.disclosed;
+        else time.removeAttribute('datetime');
+      } else {
+        time.dateTime = data.activity;
+        time.textContent = data.kind + ' ' + day;
+      }
+      const text = [data.name,data.actor,data.country,data.sector,data.state,row.querySelector('.route').textContent].join(' ');
       row.hidden = !text.toLowerCase().includes(term) ||
-        choices.some(s => s.value && row.dataset[s.dataset.key] !== s.value);
-      if (!row.hidden) count++;
+        choices.some(s => s.value && data[s.dataset.key] !== s.value);
+      if (!row.hidden) {
+        count++;
+        const group = day === today ? 'Today' : day === yesterday ? 'Yesterday' : 'Earlier incidents';
+        if (order.value === 'latest' && group !== previous) {
+          const heading = document.createElement('h3');
+          heading.textContent = group;
+          content.append(heading);
+          previous = group;
+        }
+      }
+      content.append(row);
     }
+    reports.replaceChildren(content);
     total.textContent = count ? count + (count === 1 ? ' incident' : ' incidents') : 'No matching incidents. Try resetting the filters.';
   }
   filters.hidden = false;
-  filters.oninput = refresh;
+  document.getElementById('order-label').hidden = false;
+  filters.oninput = order.onchange = refresh;
   filters.querySelector('button').onclick = () => {
     query.value = '';
     choices.forEach(s => { s.value = ''; });
+    order.value = 'latest';
     refresh();
     query.focus();
   };
-  refresh();
+  let timer;
+  function syncDates() {
+    clearTimeout(timer);
+    if (document.hidden) return;
+    const now = Date.now();
+    if (displayedDay !== londonDate(now)) refresh();
+    // Keep keyboard focus on the current row when badges expire.
+    let delay = 60000;
+    for (const row of cases) {
+      const age = now - Date.parse(row.dataset.activity);
+      row.querySelector('.fresh').hidden = age < 0 || age >= 86400000;
+      if (age >= 0 && age < 86400000) delay = Math.min(delay, 86400000 - age);
+    }
+    timer = setTimeout(syncDates, delay);
+  }
+  document.addEventListener('visibilitychange', syncDates);
+  window.addEventListener('pageshow', syncDates);
+  syncDates();
 }
 
 const reverse = document.getElementById('reverse');

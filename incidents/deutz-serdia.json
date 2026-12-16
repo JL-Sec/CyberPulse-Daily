@@ -37,5 +37,7 @@
       "label": "Microsoft Threat Intelligence · 14 Dec 2026",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     }
-  ]
+  ],
+  "added_at": "2026-12-16T07:07:17Z",
+  "disclosed_on": "2026-12-14"
 }

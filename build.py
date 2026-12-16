@@ -4,7 +4,7 @@ import hashlib
 import json
 import math
 import re
-from datetime import date
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -88,6 +88,8 @@ def load(path, cases):
         body = "".join(f"<p>{safe(p)}</p>" for p in story["paragraphs"])
         links = " ".join(source(s) for s in story["sources"])
         tag = story.get("tag", story["topic"])
+        if tag.casefold() == "breach" and not story.get("incident"):
+            raise ValueError(f"Breach story {n} in {path} needs an incident report")
         badges.append(badge(tag))
         text.append(tag)
         if "incident" in story:
@@ -207,11 +209,29 @@ def archive(days):
     return page("Daily Cyber Intelligence", body + "</section>", "index.html")
 
 
+def activity(case):
+    """Only publication and material changes affect ordering."""
+    added = case["added_at"]
+    latest = case.get("updated_at", added)
+    for stamp in (added, latest):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", stamp):
+            raise ValueError("Expected a UTC publication timestamp ending in Z")
+        datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
+    if "updated_at" in case and latest <= added:
+        raise ValueError("Update must follow publication")
+    return latest
+
+
 def read_cases():
     cases = {}
     for p in sorted((ROOT / "incidents").glob("*.json")):
         item = json.loads(p.read_text(encoding="utf8"))
+        activity(item)
         dates = [date.fromisoformat(e["date"]) for e in item["timeline"]]
+        if item.get("disclosed_on"):
+            disclosed = date.fromisoformat(item["disclosed_on"])
+            if disclosed.isoformat() != item["disclosed_on"] or disclosed > dates[-1]:
+                raise ValueError(f"Check disclosure date in {p}")
         if (
             not re.fullmatch("[a-z0-9-]+", p.stem)
             or p.stem == "index"
@@ -305,6 +325,7 @@ def case_page(c):
 <div class="chronology"><h2>Incident timeline</h2><button hidden id="reverse">Newest first</button></div><ol class="history">{timeline}</ol>
 <aside><small>Defensive priority</small><p>{safe(c["priority"])}</p></aside>
 <h2>Evidence</h2><p>{confidence} · Sources reviewed {pretty(c["reviewed"])}</p>
+<p class="note">First known disclosure · {pretty(c["disclosed_on"]) if c.get("disclosed_on") else "Unknown"}</p>
 <p class="note">Confidence concerns the incident itself. Attribution and scope may change. Dates include disclosures and follow-up reporting.</p>
 <div class="links">{evidence}</div>{related}""",
         "../index.html",
@@ -321,12 +342,15 @@ def tracker_pages(cases, needs_render=None):
     pages = {}
     rows = []
     for slug, c in sorted(
-        cases.items(), key=lambda pair: pair[1]["timeline"][-1]["date"], reverse=True
+        cases.items(), key=lambda pair: (activity(pair[1]), pair[1]["timeline"][-1]["date"]), reverse=True
     ):
         path = f"breaches/{slug}.html"
         if needs_render is None or needs_render(path, [c, WORLD_HASH]):
             pages[path] = case_page(c)
         stamp = c["timeline"][-1]["date"]
+        published = activity(c)
+        kind = "Updated" if "updated_at" in c else "Added"
+        disclosed = c.get("disclosed_on", "")
         name, country, sector, access, status, actor = [
             safe(c[k])
             for k in ("name", "country", "sector", "access", "status", "actor")
@@ -338,8 +362,8 @@ def tracker_pages(cases, needs_render=None):
             if status in ("Restored", "Contained", "Remediated")
             else "blue"
         )
-        rows.append(f"""<a class="incident" href="{slug}.html" data-country="{country}" data-sector="{sector}" data-state="{status}" data-actor="{actor}" data-update="{stamp}">
-<strong>{name}<sub>{country} · {sector}</sub></strong><span class="route">{access}</span><span class="badge {tone}">{status}</span><div class="when"><time datetime="{stamp}">{pretty(stamp)}</time></div></a>""")
+        rows.append(f"""<a class="incident" href="{slug}.html" data-country="{country}" data-sector="{sector}" data-state="{status}" data-actor="{actor}" data-name="{name}" data-activity="{published}" data-kind="{kind}" data-disclosed="{disclosed}">
+<strong>{name} <span class="fresh" hidden></span><sub>{country} · {sector}</sub></strong><span class="route">{access}</span><span class="badge {tone}">{status}</span><div class="when"><time datetime="{published}">{kind} {pretty(published[:10])}</time><sub>Evidence {pretty(stamp)}</sub></div></a>""")
     filters = ""
     for field, key, label in [
         ("country", "country", "countries"),
@@ -354,11 +378,15 @@ def tracker_pages(cases, needs_render=None):
     pages["breaches/index.html"] = page(
         "Breach Intelligence",
         f"""<small>Incident tracker</small>
-<h1>Breach Intelligence</h1><p class="note">Follow disclosures, investigations and recovery. Status reflects the last cited update, which may be earlier than the latest review.</p>
+<h1>Breach Intelligence</h1><p class="note">New reports and significant developments appear first. NEW and UPDATED badges last 24 hours. Routine checks don’t change the order.</p>
 <div id="filters" hidden><input type="search" aria-label="Search incidents" placeholder="Organisation, actor or access…">{filters}<button type="button">Reset</button></div>
-<p id="total" role="status">{len(rows)} incidents</p>
-<div class="incident columns" aria-hidden="true"><span>Organisation</span><span>Access or exposure</span><span>Last known status</span><span>Last update</span></div>
-{"".join(rows)}
+<div class="sortbar"><p id="total" role="status">{len(rows)} incidents</p>
+<label hidden id="order-label">Sort by <select id="order">
+<option value="latest">Latest activity</option><option value="disclosure">Latest disclosed</option>
+<option value="oldest">Oldest first</option><option value="name">Organisation A–Z</option>
+<option value="active">Active investigations first</option></select></label></div>
+<div class="incident columns" aria-hidden="true"><span>Organisation</span><span>Access or exposure</span><span>Last known status</span><span id="date-label">CyberPulse activity</span></div>
+<div id="reports">{"".join(rows)}</div>
 <details><summary>How we assess evidence</summary><p>Confirmed means we checked a primary statement. Reported relies on published journalism. Alleged means a claim is unverified. Unknown means the evidence is insufficient. Supplier exposure identifies where data was held, without assuming how the supplier was compromised.</p></details>""",
         "../index.html",
         True,

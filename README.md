@@ -42,8 +42,7 @@ Each file in `incidents/` represents one incident. Use a permanent lower-case
 slug with letters, numbers and hyphens. Follow the existing JSON examples.
 Keep a chronological timeline of dated events and a dated HTTPS source list.
 Use the actual disclosure date when the compromise date is unknown and call
-out approximate dates in prose. The final event sets the last update and
-sort order. Set `reviewed` to the UK date the evidence was checked. Do not
+out approximate dates in prose. The final event supplies the evidence date. Set `reviewed` to the UK date the evidence was checked. Do not
 advance a timeline just because another day has passed.
 
 Use Confirmed for a checked primary statement, Reported for journalism,
@@ -52,7 +51,25 @@ attribution separately. Use Unknown for undisclosed facts. Optional `attack`
 is an analyst mapping to a supported MITRE ATT&CK technique such as T1078.
 Keep lessons defensive. Never publish personal records or leaked material.
 
-In an edition story, use `incident` with the matching slug to link both ways.
+Track specific incidents affecting named organisations. Keep broad campaigns
+in the briefing. Link stories to the matching report slug via `incident`.
+The build requires this link on every story tagged `Breach`.
+
+- Set `added_at` once when preparing a new report for publication. Use UTC
+  seconds from `date -u +%Y-%m-%dT%H:%M:%SZ`. Preserve this timestamp.
+- Set or advance `updated_at` in the same format only when publishing a
+  significant verified development. Routine checks, copy edits and links
+  from new briefings leave both timestamps unchanged.
+- Set `disclosed_on` to the first supported public disclosure or notification
+  date (YYYY-MM-DD). Omit it if unknown.
+
+Latest activity sorts by publication or material update, newest first.
+Today and Yesterday use London calendar dates. NEW and UPDATED last 24 hours
+across midnight. Oldest first reverses activity dates. Latest disclosed
+puts unknown dates last. Other options sort by organisation or show
+investigations first. Without JavaScript the latest activity order remains.
+
+
 Use a short `tag` such as Identity, Active Directory, App security, Web security,
 Breach, Ransomware, Industrial, UK security, Windows or Tool update. Without a
 tag the homepage uses the topic. Colours describe subjects, not severity.
