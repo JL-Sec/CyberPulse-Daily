@@ -1,0 +1,31 @@
+{
+  "name": "Sainsbury’s",
+  "country": "UK",
+  "sector": "Retail",
+  "status": "Resolved",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Sainsbury’s said someone may have accessed names, phone numbers, email addresses and home addresses of some Food to Order customers. Orders continued as planned.",
+  "how": "The incident affected the Food to Order website, which operates separately from the main groceries site and Argos. Sainsbury’s said passwords, payment card numbers and Nectar details were unaffected. The entry point, date of access and exact number of customers affected remain unknown.",
+  "priority": "An unexpected message about a Christmas order could use genuine contact details to appear convincing. Check the order directly on the retailer’s website before responding.",
+  "reviewed": "2026-12-16",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "The BBC and the Guardian reported that Sainsbury’s had warned customers of possible unauthorised access. The retailer said it had contained and resolved the incident. The exact dates of detection and resolution were not disclosed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BBC News · 15 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
+    },
+    {
+      "label": "The Guardian · 15 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+    }
+  ],
+  "added_at": "2026-12-16T09:28:06Z",
+  "disclosed_on": "2026-12-15"
+}

@@ -39,6 +39,10 @@
     "input": "cad2503ebd740bdaeb1e447786559a72d5c5c47f3cb527abb06dfe22882b67a6",
     "output": "4a3b0896f72a06e6efd8f738af926141b77a09604a4d3765bc1c8b7676a34d7e"
   },
+  "breaches/sainsburys-food-to-order.html": {
+    "input": "2a36e6ebfd8605e9c9c54da7c29ce5d6867592f1b39527581629cb5f000e08c0",
+    "output": "caa6498388b54f7ce43dbd2de2675d7db239ed97a6f527e94934156322d1fb91"
+  },
   "breaches/trend-micro.html": {
     "input": "0297003e934774bd090753a89684e049df10209e6e4c31eaa57a0a72b4d947ac",
     "output": "c075a07cda61c83563ce85430fd7a613dc920e2fa22e95900ed4d649149a22f6"
