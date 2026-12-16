@@ -1,0 +1,41 @@
+{
+  "name": "DEUTZ SerDia",
+  "country": "Germany",
+  "sector": "Industrial",
+  "status": "Recovery unconfirmed",
+  "access": "Software supply chain",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Microsoft observed over 1,000 affected devices across hundreds of organisations using engine diagnostic software. This figure measures devices, not confirmed cases of credential theft.",
+  "how": "Microsoft traced malicious downloads to the hosting service for SerDia updates. The normal updater delivered information-stealing software. How the hosting service was first compromised and when recovery finished remain unclear.",
+  "priority": "Include diagnostic laptops in incident reviews and verify software releases independently of the download host.",
+  "reviewed": "2026-12-16",
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "event": "Microsoft observed malicious activity involving the SerDia updater."
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Distribution widened across customer environments."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Microsoft published its investigation and estimated the campaign’s reach."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "SecurityWeek reported that the affected update infrastructure was separate from the main DEUTZ website."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SecurityWeek · 15 Dec 2026",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+    },
+    {
+      "label": "Microsoft Threat Intelligence · 14 Dec 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    }
+  ]
+}

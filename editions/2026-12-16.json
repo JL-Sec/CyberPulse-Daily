@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16",
+  "archive_title": "NemesIIS, Microsoft 365 & Redsys",
+  "overview": "Trend Micro disclosed that attackers stole partner portal credentials through a flaw also being exploited in attacks targeting the UK. Separately, researchers linked a Microsoft 365 phishing campaign to 286 identities across 265 organisations. In Spain, Redsys said an intrusion into its online payment gateway may have exposed details of around half a million cards.",
+  "stories": [
+    {
+      "topic": "Enterprise infrastructure",
+      "tag": "Web security",
+      "title": "Trend Micro discloses partner password exposure as NemesIIS attacks spread",
+      "short_title": "Trend Micro reports partner password exposure",
+      "paragraphs": [
+        "Trend Micro said on 15 December that attackers exploited the ASP.NET flaw CVE-2026-142748 on an IIS server in Japan. The company reset affected partner portal passwords and reported no sign of misuse. Separately, BleepingComputer reported automated attacks targeting countries including the UK. There is no confirmed link between that malware and the Trend Micro breach."
+      ],
+      "sources": [
+        {
+          "label": "Trend Micro · Japanese · 15 Dec 2026",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        },
+        {
+          "label": "BleepingComputer · 15 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        },
+        {
+          "label": "UK NCSC · 9 Dec 2026",
+          "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+        }
+      ],
+      "incident": "trend-micro"
+    },
+    {
+      "topic": "Enterprise identity",
+      "tag": "Identity",
+      "title": "Microsoft 365 phishing campaign spans 265 organisations",
+      "short_title": "Microsoft 365 phishing linked to 286 identities",
+      "paragraphs": [
+        "Huntress linked more than 2,890 successful sign-ins to 286 identities across 265 organisations. Its researchers first observed the Hostile Harbor campaign in September. In some cases, attackers secured continuing access within 18 seconds of signing in. The figures count repeated logins, so they do not represent thousands of separate accounts."
+      ],
+      "sources": [
+        {
+          "label": "Huntress · 14 Dec 2026",
+          "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit"
+        },
+        {
+          "label": "BleepingComputer · 15 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
+        }
+      ]
+    },
+    {
+      "topic": "Payment security",
+      "tag": "Breach",
+      "title": "Redsys says roughly 500,000 cards may have been exposed",
+      "short_title": "Redsys narrows potential exposure to 500,000 cards",
+      "paragraphs": [
+        "The Spanish processor detected the intrusion on 30 November. It said the exposure concerned card details entered manually at online checkouts. The estimate covers potentially affected cards, and Redsys reported no linked fraud at disclosure."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 15 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+        },
+        {
+          "label": "Europa Press · 14 Dec 2026",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html"
+        },
+        {
+          "label": "El País · 14 Dec 2026",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        }
+      ],
+      "incident": "redsys"
+    },
+    {
+      "topic": "Software supply chain",
+      "tag": "Industrial",
+      "title": "Compromised DEUTZ diagnostic updates reached over 1,000 devices",
+      "short_title": "SerDia update compromise reached hundreds of organisations",
+      "paragraphs": [
+        "Microsoft traced credential-stealing malware to the update service for SerDia, a tool used to diagnose industrial engines. It observed the first activity on 2 December and widespread distribution the next day. The findings show how a specialist maintenance tool exposed hundreds of organisations through a shared supplier."
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek · 15 Dec 2026",
+          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+        },
+        {
+          "label": "Microsoft Threat Intelligence · 14 Dec 2026",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        }
+      ],
+      "incident": "deutz-serdia"
+    },
+    {
+      "topic": "Retail disruption",
+      "tag": "Breach",
+      "title": "Woolworths disruption spreads to suppliers after A$180 million sales hit",
+      "short_title": "Woolworths disruption reaches suppliers",
+      "paragraphs": [
+        "Australian poultry supplier Inghams withdrew its profit forecast on 15 December as disruption at Woolworths affected deliveries. Woolworths estimated that the incident starting on 8 December reduced sales by A$180 million through 13 December. Its earlier customer database breach was a separate disclosure."
+      ],
+      "sources": [
+        {
+          "label": "AP via SecurityWeek · 15 Dec 2026",
+          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+        },
+        {
+          "label": "BleepingComputer · 15 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+        }
+      ],
+      "incident": "woolworths-december"
+    }
+  ],
+  "note": "Coverage to 07:04 GMT on 16 December. The latest item in the NCSC feed was dated 9 December. CISA’s live catalogue was unavailable and its official GitHub copy was dated 11 December, limiting checks for newer entries."
+}

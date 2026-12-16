@@ -1,0 +1,49 @@
+{
+  "name": "Woolworths Group",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Woolworths estimated a sales shortfall of A$180 million through 13 December after a second incident disrupted deliveries and online orders.",
+  "how": "The first disclosure concerned a database of around 14 million customer records. A separate incident led Woolworths to isolate systems supporting online shopping and distribution. The public evidence does not establish a common cause or a shared attacker.",
+  "priority": "Test how stores can replenish stock and fulfil existing orders if central ordering systems are unavailable.",
+  "reviewed": "2026-12-16",
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "event": "The retailer disclosed unauthorised access to a customer database. The number of individuals affected was still under assessment."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Woolworths disclosed a second incident and took online services offline. Physical shops remained open."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "The group estimated the effect on sales through 13 December, including A$140 million in its Australian food business."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "AP reported shortages on supermarket shelves and a profit warning from supplier Inghams. The full cost remained unknown."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP via SecurityWeek · 15 Dec 2026",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+    },
+    {
+      "label": "BleepingComputer · 15 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+      "label": "BleepingComputer · 8 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+      "label": "BleepingComputer · 4 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    }
+  ]
+}
