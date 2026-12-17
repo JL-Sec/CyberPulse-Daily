@@ -1,0 +1,35 @@
+{
+  "name": "MetLife",
+  "country": "US",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "MetLife confirmed exposure of data in its US Group Benefits portals. The company reported no known fraudulent use at the time of filing.",
+  "how": "The portals were back online in less than a day. The company engaged forensic specialists and notified law enforcement. Neither the entry route nor the number affected was disclosed.",
+  "priority": "Retain portal access records to establish which benefits accounts and documents were viewed.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "event": "MetLife detected the incident and took systems offline."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "The insurer disclosed the exposure in an SEC filing and said its investigation continued."
+    }
+  ],
+  "sources": [
+    {
+      "label": "MetLife SEC filing · 15 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm"
+    },
+    {
+      "label": "BleepingComputer · 16 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-15"
+}

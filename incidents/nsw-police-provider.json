@@ -1,0 +1,43 @@
+{
+  "name": "NSW Police Force",
+  "country": "Australia",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Police reported that someone took a small number of documents from a supplier. Online reporting services were suspended as a precaution.",
+  "how": "The affected third-party service was available through the police website. The access method is unknown. The suspension alone does not establish a compromise of internal police systems.",
+  "priority": "Keep alternative crime reporting channels available during supplier investigations.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "event": "Police dated detection of the supplier incident to Sunday."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Police announced an investigation involving the service provider."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Police described the documents taken from the provider. Online reporting services were suspended as a precaution."
+    }
+  ],
+  "sources": [
+    {
+      "label": "iTnews · 17 Dec 2026",
+      "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    },
+    {
+      "label": "The Guardian · 17 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+    },
+    {
+      "label": "The Guardian · 15 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-15"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Legal Aid NSW",
+  "country": "Australia",
+  "sector": "Legal services",
+  "status": "Investigating",
+  "access": "Voice phishing",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "An intruder accessed documents on Legal Aid NSW computers. The number of people affected remains uncertain.",
+  "how": "A caller posing as IT support persuaded an employee to allow remote access. Legal Aid said it stopped access once it identified the breach.",
+  "priority": "Confirm unsolicited support calls through a known internal directory before allowing remote assistance.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "Legal Aid became aware of the breach."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "The agency disclosed the incident, according to the Guardian."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Legal Aid described the impersonation call and subsequent document access at a briefing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "iTnews · 17 Dec 2026",
+      "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    },
+    {
+      "label": "The Guardian · 17 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-15"
+}

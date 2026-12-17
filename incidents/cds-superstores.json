@@ -1,0 +1,43 @@
+{
+  "name": "CDS Superstores · The Range, Wilko and Homebase",
+  "country": "UK",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Customer contact and order data were exposed across three chains. At The Range, records also included cardholder names, expiry dates, card types and masked numbers.",
+  "how": "CDS said it blocked unauthorised access and isolated affected systems. It ruled out exposure of full card numbers and security codes. Wilko and Homebase payment card data were unaffected. The entry point remains unknown.",
+  "priority": "Treat callers who quote a recent order and the last digits of a card as unverified. Both details may be in the exposed records.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "LBC reported customer emails from CDS that evening. The intrusion date is unknown."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "CDS detailed the differences between brands and told the BBC that systems were running normally. Specialists were investigating."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LBC · 15 Dec 2026",
+      "url": "https://www.lbc.co.uk/article/wimbledon-shop-homebase-wilko-range-cyber-attack-5HjdpXN_2/"
+    },
+    {
+      "label": "BBC News · 16 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
+    },
+    {
+      "label": "The Guardian · 16 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident"
+    },
+    {
+      "label": "Sky News · 16 Dec 2026",
+      "url": "https://news.sky.com/story/the-range-wilko-and-homebase-customers-details-exposed-in-cyber-attack-13624406"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-15"
+}

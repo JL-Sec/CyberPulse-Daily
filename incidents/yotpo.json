@@ -1,0 +1,63 @@
+{
+  "name": "Yotpo · customer reviews",
+  "country": "Israel",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Liverpool FC and The Wimbledon Shop warned customers about access to data held by Yotpo. Irish and Australian retailers also reported exposure. The fields varied by client.",
+  "how": "Yotpo confirmed that an intruder downloaded data from internal systems. Liverpool reported contact and some order details at risk, while passwords and payment details were outside the data it shared. The entry method remains unknown.",
+  "priority": "Limit the order history shared with review platforms and check how long providers retain it after contracts end.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "event": "Yotpo learnt of claims of access to its data. The date of entry is unknown."
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Inish Pharmacy said Yotpo notified it of a download involving customer information."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Yotpo said it had contained the incident. The investigation continued."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "LBC reported that Wimbledon had suspended further sharing with Yotpo."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Liverpool FC warned supporters. In Ireland, Woodie’s and Inish Pharmacy also reported exposure through Yotpo."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "SBS reported Australian notices including those from David Jones and the owner of Kathmandu and Rip Curl."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BBC News · 16 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cmde188x87kko"
+    },
+    {
+      "label": "Liverpool Echo · 16 Dec 2026",
+      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-fc-hit-data-breach-35064241"
+    },
+    {
+      "label": "LBC · 15 Dec 2026",
+      "url": "https://www.lbc.co.uk/article/wimbledon-shop-homebase-wilko-range-cyber-attack-5HjdpXN_2/"
+    },
+    {
+      "label": "Irish Mirror · 16 Dec 2026",
+      "url": "https://www.irishmirror.ie/news/irish-news/customer-data-two-major-irish-37985485"
+    },
+    {
+      "label": "SBS News · 17 Dec 2026",
+      "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-12"
+}

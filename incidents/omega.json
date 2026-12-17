@@ -1,0 +1,27 @@
+{
+  "name": "OMEGA",
+  "country": "Switzerland",
+  "sector": "Retail",
+  "status": "Remediated",
+  "access": "Third-party component",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Contact details and purchase amounts linked to online orders from 2017 to 2021 were at risk. OMEGA excluded passwords, bank details and card data.",
+  "how": "An intruder exploited a component linking the shop to payment providers. The order years describe the records involved. The date of intrusion is unknown.",
+  "priority": "Review the retention of transaction metadata in payment integrations, including historical orders.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "BleepingComputer reported OMEGA’s customer notice. The company said it had taken the shop offline and fixed the component."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 16 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-16"
+}

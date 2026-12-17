@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-17",
+  "archive_title": "UK retail breaches, Cisco firewalls & Yotpo",
+  "overview": "The Range, Wilko and Homebase warned customers that an intruder accessed shopper information, including partial card details at The Range. A separate breach at review provider Yotpo reached Liverpool FC supporters and Wimbledon shoppers, while Hostelworld guests reported bogus payment requests quoting real reservations. Cisco disclosed that attackers had already exploited a flaw capable of handing them full control of affected firewalls.",
+  "stories": [
+    {
+      "topic": "UK retail",
+      "tag": "Breach",
+      "title": "The Range, Wilko and Homebase disclose customer data exposure across three chains",
+      "short_title": "Three UK retailers warn shoppers after CDS breach",
+      "paragraphs": [
+        "Owner CDS Superstores said an intruder accessed customer information across all three brands. Only The Range reported exposure of card details, including masked numbers and expiry dates. CDS said full numbers and security codes were unaffected.",
+        "Someone who knows a genuine order and part of a card number could make a fraudulent refund call sound convincing. CDS said it blocked access and restored operations. The date of entry remains unclear."
+      ],
+      "sources": [
+        {
+          "label": "BBC News · 16 Dec 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
+        },
+        {
+          "label": "The Guardian · 16 Dec 2026",
+          "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident"
+        },
+        {
+          "label": "Sky News · 16 Dec 2026",
+          "url": "https://news.sky.com/story/the-range-wilko-and-homebase-customers-details-exposed-in-cyber-attack-13624406"
+        }
+      ],
+      "incident": "cds-superstores"
+    },
+    {
+      "topic": "Network security",
+      "tag": "Infrastructure",
+      "title": "Cisco confirms attackers exploited a firewall flaw before disclosure",
+      "short_title": "Cisco confirms exploitation of ASA and FTD firewalls",
+      "paragraphs": [
+        "Cisco said it learnt in November of attacks exploiting CVE-2026-131524 in the VPN web server of ASA and Secure Firewall Threat Defense software. The flaw can let an unauthenticated attacker take full control of an affected firewall. Cisco published its advisory on 16 December without giving a victim count."
+      ],
+      "sources": [
+        {
+          "label": "Cisco PSIRT · 16 Dec 2026",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+        }
+      ]
+    },
+    {
+      "topic": "Supplier exposure",
+      "tag": "Breach",
+      "title": "Liverpool FC and Wimbledon warn customers after Yotpo data theft",
+      "short_title": "Yotpo breach reaches Liverpool FC and Wimbledon",
+      "paragraphs": [
+        "Yotpo said an intruder downloaded data from its systems. Liverpool FC warned supporters that contact details and some purchase histories were at risk. The club said Yotpo had no access to passwords or payment details.",
+        "The Wimbledon Shop suspended further data sharing. Yotpo said it contained the incident on 14 December, but affected retailers are still identifying which customers were involved."
+      ],
+      "sources": [
+        {
+          "label": "BBC News · 16 Dec 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cmde188x87kko"
+        },
+        {
+          "label": "Liverpool Echo · 16 Dec 2026",
+          "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-fc-hit-data-breach-35064241"
+        },
+        {
+          "label": "LBC · 15 Dec 2026",
+          "url": "https://www.lbc.co.uk/article/wimbledon-shop-homebase-wilko-range-cyber-attack-5HjdpXN_2/"
+        },
+        {
+          "label": "SBS News · 17 Dec 2026",
+          "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+        }
+      ],
+      "incident": "yotpo"
+    },
+    {
+      "topic": "Travel fraud",
+      "tag": "Breach",
+      "title": "Hostelworld guests report payment requests using real booking details",
+      "short_title": "Hostelworld guests targeted with convincing payment requests",
+      "paragraphs": [
+        "Hostelworld said a breach on 10 December potentially exposed guest contact details, accommodation names and travel dates. Guests reported WhatsApp messages citing real reservations from 12 December. The company said payment details were unaffected.",
+        "The messages directed guests to fake payment pages. The exposed fields could explain their accuracy, although a direct link to every message has not been established."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 16 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+        }
+      ],
+      "incident": "hostelworld"
+    },
+    {
+      "topic": "US government",
+      "tag": "Government",
+      "title": "US Justice Department takes a legacy system offline during investigation",
+      "short_title": "US Justice Department investigates a legacy system breach",
+      "paragraphs": [
+        "The department confirmed an incident affecting a system already being retired and reported no significant disruption. BleepingComputer identified it as an emergency notification system. The department’s statement did not establish how the intruder got in or what data, if any, was stolen."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 16 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        }
+      ],
+      "incident": "us-doj-notifications"
+    }
+  ],
+  "note": "Coverage to 07:05 GMT on 17 December. UK NCSC feeds and the direct CISA catalogue were unavailable. CISA’s official GitHub catalogue was dated 16 December. Direct access to SecurityWeek and Retail Gazette failed, so their indexed headlines served only as leads."
+}

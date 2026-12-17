@@ -1,0 +1,27 @@
+{
+  "name": "Gloucester Lottery",
+  "country": "UK",
+  "sector": "Local government",
+  "status": "Notifying",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The breach affected 3,086 current and former lottery players. Data included contact details, dates of birth and lottery transactions.",
+  "how": "Operator Gatherwell suspected a Microsoft vulnerability but the cause remains unconfirmed. Gloucester City Council said its own systems were unaffected.",
+  "priority": "Do not accept a caller’s knowledge of a ticket purchase or birth date as proof of identity.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "The BBC reported that the council was contacting players. The intrusion date was not disclosed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BBC News · 16 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqn83dnl93keo"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-16"
+}

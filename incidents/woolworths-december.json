@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Woolworths estimated a sales shortfall of A$180 million through 13 December after a second incident disrupted deliveries and online orders.",
+  "impact": "Woolworths expects online shopping to remain unavailable through Christmas. It estimated a sales shortfall of A$180 million through 13 December.",
   "how": "The first disclosure concerned a database of around 14 million customer records. A separate incident led Woolworths to isolate systems supporting online shopping and distribution. The public evidence does not establish a common cause or a shared attacker.",
   "priority": "Test how stores can replenish stock and fulfil existing orders if central ordering systems are unavailable.",
-  "reviewed": "2026-12-16",
+  "reviewed": "2026-12-17",
   "timeline": [
     {
       "date": "2026-12-04",
@@ -26,9 +26,25 @@
     {
       "date": "2026-12-15",
       "event": "AP reported shortages on supermarket shelves and a profit warning from supplier Inghams. The full cost remained unknown."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Woolworths said online shopping would remain offline into 2027. A NSW court granted an interim injunction over potentially affected data."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "The chief executive estimated that restoring services would take weeks. She gave no firm reopening date."
     }
   ],
   "sources": [
+    {
+      "label": "The Guardian · 17 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+    },
+    {
+      "label": "The Guardian · 16 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+    },
     {
       "label": "AP via SecurityWeek · 15 Dec 2026",
       "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
@@ -47,5 +63,6 @@
     }
   ],
   "added_at": "2026-12-16T07:07:17Z",
-  "disclosed_on": "2026-12-04"
+  "disclosed_on": "2026-12-04",
+  "updated_at": "2026-12-17T07:13:29Z"
 }

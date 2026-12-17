@@ -1,0 +1,35 @@
+{
+  "name": "nib Travel · World Nomads",
+  "country": "Australia",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Names, dates of birth and supplied email addresses of World Nomads customers were affected. The insurer excluded banking, medical, travel and claims information.",
+  "how": "nib identified unauthorised access to a web service it operated for World Nomads. The public statement did not establish how access was obtained or how many people were affected.",
+  "priority": "Use stronger identity checks than a name and date of birth for requests to change insurance contact details.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "event": "nib detected unauthorised access to the web service."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "nib described the affected World Nomads information and the limits of the exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 15 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
+    },
+    {
+      "label": "The Guardian · 17 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-15"
+}

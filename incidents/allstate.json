@@ -1,0 +1,34 @@
+{
+  "name": "Allstate",
+  "country": "US",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "An interruption affected sales, agent support and customer services. Allstate activated backup arrangements for claims and roadside assistance.",
+  "how": "Allstate restricted access and took applications offline after detecting suspicious activity. The company suspects AI-assisted attacks. It has not established the full impact or publicly identified an entry method in its filing.",
+  "priority": "Exercise alternative channels for urgent claims and roadside assistance during outages.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "event": "Allstate began identifying periods of suspicious activity."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "The insurer described the disruption in an SEC filing. The investigation remained open."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Allstate SEC filing · 15 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
+    },
+    {
+      "label": "BleepingComputer · 16 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z"
+}

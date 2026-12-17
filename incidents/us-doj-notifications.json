@@ -1,0 +1,27 @@
+{
+  "name": "US Department of Justice",
+  "country": "US",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The department took a legacy system offline and reported no significant service disruption. The extent of any data theft remains unconfirmed.",
+  "how": "Reporting identified an emergency notification system and suggested exploitation of a Microsoft IIS vulnerability. The department confirmed an incident on a system already being retired. It did not confirm that entry route or the extent of data loss in its quoted statement.",
+  "priority": "Keep retiring systems under security monitoring until access and stored data have been removed.",
+  "reviewed": "2026-12-17",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "The department confirmed that it had taken the affected system offline. The investigation continued."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 16 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    }
+  ],
+  "added_at": "2026-12-17T07:13:29Z",
+  "disclosed_on": "2026-12-16"
+}
