@@ -1,0 +1,27 @@
+{
+  "name": "Bybit Card",
+  "country": "United Arab Emirates",
+  "sector": "Payments",
+  "status": "Notifying",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "A notice to card users described exposure of contact and delivery details. The information varied by customer. Bybit said it did not share exchange credentials, trading history or balances with the processor.",
+  "how": "The reported incident involved payment processor Thredd. It did not establish a compromise of exchange accounts. The number affected and the method of access are unclear.",
+  "priority": "Verify unexpected replacement card or delivery messages through the card service before disclosing further information.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "Gadgets 360 reported receiving a customer notice concerning the processor on Wednesday. The date of the underlying incident was unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gadgets 360 · 17 Dec 2026",
+      "url": "https://www.gadgets360.com/cryptocurrency/news/bybit-card-security-breach-compromises-user-addresses-crypto-hacks-data-threats-exposure-digital-security-12477643"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-16"
+}

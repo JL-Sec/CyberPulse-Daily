@@ -1,0 +1,31 @@
+{
+  "name": "Nobody’s Child",
+  "country": "UK",
+  "sector": "Retail",
+  "status": "Contained",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The retailer warned that someone downloaded customer information from a reviews provider. Contact details and some order numbers and items may have been included.",
+  "how": "The provider said it disabled unauthorised access. The retailer said there was no indication its own systems were affected. The quoted notice does not name the provider or establish a connection with other retail incidents.",
+  "priority": "Limit the purchase details passed to review services and define when those records must be deleted.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "event": "The provider informed the retailer of the download."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Retail Technology Innovation Hub reported the customer warning. It excluded passwords, payment details and government ID numbers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Retail Technology Innovation Hub · 17 Dec 2026",
+      "url": "https://retailtechinnovationhub.com/home/2026/12/17/nobodys-child-becomes-latest-uk-brand-to-be-hit-by-third-party-provider-related-data-breach"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-12"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Dedeman",
+  "country": "Romania",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Legacy authentication system",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The retailer reported exposure of email addresses and password hashes from a former login system. It said its current authentication system was unaffected.",
+  "how": "An unauthorised party extracted data from the old system. The entry point, theft date and customer count remain unclear. Dedeman excluded banking and card details.",
+  "priority": "Retire old authentication stores when migration is complete. Historic password hashes can still matter where passwords were reused.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "Dedeman began notifying customers."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bitdefender reported details of a customer notice identifying the former login system as the source."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bitdefender · 17 Dec 2026",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/dedeman-data-breach-password-hashes"
+    },
+    {
+      "label": "Ora de Sibiu · 16 Dec 2026",
+      "url": "https://www.oradesibiu.ro/2026/12/16/atac-cibernetic-confirmat-la-dedeman-hackerii-au-furat-adrese-de-e-mail-si-informatii-despre-parolele-clientilor-ce-recomanda-compania/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-16"
+}

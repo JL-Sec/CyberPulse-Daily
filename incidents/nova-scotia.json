@@ -1,0 +1,34 @@
+{
+  "name": "Government of Nova Scotia",
+  "country": "Canada",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "IT support impersonation",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Officials said an intruder took 17,007 files across 18 departments. The province said its review had found no personal information in those files so far. A separate claim about health data remains unverified.",
+  "how": "Officials said someone posing as IT support persuaded a staff member to follow a link and gained access to an internal system. Contact from people claiming to represent a ransomware group does not establish attribution.",
+  "priority": "Give staff a reliable way to verify unsolicited IT support requests through a separate channel.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "event": "Officials dated the incident to 30 November."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "The province learnt of claims by a purported ransomware group."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Officials described the impersonation, file count and scope of the review at a news conference."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Global News · 17 Dec 2026",
+      "url": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z"
+}

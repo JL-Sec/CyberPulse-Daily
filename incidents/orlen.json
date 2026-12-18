@@ -1,0 +1,31 @@
+{
+  "name": "Orlen",
+  "country": "Poland",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some fuel stations experienced card payment problems. Processing of some wholesale fuel orders was restricted in Lithuania and Czechia. The Płock refinery continued operating.",
+  "how": "Orlen introduced emergency measures after an attack on its IT infrastructure. The entry route and any data exposure remain unclear. No link to the separate Tauron investigation has been established.",
+  "priority": "Test alternative payment and wholesale ordering channels independently of production controls.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Orlen confirmed an attack on its IT infrastructure. Authorities were assisting the investigation."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Warsaw Business Journal reported the cross-border order disruption and continued refinery operations."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Warsaw Business Journal · 18 Dec 2026",
+      "url": "https://wbj.pl/business/cyberattack-disrupts-orlens-international-operations-1034886"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-17"
+}

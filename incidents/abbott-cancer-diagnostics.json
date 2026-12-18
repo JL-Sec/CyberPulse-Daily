@@ -1,0 +1,51 @@
+{
+  "name": "Abbott Cancer Diagnostics",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Notifying",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Abbott is notifying people whose personal or health information may have been affected. The information varied by individual and could include medical, insurance and claims data. Abbott’s notice does not give a total.",
+  "how": "Abbott reported unauthorised access to certain internal systems of its cancer diagnostics business. The company said manufacturing and laboratory operations were unaffected. The precise scope of exposure remains uncertain.",
+  "priority": "Verify unexpected contacts about tests or insurance using a known healthcare provider number.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-06-19",
+      "event": "Abbott’s notice dated the start of access to around this date, according to ABC 6."
+    },
+    {
+      "date": "2026-07-08",
+      "event": "Abbott discovered the access."
+    },
+    {
+      "date": "2026-07-16",
+      "event": "Abbott issued its initial public statement."
+    },
+    {
+      "date": "2026-08-05",
+      "event": "The company acknowledged that some files contained personal or health information."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Abbott announced individual notifications following its review."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Abbott · 11 Dec 2026",
+      "url": "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business"
+    },
+    {
+      "label": "ABC 6 · 11 Dec 2026",
+      "url": "https://abc6onyourside.com/news/local/abbott-notifies-customers-of-data-breach-involving-personal-health-information-cancer-diagnostics-business-exact-sciences-june-july-systems-social-security-numbers-financial-account-direct-notifications-credit-monitoring-fraud-consultation-identity-theft"
+    },
+    {
+      "label": "2-spyware · 17 Dec 2026",
+      "url": "https://www.2-spyware.com/abbott-cancer-diagnostics-breach-letters-december-2026"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-07-16"
+}

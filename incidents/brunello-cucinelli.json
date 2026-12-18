@@ -1,0 +1,31 @@
+{
+  "name": "Brunello Cucinelli",
+  "country": "Italy",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Emperador (claimed)",
+  "confidence": "Reported",
+  "impact": "The fashion house identified an incident on the server hosting its investor website. It reported no interruption to shops or management systems. Claims of stolen files remain unverified.",
+  "how": "The company engaged specialists to establish what happened. An extortion claim appeared on the day the company detected the incident. Neither attribution nor the claimed volume of data was established.",
+  "priority": "Separate investor communications from internal systems and check what data a public website needs to retain.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "The company identified evidence of an incident and became aware of an extortion claim."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "It said operations were unaffected and it was checking the claims with external specialists."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FashionUnited · 17 Dec 2026",
+      "url": "https://fashionunited.in/news/business/brunello-cucinelli-confirms-cyber-incident-with-no-impact-on-business-operations/2026121757354"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-16"
+}

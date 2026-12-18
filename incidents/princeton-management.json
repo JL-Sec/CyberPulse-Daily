@@ -1,0 +1,31 @@
+{
+  "name": "Princeton Management",
+  "country": "US",
+  "sector": "Property management",
+  "status": "Notifying",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "A notification filed in Massachusetts identified exposure of names, Social Security numbers, driving licence numbers and financial account information.",
+  "how": "The property manager confirmed a security incident and said it had strengthened network security. The notice does not establish the entry route or identify an attacker.",
+  "priority": "Treat changes to rent payment or bank instructions as sensitive and confirm them independently.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "Claim Depot dates the disclosure to the Massachusetts regulator to 16 December. The notice does not date the intrusion."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Massachusetts government · notification letter · 16 Dec 2026",
+      "url": "https://www.mass.gov/doc/2026-2250-princeton-management/download"
+    },
+    {
+      "label": "Claim Depot · 17 Dec 2026",
+      "url": "https://www.claimdepot.com/data-breach/princeton-management-2026-12"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-16"
+}

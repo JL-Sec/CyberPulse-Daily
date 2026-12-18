@@ -1,0 +1,31 @@
+{
+  "name": "Booking.com",
+  "country": "Netherlands",
+  "sector": "Travel",
+  "status": "Contained",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Information from identity documents, images submitted during identity checks and verification results may have been accessed. The number of people affected is unknown.",
+  "how": "Booking.com traced the incident to an unnamed identity verification provider. It said its own systems were unaffected. The notice did not establish when access occurred or whether the files were copied.",
+  "priority": "Check any request to repeat an identity check through the original account. A convincing message could refer to a genuine verification.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Reports of customer notices emerged. Booking.com said the provider had investigated and contained the incident and taken additional security measures."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 17 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+      "label": "Hackread · 17 Dec 2026",
+      "url": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-17"
+}

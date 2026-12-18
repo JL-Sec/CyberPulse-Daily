@@ -1,0 +1,39 @@
+{
+  "name": "New Look",
+  "country": "UK",
+  "sector": "Retail",
+  "status": "Restored",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "New Look resumed website orders after a precautionary shutdown delayed dispatches and prevented online cancellations during Christmas trading. Stores remained open.",
+  "how": "The retailer suspended trading on its website and app while specialists looked into a cyber incident. The reports do not establish an entry method or confirm theft of customer data. Restoration refers to website orders only.",
+  "priority": "Maintain an independent way for customers to check order status during a digital shutdown.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "event": "FashionUnited dates the first disclosure to 11 December."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Online ordering remained disrupted while stores continued trading."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "New Look confirmed that the website was accepting orders again and that staff were working through dispatches."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FashionUnited · 17 Dec 2026",
+      "url": "https://fashionunited.uk/news/business/new-look-restores-website-following-cyber-incident/2026121791901"
+    },
+    {
+      "label": "Metro · 14 Dec 2026",
+      "url": "https://metro.co.uk/2026/12/14/new-looks-website-forced-offline-mean-orders-29849127/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-11"
+}

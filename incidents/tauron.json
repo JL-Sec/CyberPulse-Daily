@@ -1,0 +1,35 @@
+{
+  "name": "Tauron",
+  "country": "Poland",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Tauron warned that someone may have accessed customer information held in electricity sales systems. The scale and any copying of data remain unconfirmed.",
+  "how": "The utility reported a possible data exposure to the authorities. The available statements do not establish the entry method or a connection with Orlen.",
+  "priority": "Preserve access logs from the sales systems to identify which customer records may have been viewed.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Tauron warned of possible unauthorised access to customer data. Authorities began helping to assess the incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gazeta.pl · 17 Dec 2026",
+      "url": "https://next.gazeta.pl/next/7,151003,33185924,kolejny-atak-na-polski-sektor-energetyczny-w-tauronie-moglo.html"
+    },
+    {
+      "label": "Bankier.pl · 17 Dec 2026",
+      "url": "https://www.bankier.pl/wiadomosc/atak-na-systemy-taurona-dane-osobowe-klientow-mogly-zostac-przejete-9242554.html"
+    },
+    {
+      "label": "Warsaw Business Journal · 18 Dec 2026",
+      "url": "https://wbj.pl/business/cyberattack-disrupts-orlens-international-operations-1034886"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-17"
+}

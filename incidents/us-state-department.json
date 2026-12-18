@@ -1,0 +1,26 @@
+{
+  "name": "US Department of State",
+  "country": "US",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The department took some systems offline while it examined a potential security incident. A breach and data loss have yet to be established.",
+  "how": "LBC reported that an internal memo described an investigation by the incident response team. The spokesperson did not confirm the suspected intrusion. Reports of attacks elsewhere do not establish a common cause.",
+  "priority": "Keep an independent record of system isolation decisions so investigators can distinguish protective shutdowns from disruption caused by an intruder.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "An internal memo described a suspected incident and the department took systems offline, according to LBC reporting published the following day."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LBC · 18 Dec 2026",
+      "url": "https://www.lbc.co.uk/article/us-state-department-moves-services-offline-secutity-breach-5HjdpdT_2/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z"
+}

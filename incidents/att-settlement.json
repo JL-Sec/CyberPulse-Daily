@@ -1,0 +1,26 @@
+{
+  "name": "AT&T",
+  "country": "US",
+  "sector": "Telecommunications",
+  "status": "Impact assessed",
+  "access": "Stolen credentials in the 2024 incident",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "AT&T agreed to a $59 million settlement with 43 US attorneys general over two earlier breaches. One involved more than 70 million records, predominantly of former customers. The other involved call and text logs.",
+  "how": "The New York attorney general said attackers used stolen credentials in April 2024 to access a third-party cloud workspace containing communications logs. The earlier theft concerned a separate dataset. The settlement addresses allegations about the company’s safeguards.",
+  "priority": "Apply access controls to third-party analytics workspaces and set retention limits for records of former customers.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "The attorneys general announced the settlement and new security requirements. The first theft occurred between June 2019 and May 2020, the second in April 2024."
+    }
+  ],
+  "sources": [
+    {
+      "label": "New York Attorney General · 17 Dec 2026",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z"
+}

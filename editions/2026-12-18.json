@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-18",
+  "archive_title": "Redis, New Look & Booking.com",
+  "overview": "An intruder stole backups from 26 Redis databases and reached systems used to release software. Redis found no evidence that packages sent to users had been altered. In the UK, New Look reopened online ordering after a shutdown delayed Christmas deliveries, while Booking.com warned that a supplier incident may have exposed identity documents and images. Microsoft also confirmed attackers are exploiting a Windows flaw that can expose server memory.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "topic": "Software supply chain",
+      "title": "Redis intruder stole backups from 26 databases and reached release systems",
+      "short_title": "Redis reports backup theft and release system compromise",
+      "paragraphs": [
+        "Redis said an intruder retrieved 8.4 MB of backup data from 26 entry-level databases purchased through third-party services. The compromise began on 13 December. The following day, someone used compromised GitHub tokens to change automated workflows in public and internal repositories.",
+        "The wider concern is trust in software updates. Redis replaced a key used to verify Linux packages. It reported no evidence that distributed packages or container images had been altered."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 17 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        }
+      ],
+      "incident": "redis-development"
+    },
+    {
+      "tag": "UK retail",
+      "topic": "UK retail",
+      "title": "New Look resumes online orders after Christmas shopping disruption",
+      "short_title": "New Look reopens online ordering",
+      "paragraphs": [
+        "New Look confirmed on Thursday that its website was accepting orders again after a precautionary shutdown disrupted sales, cancellations and deliveries. Its high street stores stayed open while existing orders built up. The retailer said it was working through dispatches. The cause and any impact on customer data remain unclear."
+      ],
+      "sources": [
+        {
+          "label": "FashionUnited · 17 Dec 2026",
+          "url": "https://fashionunited.uk/news/business/new-look-restores-website-following-cyber-incident/2026121791901"
+        },
+        {
+          "label": "Metro · 14 Dec 2026",
+          "url": "https://metro.co.uk/2026/12/14/new-looks-website-forced-offline-mean-orders-29849127/"
+        }
+      ],
+      "incident": "new-look"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Digital identity",
+      "title": "Booking.com warns of possible exposure of identity documents at a supplier",
+      "short_title": "Booking.com warns of identity verification exposure",
+      "paragraphs": [
+        "Booking.com warned that an intruder may have accessed information from identity documents, submitted images and verification results held by a provider. Those records could help someone impersonate a customer long after a trip ends.",
+        "Booking.com said its own systems were unaffected and the supplier had contained the incident. The notification did not establish the date of access, how many people were affected or whether files were copied."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 17 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+        },
+        {
+          "label": "Hackread · 17 Dec 2026",
+          "url": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/"
+        }
+      ],
+      "incident": "booking-verification"
+    },
+    {
+      "tag": "Windows",
+      "topic": "Windows infrastructure",
+      "title": "Microsoft confirms exploitation of a Windows server memory disclosure flaw",
+      "short_title": "Microsoft confirms IIS2Bleed exploitation",
+      "paragraphs": [
+        "Microsoft updated its advisory on 16 December to confirm exploitation of CVE-2026-145705, known as IIS2Bleed. The flaw in the Windows HTTP.sys driver could let an unauthenticated attacker read memory from a privileged server process. Reporting on Thursday identified no public count of affected servers."
+      ],
+      "sources": [
+        {
+          "label": "Microsoft MSRC · 16 Dec 2026",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        },
+        {
+          "label": "BleepingComputer · 17 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+        }
+      ]
+    },
+    {
+      "tag": "Web security",
+      "topic": "Web applications",
+      "title": "Two PHP flaws could allow remote code execution on Apache servers",
+      "short_title": "PHP discloses two critical Apache module flaws",
+      "paragraphs": [
+        "PHP disclosed two critical flaws in its Apache module on Thursday. Under certain uncommon configurations, an unauthenticated attacker could run code on the server. These two flaws do not affect PHP-FPM or PHP-CGI deployments. The published advisories did not establish active exploitation."
+      ],
+      "sources": [
+        {
+          "label": "PHP · 17 Dec 2026",
+          "url": "https://www.php.net/archive/2026.php"
+        },
+        {
+          "label": "PHP security advisory · 17 Dec 2026",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+        },
+        {
+          "label": "PHP security advisory · 17 Dec 2026",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
+        },
+        {
+          "label": "BleepingComputer · 17 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage to 06:57 GMT on 18 December. The NCSC feeds and direct CISA catalogue were unavailable. CISA’s official GitHub copy was dated 17 December. Direct access to SecurityWeek, Retail Gazette and the Redis statement failed. The Redis account draws on the company’s statements quoted by BleepingComputer."
+}

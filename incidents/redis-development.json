@@ -1,0 +1,35 @@
+{
+  "name": "Redis",
+  "country": "US",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Compromised credentials",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "An intruder retrieved 8.4 MB of backup data from 26 entry-level databases bought through third-party services. Redis reported no evidence of tampering with distributed packages or container images.",
+  "how": "Compromised GitHub tokens allowed changes to automated builds. Workflows in internal repositories exposed credentials. Redis replaced the signing key used for its Linux packages. Access to a signing environment does not establish that anyone distributed malicious software.",
+  "priority": "Review signing and release records separately from database access logs. A build compromise and a customer data exposure affect different groups.",
+  "reviewed": "2026-12-18",
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "event": "Redis dated the initial compromise to 13 December."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "The intruder used compromised tokens to add workflows to public and internal repositories."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Redis disclosed the backup theft and reported finding malicious workflows in nine public repositories. The company replaced its package signing key."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 17 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    }
+  ],
+  "added_at": "2026-12-18T07:04:37Z",
+  "disclosed_on": "2026-12-17"
+}
