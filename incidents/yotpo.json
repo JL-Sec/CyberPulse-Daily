@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Exposure extended beyond product reviews to loyalty programme data. Customers of Liverpool FC, The Wimbledon Shop, Simba Sleep and Filter by Molly-Mae were among those warned. The fields varied by client.",
+  "impact": "Kmart, Ledger and IKEA Singapore are among the businesses warning about review or order data held by Yotpo. The information varied by client. Kmart excluded passwords, addresses and payment details.",
   "how": "Yotpo confirmed that an intruder downloaded data from internal systems. Liverpool reported contact and some order details at risk, while passwords and payment details were outside the data it shared. The entry method remains unknown.",
   "priority": "Limit the order history shared with review platforms and check how long providers retain it after contracts end.",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "timeline": [
     {
       "date": "2026-12-10",
@@ -38,9 +38,29 @@
     {
       "date": "2026-12-17",
       "event": "Filter by Molly-Mae warned of possible exposure of contact and order information through its loyalty programme provider Yotpo. Simba Sleep also notified customers of the Yotpo incident."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Kmart warned customers that names, emails, order numbers and purchased items were accessed. Ledger also reported a supplier incident involving its product reviews."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "The Straits Times reported that IKEA Singapore had warned reviewers of possible exposure of names or nicknames, email addresses and review details."
     }
   ],
   "sources": [
+    {
+      "label": "The Straits Times · 20 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/ikea-customer-info-exposed-after-data-breach-at-third-party-vendor-yotpo"
+    },
+    {
+      "label": "ABC News · 19 Dec 2026",
+      "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    },
+    {
+      "label": "ForkLog · 18 Dec 2026",
+      "url": "https://forklog.com/en/ledger-customer-data-exposed-in-yotpo-service-breach/"
+    },
     {
       "label": "Gazette Series · 17 Dec 2026",
       "url": "https://www.gazetteseries.co.uk/news/national/uk-today/26826309.molly-maes-firm-warns-customers-cyber-incident/"
@@ -72,5 +92,5 @@
   ],
   "added_at": "2026-12-17T07:13:29Z",
   "disclosed_on": "2026-12-12",
-  "updated_at": "2026-12-18T07:04:37Z"
+  "updated_at": "2026-12-20T07:11:06Z"
 }

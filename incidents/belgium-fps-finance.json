@@ -1,0 +1,31 @@
+{
+  "name": "FPS Finance",
+  "country": "Belgium",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Belgium’s federal finance department reported theft of personal information relating to about 600,000 people. The data included names and postcodes.",
+  "how": "The department said attackers already knew identifying information for the people whose records they accessed. The reporting does not establish the full method of access.",
+  "priority": "Review repeated lookups of personal records and avoid using publicly available biographical details as proof of identity.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The department disclosed the theft and notified Belgian cybersecurity authorities. The precise time of entry remains unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "VRT NWS · 18 Dec 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/"
+    },
+    {
+      "label": "Anadolu Agency · 18 Dec 2026",
+      "url": "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

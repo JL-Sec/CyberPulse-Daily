@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Some fuel stations experienced card payment problems. Processing of some wholesale fuel orders was restricted in Lithuania and Czechia. The Płock refinery continued operating.",
+  "impact": "The attack affected some card payments and wholesale fuel orders in several countries. Czech distribution terminals resumed operations on 18 December. The Płock refinery continued operating.",
   "how": "Orlen introduced emergency measures after an attack on its IT infrastructure. The entry route and any data exposure remain unclear. No link to the separate Tauron investigation has been established.",
   "priority": "Test alternative payment and wholesale ordering channels independently of production controls.",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -18,14 +18,27 @@
     {
       "date": "2026-12-18",
       "event": "Warsaw Business Journal reported the cross-border order disruption and continued refinery operations."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Orlen Unipetrol restored wholesale fuel distribution terminals in Czechia and said deliveries to filling stations were proceeding normally. This update covers Czech operations only."
     }
   ],
   "sources": [
+    {
+      "label": "Radio Prague International · 18 Dec 2026",
+      "url": "https://english.radio.cz/orlen-unipetrol-restores-fuel-distribution-following-cyberattack-8905602"
+    },
+    {
+      "label": "BleepingComputer · 18 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
     {
       "label": "Warsaw Business Journal · 18 Dec 2026",
       "url": "https://wbj.pl/business/cyberattack-disrupts-orlens-international-operations-1034886"
     }
   ],
   "added_at": "2026-12-18T07:04:37Z",
-  "disclosed_on": "2026-12-17"
+  "disclosed_on": "2026-12-17",
+  "updated_at": "2026-12-20T07:11:06Z"
 }

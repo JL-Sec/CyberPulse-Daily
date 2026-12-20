@@ -1,0 +1,34 @@
+{
+  "name": "Shelly Cloud",
+  "country": "Bulgaria",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Shelly asked cloud users to change passwords and temporarily suspended firmware distribution while rebuilding the update service. A password change can disconnect integrations that use the old API key.",
+  "how": "Reporting described unauthorised access to cloud infrastructure. The suspension of updates was precautionary. The reports do not demonstrate that malicious firmware reached customers.",
+  "priority": "Review connected home automation services after resetting credentials and reconnect only recognised integrations.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Shelly identified unauthorised access to part of its cloud infrastructure, according to heise."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "German technology publications reported the credential reset and temporary halt to firmware updates."
+    }
+  ],
+  "sources": [
+    {
+      "label": "heise · 19 Dec 2026",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+    },
+    {
+      "label": "ComputerBase · 19 Dec 2026",
+      "url": "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z"
+}

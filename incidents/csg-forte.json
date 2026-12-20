@@ -1,0 +1,39 @@
+{
+  "name": "CSG · Forte",
+  "country": "US",
+  "sector": "Payments",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "CSG Forte reported disruption affecting access to its services. Parent company CSG said recovery was still under way on Saturday evening.",
+  "how": "CSG confirmed a cyberattack and said it was working with outside security specialists and US federal authorities. The published updates do not establish a data breach or explain the entry route.",
+  "priority": "Retain independent records of pending transactions and reconcile them before retrying payments.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "Forte began posting updates on service degradation."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Forte described an ongoing security incident and recovery work."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "CSG confirmed it was working with the FBI and other authorities to restore services."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CSG · 19 Dec 2026",
+      "url": "https://www.csgi.com/csg-service-update"
+    },
+    {
+      "label": "CSG Forte · 18 Dec 2026",
+      "url": "https://status.forte.net/incidents/wzjdg4q11kvh"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-16"
+}

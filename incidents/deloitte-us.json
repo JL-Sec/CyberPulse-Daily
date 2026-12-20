@@ -6,10 +6,10 @@
   "actor": "Unknown",
   "status": "Contained",
   "confidence": "Reported",
-  "impact": "Internal payroll records included personal and financial details. Deloitte said client systems were unaffected.",
-  "how": "A third party accessed personnel records. The company has not identified the entry route or the number of employees affected.",
+  "impact": "Deloitte’s filing identified 389,450 people affected by the payroll data breach. Records included personal and financial details. Deloitte said client systems were unaffected.",
+  "how": "An unauthorised party accessed personnel payroll records. Deloitte has not publicly identified the entry route in the cited reports.",
   "priority": "Require independent confirmation of payroll changes through a contact channel already on file.",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-20",
   "timeline": [
     {
       "date": "2026-09-21",
@@ -22,14 +22,23 @@
     {
       "date": "2026-12-14",
       "event": "Deloitte confirmed containment to BleepingComputer. It reported no evidence of misuse."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "BleepingComputer reported that a Texas regulatory filing put the number of people affected at 389,450. The figure describes the September incident."
     }
   ],
   "sources": [
+    {
+      "label": "BleepingComputer · 18 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
     {
       "label": "BleepingComputer · 14 Dec 2026",
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
     }
   ],
   "added_at": "2026-12-15T21:19:38Z",
-  "disclosed_on": "2026-12-11"
+  "disclosed_on": "2026-12-11",
+  "updated_at": "2026-12-20T07:11:06Z"
 }

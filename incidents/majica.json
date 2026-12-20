@@ -1,0 +1,31 @@
+{
+  "name": "PPIH · majica",
+  "country": "Japan",
+  "sector": "Payments",
+  "status": "Notifying",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The electronic money provider identified 748,515 customers in affected enquiry records. Depending on the record, the information included contact details and, in a small minority of cases, financial or passport numbers.",
+  "how": "The provider detected unauthorised access to a majica server. Its disclosure distinguishes enquiry information from campaign records. Field counts overlap and cannot be added together.",
+  "priority": "Reduce retention of payment and identity information in support correspondence and restrict access to historical enquiries.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "The provider detected unauthorised access to the majica server."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "PPIH and its financial services subsidiary disclosed the exposure and its scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "PPIH · 18 Dec 2026",
+      "url": "https://ppih.co.jp/pdf/20261218_release.pdf"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

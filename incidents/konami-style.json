@@ -1,0 +1,35 @@
+{
+  "name": "Konami Style",
+  "country": "Japan",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Konami identified up to 2.24 million registration records and six million shipping transactions potentially affected. These counts can overlap and do not represent distinct customers.",
+  "how": "Unauthorised access affected Konami’s Japanese online shop. The records extend back to July 2003. Konami excluded passwords and credit card information from the reported exposure.",
+  "priority": "Review how long completed delivery records remain accessible from live shopping systems.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "Konami identified unauthorised access affecting its online shop."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Konami published the potential scope of exposure, including historical registration and delivery details."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Konami · 17 Dec 2026",
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "label": "BleepingComputer · 19 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-17"
+}

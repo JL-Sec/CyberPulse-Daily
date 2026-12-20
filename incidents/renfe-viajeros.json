@@ -1,0 +1,38 @@
+{
+  "name": "Renfe Viajeros",
+  "country": "Spain",
+  "sector": "Transport",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Renfe confirmed theft of registered user data. The categories at risk included contact details, password hashes and loyalty card numbers. The operator reported no indication that payment card data or identity documents were involved.",
+  "how": "Renfe identified unauthorised access to corporate systems. It is investigating the cause and extent of the incident with external specialists.",
+  "priority": "Confirm loyalty account changes through the official service, especially after unsolicited messages asking for verification codes.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "event": "Renfe’s initial investigation placed the likely start of the incident on this date."
+    },
+    {
+      "date": "2026-12-13",
+      "event": "Renfe confirmed that information about registered users was taken."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "The company detected unauthorised access and began its response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Renfe notice · checked · 20 Dec 2026",
+      "url": "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas"
+    },
+    {
+      "label": "COPE · 18 Dec 2026",
+      "url": "https://www.cope.es/actualidad/espana/noticias/renfe-denuncia-ciberataque-robo-datos-clientes-comprometidos-telefonos-moviles-correos-electronicos-numeros-tarjetas-fidelizacion-20261218_3497110.html"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z"
+}

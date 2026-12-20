@@ -1,0 +1,26 @@
+{
+  "name": "Officeworks",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Officeworks said customer email addresses, order identifiers and customer-selected nicknames had been accessed.",
+  "how": "The retailer identified Bazaarvoice as the supplier involved. Other retailers reported separate incidents at Yotpo. The initial route into Bazaarvoice remains unclear.",
+  "priority": "Check unexpected messages about previous orders through the original shop account.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "event": "ABC News reported the Officeworks warning about the Bazaarvoice incident. The date of access remains unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News · 19 Dec 2026",
+      "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z"
+}

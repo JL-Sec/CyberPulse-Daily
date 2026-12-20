@@ -1,0 +1,39 @@
+{
+  "name": "FreshBooks",
+  "country": "Canada",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Customers lost access to invoicing and payment workflows. FreshBooks said it had seen no indication that account information was affected as of its Saturday evening update.",
+  "how": "FreshBooks said it isolated systems after identifying a security threat. The investigation continues and the company has not specified the method involved.",
+  "priority": "Record invoice numbers and payments handled during the outage to avoid duplicate bills when service resumes.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "FreshBooks detected a threat and began emergency maintenance."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "The company described the isolation of systems as a precaution."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "FreshBooks said it was aiming for a weekend return. It had no firm restoration time."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FreshBooks · 19 Dec 2026",
+      "url": "https://status.freshbooks.com/incidents/dt5v35rvyq3f"
+    },
+    {
+      "label": "BleepingComputer · 18 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-17"
+}

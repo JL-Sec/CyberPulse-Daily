@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-20",
+  "archive_title": "alwaysdata, AdvancedMD & Australian Home Affairs",
+  "overview": "Hosting provider alwaysdata said the intruder who targeted its servers could have obtained credentials for services beyond its own network. In the US, AdvancedMD expects medical practices to face disruption through at least Sunday, while Australia’s Home Affairs department has suspended some online forms and portals. In Belgium, a separate intrusion at bpost disrupted new shipments and returns just before Christmas.",
+  "stories": [
+    {
+      "tag": "Hosting",
+      "topic": "Web infrastructure",
+      "title": "Hosting intruder targeted credentials that could open other services",
+      "short_title": "alwaysdata clarifies which credentials were most exposed",
+      "paragraphs": [
+        "French hosting provider alwaysdata said on Saturday that credentials stored in plain text by customers’ applications were most exposed during its 15–16 December intrusion. These can include database passwords and keys for external services. The provider said it stored the passwords it managed as hashes.",
+        "The intruder’s access ended on 16 December, but a copied key can remain valid elsewhere. The company has not established which secrets were taken from each customer."
+      ],
+      "sources": [
+        {
+          "label": "alwaysdata · updated · 19 Dec 2026",
+          "url": "https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/"
+        },
+        {
+          "label": "alwaysdata status · 16 Dec 2026",
+          "url": "https://status.alwaysdata.com/operation/496/detail/"
+        }
+      ],
+      "incident": "alwaysdata"
+    },
+    {
+      "tag": "Healthcare",
+      "topic": "US healthcare",
+      "title": "AdvancedMD expects disruption through Sunday as practices lose access",
+      "short_title": "AdvancedMD extends outage estimate through Sunday",
+      "paragraphs": [
+        "AdvancedMD paused sign-ins on 17 December while investigating a security concern. On Saturday it extended the expected outage through at least the end of Sunday and outlined temporary prescribing arrangements for medical practices. Its status updates do not establish that anyone accessed patient records."
+      ],
+      "sources": [
+        {
+          "label": "AdvancedMD · 19 Dec 2026",
+          "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+        }
+      ],
+      "incident": "advancedmd"
+    },
+    {
+      "tag": "Government",
+      "topic": "Australia",
+      "title": "Australia’s Home Affairs department takes online forms and portals offline",
+      "short_title": "Australian Home Affairs suspends some online services",
+      "paragraphs": [
+        "Australia’s Department of Home Affairs said on Sunday that it had taken some forms and portals offline as a precaution during a cyber investigation. It described the impact as limited to non-core services and said alternatives were available in some cases. It has not confirmed a data breach or identified when the incident began."
+      ],
+      "sources": [
+        {
+          "label": "BBC News · 20 Dec 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+        },
+        {
+          "label": "The Guardian · 20 Dec 2026",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        }
+      ],
+      "incident": "australia-home-affairs"
+    },
+    {
+      "tag": "Developer security",
+      "topic": "Software development",
+      "title": "Fake fixes in GitHub issue threads target developers with malware",
+      "short_title": "Malware disguised as fixes for GitHub issues",
+      "paragraphs": [
+        "BleepingComputer found malicious replies to bug reports in several projects, including OpenAI Codex and Claude Code. The replies echoed specific error messages and version numbers to make bogus fixes look credible. A researcher reported 50 comments across 45 repositories. The number of infections is unknown.",
+        "The evidence concerns comments posted by third parties. It does not establish that the projects’ software releases were compromised."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 19 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "tag": "Logistics",
+      "topic": "Belgium",
+      "title": "Unauthorised access disrupts bpost shipping and returns before Christmas",
+      "short_title": "bpost disruption affects new shipments and returns",
+      "paragraphs": [
+        "Belgian postal operator bpost detected suspicious activity on Friday evening and confirmed on Saturday that someone had accessed some platforms without permission. Online shops had trouble creating shipments and some parcel points could not print return labels. The company said deliveries already in transit were continuing at the time of its statement."
+      ],
+      "sources": [
+        {
+          "label": "VRT NWS · 19 Dec 2026",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/"
+        },
+        {
+          "label": "RTBF · 19 Dec 2026",
+          "url": "https://www.rtbf.be/article/une-attaque-informatique-perturbe-les-services-en-ligne-de-bpost-11832707"
+        }
+      ],
+      "incident": "bpost"
+    }
+  ],
+  "note": "Coverage to 06:58 GMT on 20 December. UK NCSC feeds, SecurityWeek, Retail Gazette and The Grocer were unavailable directly. CISA’s official GitHub catalogue was dated 18 December. Some news searches failed, limiting coverage of new disclosures."
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Bank of Maharashtra",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Police are investigating alleged transfers involving accounts linked to India’s cricket board and a government road scheme. The bank said it did not expect a material impact on business continuity.",
+  "how": "The bank acknowledged a security incident in a regulatory filing. Reports of losses are based on the police investigation. The bank did not confirm the amount or the method in its quoted disclosure.",
+  "priority": "Reconcile payment approvals and transfers with the affected account holders through independent channels.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "The alleged transfers span 14 to 17 December, according to police reporting."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The bank disclosed the incident to the stock exchanges and said it was assessing the impact."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Republic World · 20 Dec 2026",
+      "url": "https://www.republicworld.com/india/cyber-attack-hits-bank-of-maharashtra-rs-35-cr-stolen-from-bcci-account-rs-88-cr-from-govt-scheme-account-2026-12-20-143712"
+    },
+    {
+      "label": "International Business Times India · 20 Dec 2026",
+      "url": "https://www.ibtimes.co.in/bank-maharashtra-cyber-attack-rs-92-5-crore-fraud-bcci-maharashtra-government-accounts-hacked-909293"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-19"
+}

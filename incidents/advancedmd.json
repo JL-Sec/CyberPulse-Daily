@@ -1,0 +1,31 @@
+{
+  "name": "AdvancedMD",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The healthcare software provider paused sign-ins. It expects the platform to remain offline through at least the end of Sunday 20 December. There is no confirmed restoration time.",
+  "how": "AdvancedMD described a precautionary shutdown during a security investigation. Its updates do not establish unauthorised access to patient records.",
+  "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "AdvancedMD announced that it had paused sign-ins during an investigation."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The provider published continuity arrangements including temporary electronic prescribing and extended its outage estimate through Sunday at the earliest."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AdvancedMD · 19 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-17"
+}

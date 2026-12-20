@@ -1,0 +1,27 @@
+{
+  "name": "Aldi Australia",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Aldi reported disruption to internal applications and supplier systems. The retailer said customer data and supply chains were unaffected.",
+  "how": "The company was restoring access after a security incident. It did not identify a cause or a connection to other retail incidents.",
+  "priority": "Maintain a verified contact route for suppliers if normal ordering tools are unavailable.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "event": "Aldi described the disruption and restoration work in a statement reported by the Guardian on 20 December."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 20 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-19"
+}

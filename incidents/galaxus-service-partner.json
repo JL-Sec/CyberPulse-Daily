@@ -1,0 +1,31 @@
+{
+  "name": "Digitec Galaxus",
+  "country": "Switzerland",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The retailer said the customer information it examined concerned device insurance. The total number of affected people remains uncertain.",
+  "how": "Galaxus said a former service partner was the likely source. It found no indication of a compromise of its own systems. The group making the demand has not independently established the scale of the incident.",
+  "priority": "Check that former service providers enforce agreed deletion dates for insurance and order records.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "An extortion claim surfaced involving customer data."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Galaxus said its initial assessment pointed to a former device insurance partner."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Galaxus · 18 Dec 2026",
+      "url": "https://www.galaxus.ch/de/page/hacker-drohung-gegen-galaxus-das-musst-du-wissen-44777"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

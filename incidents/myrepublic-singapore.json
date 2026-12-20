@@ -1,0 +1,35 @@
+{
+  "name": "MyRepublic Singapore",
+  "country": "Singapore",
+  "sector": "Telecommunications",
+  "status": "Contained",
+  "access": "Support system vulnerability",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The company reported exposure of names, identity numbers and contact details for some customers. It excluded payment card details, banking information and account passwords.",
+  "how": "Someone accessed the customer support system without permission. MyRepublic said it closed the vulnerability and strengthened monitoring. The public account does not establish when access began.",
+  "priority": "Avoid relying on identity numbers alone when authorising changes to a mobile account.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "MyRepublic detected and contained the incident."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "The company informed Singapore’s data protection regulator."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "MyRepublic described the exposed information in response to media enquiries."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times · 19 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-17"
+}

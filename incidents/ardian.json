@@ -1,0 +1,31 @@
+{
+  "name": "Ardian",
+  "country": "France",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The investment firm warned that business contact details, job titles and email correspondence may have been exposed. The scale remains under investigation.",
+  "how": "Ardian confirmed unauthorised access to its customer relationship management system. It restricted access and engaged external specialists. An extortion claim reported by Reuters remains unverified.",
+  "priority": "Verify any emailed changes to investment or payment instructions through a previously established contact route.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Ardian detected unauthorised access and publicly acknowledged an incident involving internal systems."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ardian notice · checked · 20 Dec 2026",
+      "url": "https://www.ardian.com/gaeinjeongbo-yuchul-ganeungseongeul-annaedeulibnida"
+    },
+    {
+      "label": "Reuters via Euronext · 18 Dec 2026",
+      "url": "https://live.euronext.com/en/financial-news/french-investment-manager-ardian-hit-major-cybersecurity-incident"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-17"
+}

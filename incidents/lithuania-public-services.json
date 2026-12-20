@@ -1,0 +1,26 @@
+{
+  "name": "Lithuanian Centre of Registers · partner access",
+  "country": "Lithuania",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Microsoft software vulnerability",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The Centre of Registers suspended access for nine institutions after incidents affecting public bodies, including municipalities and clinics. Exposure of sensitive health information was unconfirmed.",
+  "how": "Lithuania’s cybersecurity centre reported incidents linked to CVE-2026-142748. The access restrictions were protective measures and do not establish that the central register itself was breached.",
+  "priority": "Review each institution’s system access independently before reinstating connections to shared public records.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "LRT reported that the national cybersecurity centre had recorded 16 incidents, nine involving public organisations. The Centre of Registers restricted access for nine institutions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LRT · 18 Dec 2026",
+      "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/del-microsoft-pazeidziamumo-lietuvoje-fiksuota-15-kibernetinio-saugumo-incidentu"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z"
+}

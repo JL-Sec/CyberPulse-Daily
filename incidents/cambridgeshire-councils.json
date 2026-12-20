@@ -1,0 +1,55 @@
+{
+  "name": "Cambridge City, Huntingdonshire and South Cambridgeshire councils",
+  "country": "UK",
+  "sector": "Local government",
+  "status": "Recovering",
+  "access": "Precautionary shutdown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Cambridge restored benefits, council tax, business rates and planning functions. Housing and land charge services were still affected at its latest update. All three councils said there was no data breach.",
+  "how": "The councils took services offline in response to a Microsoft security incident. They did not identify a specific vulnerability as the cause of the disruption. Recovery varied across the three councils.",
+  "priority": "Keep alternative channels available for residents reporting urgent repairs while appointment systems are unavailable.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "event": "The councils began reporting disruption."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "The three councils confirmed that no data breach had occurred."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "South Cambridgeshire confirmed restoration. Huntingdonshire reported continuing disruption."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Cambridge confirmed partial restoration. Housing repairs, tenancies, leasehold services and land charges remained affected."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cambridge City Council · 18 Dec 2026",
+      "url": "https://www.cambridge.gov.uk/updates/2026/12/10/technical-issues-affecting-systems"
+    },
+    {
+      "label": "South Cambridgeshire District Council · 17 Dec 2026",
+      "url": "https://www.scambs.gov.uk/update-on-cyber-security-incident-affecting-council-services"
+    },
+    {
+      "label": "Huntingdonshire District Council · 17 Dec 2026",
+      "url": "https://www.huntingdonshire.gov.uk/news/cyber-security-incident-affecting-council-services/"
+    },
+    {
+      "label": "Cambridge City Council · 14 Dec 2026",
+      "url": "https://www.cambridge.gov.uk/news/2026/12/14/councils-confirm-no-data-breach-following-national-microsoft-cyber-security-incident"
+    },
+    {
+      "label": "The Register · 18 Dec 2026",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-10"
+}

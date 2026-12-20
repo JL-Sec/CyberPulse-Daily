@@ -1,0 +1,31 @@
+{
+  "name": "Australian Department of Home Affairs",
+  "country": "Australia",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Home Affairs took some public forms and portals offline. The department described a limited impact on non-core online services and said alternatives were available in some cases.",
+  "how": "The department said it suspended services as a precaution during an investigation. The statement did not identify a route of entry or confirm personal data loss.",
+  "priority": "Publicise alternative routes for affected applications on the department’s own website to reduce the risk of impersonation.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "Home Affairs announced the incident and the suspension of some forms and portals. It did not specify when the incident began."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BBC News · 20 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+    },
+    {
+      "label": "The Guardian · 20 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-20"
+}

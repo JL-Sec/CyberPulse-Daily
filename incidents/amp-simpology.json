@@ -1,0 +1,35 @@
+{
+  "name": "AMP Bank · Simpology",
+  "country": "Australia",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The breach affected about 4,950 home loan applicants. Depending on the applicant, the records included identity documents, personal details and mortgage application information.",
+  "how": "Simpology provides software for brokers to submit applications. It confirmed retrieval of data relating to one lender. AMP was establishing which fields had been accessed for each person.",
+  "priority": "Identify which identity documents were involved for each applicant before advising on replacement or fraud monitoring.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "AMP described the affected application data and said it was contacting applicants with Simpology. The intrusion date was unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AMP Bank · 18 Dec 2026",
+      "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
+    },
+    {
+      "label": "ABC News · 18 Dec 2026",
+      "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+    },
+    {
+      "label": "iTnews · 18 Dec 2026",
+      "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

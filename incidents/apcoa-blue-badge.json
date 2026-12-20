@@ -1,0 +1,26 @@
+{
+  "name": "APCOA UK · Blue Badge portal",
+  "country": "UK",
+  "sector": "Transport",
+  "status": "Notifying",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "APCOA warned Blue Badge holders that contact details, vehicle registrations, permit information and parking transaction histories were exposed. The operator excluded passwords, bank details and payment information.",
+  "how": "The incident affected a technology supplier supporting the Blue Badge portal. The report did not establish how access began or the total number of drivers affected.",
+  "priority": "Check parking demands directly with the operator. A caller who knows a registration number and parking history may still be impersonating it.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The Register reported APCOA’s customer notification. APCOA said it had secured affected systems and engaged specialists. The date of the intrusion remains unclear."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Register · 18 Dec 2026",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z"
+}

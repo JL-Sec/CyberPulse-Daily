@@ -6,17 +6,33 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Tauron warned that someone may have accessed customer information held in electricity sales systems. The scale and any copying of data remain unconfirmed.",
+  "impact": "The utility warned of possible exposure of personal data across two sales subsidiaries. It temporarily disabled payments in its customer portal and mobile app as a precaution. The number of people affected remains unconfirmed.",
   "how": "The utility reported a possible data exposure to the authorities. The available statements do not establish the entry method or a connection with Orlen.",
   "priority": "Preserve access logs from the sales systems to identify which customer records may have been viewed.",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "timeline": [
     {
       "date": "2026-12-17",
       "event": "Tauron warned of possible unauthorised access to customer data. Authorities began helping to assess the incident."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "BleepingComputer reported unauthorised access involving two electricity sales subsidiaries. Tauron warned that a significant number of customers could be affected."
     }
   ],
   "sources": [
+    {
+      "label": "BleepingComputer · 18 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "label": "Tauron · 17 Dec 2026",
+      "url": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze"
+    },
+    {
+      "label": "Tauron · checked · 20 Dec 2026",
+      "url": "https://www.tauron.pl/info"
+    },
     {
       "label": "Gazeta.pl · 17 Dec 2026",
       "url": "https://next.gazeta.pl/next/7,151003,33185924,kolejny-atak-na-polski-sektor-energetyczny-w-tauronie-moglo.html"
@@ -31,5 +47,6 @@
     }
   ],
   "added_at": "2026-12-18T07:04:37Z",
-  "disclosed_on": "2026-12-17"
+  "disclosed_on": "2026-12-17",
+  "updated_at": "2026-12-20T07:11:06Z"
 }

@@ -1,0 +1,31 @@
+{
+  "name": "MoneyMax",
+  "country": "Singapore",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The pawnbroker was checking whether personal information on affected servers had been accessed. It reported no material operational impact in its preliminary assessment.",
+  "how": "MoneyMax identified unauthorised activity on some servers, isolated them and restricted access. The entry route and extent of exposure remain unknown.",
+  "priority": "Compare server access logs with records of customer file access before estimating the number affected.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "MoneyMax became aware of unauthorised activity."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "The group described the incident and containment measures in an exchange filing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times · 19 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/moneymax-hit-by-cybersecurity-breach-containment-measures-activated"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

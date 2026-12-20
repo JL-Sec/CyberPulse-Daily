@@ -1,0 +1,35 @@
+{
+  "name": "Seedly",
+  "country": "Singapore",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some users’ contact information was exposed. Financial account details including masked card numbers and expiry dates may also have been accessed. Seedly reported no evidence of password compromise.",
+  "how": "Seedly identified unauthorised access to user data and took steps to contain it. The company has not established a public count of affected users in the cited reporting.",
+  "priority": "Confirm unexpected financial messages independently. A partial card number is not proof that the caller represents the issuer.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "Seedly detected access and began containment."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Seedly disclosed the categories of data affected."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The Straits Times reported individual notifications and the response from Singapore’s cybersecurity agency."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times · 19 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-18"
+}

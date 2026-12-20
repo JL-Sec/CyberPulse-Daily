@@ -1,0 +1,43 @@
+{
+  "name": "alwaysdata",
+  "country": "France",
+  "sector": "Hosting",
+  "status": "Contained",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The hosting company warned customers that credentials stored by applications could expose other services. It said passwords managed by alwaysdata were hashed. It did not establish which secrets were copied for each customer.",
+  "how": "An intruder targeted secrets on hosting servers. The company distinguished plain-text configuration values and keys from its own managed passwords. The exposure could extend to external services that trust those credentials.",
+  "priority": "Prioritise replacement of third-party credentials stored in application configurations and review their use during the intrusion.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "The provider detected the intrusion. Investigators later identified earlier activity that morning."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "The provider reported stopping the intruder at about 13:30 Paris time."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "A technical bulletin described the exposure of secrets across hosted applications."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The provider clarified that secrets stored in plain text were most exposed and that its managed passwords were stored as hashes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "alwaysdata · updated · 19 Dec 2026",
+      "url": "https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/"
+    },
+    {
+      "label": "alwaysdata status · 16 Dec 2026",
+      "url": "https://status.alwaysdata.com/operation/496/detail/"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-16"
+}

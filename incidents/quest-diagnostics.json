@@ -1,0 +1,43 @@
+{
+  "name": "Quest Diagnostics",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Notifying",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Quest said it was notifying approximately 2.45 million people. Depending on the individual, exposed information could include test results, diagnosis codes, insurance details or Social Security numbers.",
+  "how": "An unauthorised party accessed Quanum Lab Services Manager, which healthcare providers use to order tests and retrieve results. Quest has not specified the initial access method in its filing.",
+  "priority": "Review which patient records each account viewed and tailor notification to the information involved.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-10-21",
+      "event": "Quest discovered unauthorised access to the laboratory platform. The date of initial access remains unknown."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "A US regulatory filing quantified the notifications and identified the categories of patient information involved."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Quest Diagnostics · 18 Dec 2026",
+      "url": "https://www.questdiagnostics.com/links/quanum-notice"
+    },
+    {
+      "label": "Quest Diagnostics SEC filing · 18 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm"
+    },
+    {
+      "label": "BleepingComputer · 18 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+      "label": "Quest Diagnostics SEC filing · 22 Oct 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000094787126000941/ss6979200_8k.htm"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-10-22"
+}

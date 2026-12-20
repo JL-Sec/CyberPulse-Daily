@@ -1,0 +1,35 @@
+{
+  "name": "bpost",
+  "country": "Belgium",
+  "sector": "Logistics",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some online shops could not create shipments and parcel points could not print return labels. The operator said parcels already in transit were still being delivered at the time of reporting.",
+  "how": "bpost confirmed unauthorised access to some platforms. The disruption affected Shipping Manager. The available statements do not establish the route of entry or confirm theft of customer information.",
+  "priority": "Keep a record of outstanding returns and check for duplicate labels when systems are available again.",
+  "reviewed": "2026-12-20",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "bpost detected suspicious activity on Friday evening."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The operator confirmed access to some platforms and described the impact on merchants and parcel points."
+    }
+  ],
+  "sources": [
+    {
+      "label": "VRT NWS · 19 Dec 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/"
+    },
+    {
+      "label": "RTBF · 19 Dec 2026",
+      "url": "https://www.rtbf.be/article/une-attaque-informatique-perturbe-les-services-en-ligne-de-bpost-11832707"
+    }
+  ],
+  "added_at": "2026-12-20T07:11:06Z",
+  "disclosed_on": "2026-12-19"
+}

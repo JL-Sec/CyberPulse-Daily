@@ -6,22 +6,31 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "The restaurant booking platform suffered more than seven hours of disruption. Exposure of customer data has not been established.",
+  "impact": "Resy restored bookings after more than seven hours of disruption. No customer data exposure has been established.",
   "how": "Resy detected suspicious activity. Login, account management and bookings were disrupted. The cause and extent of any unauthorised access remain unclear.",
   "priority": "Maintain an offline record of upcoming reservations with access limited to staff on duty.",
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-20",
   "timeline": [
     {
       "date": "2026-12-16",
       "event": "Resy reported suspicious activity and said it was investigating the disruption."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Resy said service was restored, including restaurant access to reservations and floor plans. This did not settle the scope of the incident."
     }
   ],
   "sources": [
+    {
+      "label": "PYMNTS · 17 Dec 2026",
+      "url": "https://www.pymnts.com/cybersecurity/2026/schwab-ardian-and-resy-report-outages/"
+    },
     {
       "label": "BleepingComputer · 16 Dec 2026",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
     }
   ],
   "added_at": "2026-12-17T07:13:29Z",
-  "disclosed_on": "2026-12-16"
+  "disclosed_on": "2026-12-16",
+  "updated_at": "2026-12-20T07:11:06Z"
 }
