@@ -1,0 +1,30 @@
+{
+  "name": "Howard Kennedy",
+  "country": "UK",
+  "sector": "Legal services",
+  "status": "Investigating",
+  "access": "Single device",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The firm contacted affected clients and said it saw no continuing unauthorised access.",
+  "how": "The firm reported one affected device and immediate containment. Its investigation continues. Claims about the volume of stolen files remain unverified.",
+  "priority": "Check what client material was available on the affected device.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "The firm identified unauthorised activity."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Reporting documented the firm’s acknowledgement of the incident and its response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "International Business Times UK · 22 Dec 2026",
+      "url": "https://www.ibtimes.co.uk/english-law-firms-cyber-incidents-ransomware-leak-site-1840337"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z"
+}

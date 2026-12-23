@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Customers lost access to invoicing and payment workflows. FreshBooks said it had seen no indication that account information was affected as of its Saturday evening update.",
+  "impact": "Core services are operational again following disruption to invoicing and payments. FreshBooks reported no indication of customer account data exposure.",
   "how": "FreshBooks said it isolated systems after identifying a security threat. The investigation continues and the company has not specified the method involved.",
   "priority": "Record invoice numbers and payments handled during the outage to avoid duplicate bills when service resumes.",
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -22,9 +22,17 @@
     {
       "date": "2026-12-19",
       "event": "FreshBooks said it was aiming for a weekend return. It had no firm restoration time."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "FreshBooks confirmed restoration of sign-ins, invoicing and payments. The security investigation continued."
     }
   ],
   "sources": [
+    {
+      "label": "FreshBooks service status · 20 Dec 2026",
+      "url": "https://status.freshbooks.com/incidents/dt5v35rvyq3f"
+    },
     {
       "label": "FreshBooks · 19 Dec 2026",
       "url": "https://status.freshbooks.com/incidents/dt5v35rvyq3f"
@@ -35,5 +43,6 @@
     }
   ],
   "added_at": "2026-12-20T07:11:06Z",
-  "disclosed_on": "2026-12-17"
+  "disclosed_on": "2026-12-17",
+  "updated_at": "2026-12-23T07:07:17Z"
 }

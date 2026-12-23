@@ -1,0 +1,35 @@
+{
+  "name": "Labour Party",
+  "country": "UK",
+  "sector": "Politics",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some personal information about members and supporters was accessed. The party said its main membership and donation systems and the financial data they hold were unaffected.",
+  "how": "The party took digital campaigning and membership tools offline. It has not identified the entry route, the intruder or the number of people affected.",
+  "priority": "Verify unexpected requests to renew membership or change donation details through an independent channel.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "event": "Labour acknowledged an incident and took tools offline."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "The party warned some members of possible exposure and said it expected to provide more detail in January."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Recorded Future News · 22 Dec 2026",
+      "url": "https://therecord.media/uk-labor-party-data-breach"
+    },
+    {
+      "label": "Recorded Future News · 10 Dec 2026",
+      "url": "https://therecord.media/uk-labour-party-cyberattack"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-10"
+}

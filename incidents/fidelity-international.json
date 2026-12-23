@@ -1,0 +1,26 @@
+{
+  "name": "Fidelity International",
+  "country": "UK",
+  "sector": "Financial services",
+  "status": "Notifying",
+  "access": "Email supplier",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Some customers’ names, email addresses, birth dates and postcodes were obtained. Fidelity says money and investments remain secure. The affected count is unknown.",
+  "how": "The access involved a customer email platform separate from investment systems. Fidelity said the access was removed.",
+  "priority": "Verify pension correspondence independently, even if it contains correct personal details.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Fidelity’s customer notice confirmed exposure and direct contact with affected customers. The incident date is unknown."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fidelity International (checked) · 23 Dec 2026",
+      "url": "https://www.fidelity.co.uk/customer-communication/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z"
+}

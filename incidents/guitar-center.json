@@ -1,0 +1,43 @@
+{
+  "name": "Guitar Center",
+  "country": "US",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Legacy application",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Oregon officials put the affected population at 4,372,397. Order details and payment card numbers were taken. Many cards had expired and security codes were excluded.",
+  "how": "A legacy application credential and a vulnerable server exposed a transaction database. An encryption key was also stolen.",
+  "priority": "Separate payment keys from transaction systems and minimise retention of old orders.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "event": "The retailer suffered a compromise of its e-commerce environment."
+    },
+    {
+      "date": "2026-12-05",
+      "event": "The investigation established how the intruder reached historical transaction data."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "The company filed notice in Iowa, with customer emails planned from around 21 December."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Reporting established the national scale using state notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guitar Center filing in Iowa · 16 Dec 2026",
+      "url": "https://www.iowaattorneygeneral.gov/media/cms/12162026_Guitar_Center_Inc_7296907E9ABAD.pdf"
+    },
+    {
+      "label": "Recorded Future News · 22 Dec 2026",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-16"
+}

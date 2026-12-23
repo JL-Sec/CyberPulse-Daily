@@ -1,0 +1,35 @@
+{
+  "name": "HM Revenue & Customs",
+  "country": "UK",
+  "sector": "Government",
+  "status": "Impact assessed",
+  "access": "Legacy infrastructure",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "8.5 million contact records included names, addresses and contact history. HMRC said personal and business tax accounts were unaffected.",
+  "how": "An intruder accessed records in a legacy data centre in late 2023. The incident became public in December 2026.",
+  "priority": "Include retired platforms in security inventories until all customer data has been removed.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "HMRC published its response to a regulatory reprimand over the 2023 incident."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "HMRC publicly disputed allegations that it had concealed the incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HMRC · 18 Dec 2026",
+      "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+    },
+    {
+      "label": "BBC News · 22 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-18"
+}

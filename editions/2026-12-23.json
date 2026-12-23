@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-23",
+  "archive_title": "Labour, Ivanti & Microsoft cloud access",
+  "overview": "Labour has warned members that an intruder accessed some personal data, while its main membership and donation systems were spared. Microsoft reported mailbox searches linked to the Ivanti incident, which has left cloud helpdesks offline. In a separate intrusion, attackers used Australian distributor Dicker Data’s administrator rights to change accounts in several Microsoft customer environments.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "topic": "UK politics",
+      "title": "Labour warns members that an intruder accessed personal data",
+      "short_title": "Labour confirms access to member and supporter data",
+      "paragraphs": [
+        "Labour told some members on Tuesday that an intruder had accessed a limited amount of personal information on party systems. It had taken digital campaigning and membership tools offline earlier in December. The party said its main membership and donation systems, including the financial information they hold, were unaffected.",
+        "Labour has yet to say how many people were affected or exactly which details the intruder saw. It expects to tell those affected more in January."
+      ],
+      "sources": [
+        {
+          "label": "Recorded Future News · 22 Dec 2026",
+          "url": "https://therecord.media/uk-labor-party-data-breach"
+        },
+        {
+          "label": "Recorded Future News · 10 Dec 2026",
+          "url": "https://therecord.media/uk-labour-party-cyberattack"
+        }
+      ],
+      "incident": "labour-party"
+    },
+    {
+      "tag": "Entra ID",
+      "topic": "Enterprise identity",
+      "title": "Ivanti cloud outage continues as Microsoft reports misuse of application credentials",
+      "short_title": "Ivanti incident reaches connected Microsoft environments",
+      "paragraphs": [
+        "Ivanti suspended its cloud IT service management platform on 21 December after detecting suspicious activity beyond its Washington region. At 06:39 GMT on Wednesday its service page still showed an investigation in progress.",
+        "Microsoft reported that intruders used application credentials to search mailboxes in connected environments. That extends the potential impact beyond the loss of a helpdesk service. Ivanti said it knew of only a handful of customers whose data might be affected."
+      ],
+      "sources": [
+        {
+          "label": "Ivanti service status · 23 Dec 2026",
+          "url": "https://status.ivanticloud.com/"
+        },
+        {
+          "label": "TechTarget · 22 Dec 2026",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+        },
+        {
+          "label": "BleepingComputer · 22 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        }
+      ],
+      "incident": "ivanti-itsm"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Cloud administration",
+      "title": "Intruders used a distributor’s access to change Microsoft customer accounts",
+      "short_title": "Dicker Data reports access to several Microsoft tenancies",
+      "paragraphs": [
+        "Australian distributor Dicker Data said intruders targeted 62 Microsoft tenancies managed by 53 partners on 19 and 20 December. They entered several and used delegated administrator rights to change accounts and permissions. The company said it had removed the access and found no evidence of data theft or loss.",
+        "Dicker Data said the access was confined to its cloud management environments. Its own billing platform and internal systems were unaffected."
+      ],
+      "sources": [
+        {
+          "label": "Dicker Data · 21 Dec 2026",
+          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+        },
+        {
+          "label": "BleepingComputer · 22 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+        }
+      ],
+      "incident": "dicker-data"
+    },
+    {
+      "tag": "Active exploitation",
+      "topic": "Enterprise software",
+      "title": "CISA confirms exploitation of a ServiceNow sandbox bypass",
+      "short_title": "CISA adds ServiceNow code execution flaw to exploited list",
+      "paragraphs": [
+        "CISA added CVE-2026-138442 to its known exploited vulnerabilities catalogue on 22 December. The flaw allows an unauthenticated attacker to bypass restrictions on scripts and run code on an affected ServiceNow AI Platform instance. The listing does not identify victims or establish how widespread the attacks are."
+      ],
+      "sources": [
+        {
+          "label": "CISA catalogue · 22 Dec 2026",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+        },
+        {
+          "label": "ServiceNow CVE record · 17 Dec 2026",
+          "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138442.json"
+        }
+      ]
+    },
+    {
+      "tag": "Healthcare",
+      "topic": "Service recovery",
+      "title": "AdvancedMD restores electronic prescribing as medical practices regain limited access",
+      "short_title": "AdvancedMD brings prescribing back online",
+      "paragraphs": [
+        "US healthcare software provider AdvancedMD said on Tuesday evening local time that electronic prescribing was working again after its 17 December shutdown. Practices have limited access to patient records and practice management tools. Some connections to other systems remain unreliable.",
+        "The provider said it had detected unauthorised activity but currently believed patient and customer personal information was unaffected. Its investigation continues, with no timetable for full restoration."
+      ],
+      "sources": [
+        {
+          "label": "AdvancedMD incident centre · 22 Dec 2026",
+          "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
+        },
+        {
+          "label": "AdvancedMD service status · 22 Dec 2026",
+          "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+        }
+      ],
+      "incident": "advancedmd"
+    }
+  ],
+  "note": "Coverage to 07:00 GMT on 23 December. The UK NCSC feed available to us stopped at 16 December. CISA’s official GitHub catalogue supplied exploitation listings. Google News and some UK retail feeds were unavailable, limiting discovery of regional incidents."
+}

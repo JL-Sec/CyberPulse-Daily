@@ -1,0 +1,35 @@
+{
+  "name": "Dicker Data",
+  "country": "Australia",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Stolen credentials",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The intruder targeted 62 Microsoft tenancies managed by 53 partners and entered several. The distributor reported no evidence of data theft or loss.",
+  "how": "Stolen credentials and temporary sign-in passes enabled access to cloud administration systems. The intruder used delegated privileges to alter accounts in customer environments.",
+  "priority": "Review partner administration logs alongside changes to privileged accounts in customer tenants.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "event": "Unauthorised access to Microsoft cloud management environments began and continued on 20 December."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Dicker Data said it removed access and contacted every affected partner."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Dicker Data · 21 Dec 2026",
+      "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+    },
+    {
+      "label": "BleepingComputer · 22 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-21"
+}

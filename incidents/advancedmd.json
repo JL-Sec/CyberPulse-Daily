@@ -2,14 +2,14 @@
   "name": "AdvancedMD",
   "country": "US",
   "sector": "Healthcare",
-  "status": "Investigating",
+  "status": "Recovering",
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "The healthcare software provider paused sign-ins. It expects the platform to remain offline through at least the end of Sunday 20 December. There is no confirmed restoration time.",
-  "how": "AdvancedMD described a precautionary shutdown during a security investigation. Its updates do not establish unauthorised access to patient records.",
+  "impact": "Practices have limited access to clinical records, practice management and the patient portal. Electronic prescribing is back. Some integrations may still be unreliable.",
+  "how": "AdvancedMD detected unauthorised activity and took the platform offline. Its investigation continues. The company currently believes patient and customer personal information was unaffected.",
   "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -18,14 +18,27 @@
     {
       "date": "2026-12-19",
       "event": "The provider published continuity arrangements including temporary electronic prescribing and extended its outage estimate through Sunday at the earliest."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "AdvancedMD began restoring clinical services and re-enabled prescribing and third-party API access, with some limitations."
     }
   ],
   "sources": [
+    {
+      "label": "AdvancedMD resource centre · 22 Dec 2026",
+      "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
+    },
+    {
+      "label": "AdvancedMD service update · 22 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+    },
     {
       "label": "AdvancedMD · 19 Dec 2026",
       "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
     }
   ],
   "added_at": "2026-12-20T07:11:06Z",
-  "disclosed_on": "2026-12-17"
+  "disclosed_on": "2026-12-17",
+  "updated_at": "2026-12-23T07:07:17Z"
 }

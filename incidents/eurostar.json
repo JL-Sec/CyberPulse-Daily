@@ -1,0 +1,35 @@
+{
+  "name": "Eurostar",
+  "country": "UK",
+  "sector": "Transport",
+  "status": "Investigating",
+  "access": "Supplier exposure",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Contact information and journey details may have been exposed. Eurostar ruled out payment, passport and password data. The number affected is unclear.",
+  "how": "The incident involved an application provided to operational teams by a supplier. The initial entry route remains unknown.",
+  "priority": "Treat unexpected booking changes referencing genuine journeys as potentially fraudulent.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Eurostar detected an incident involving a supplier application."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Eurostar said it had notified affected customers and opened an investigation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Eurostar · 19 Dec 2026",
+      "url": "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+    },
+    {
+      "label": "BleepingComputer · 21 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-19"
+}

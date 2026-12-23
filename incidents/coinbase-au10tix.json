@@ -1,0 +1,39 @@
+{
+  "name": "Coinbase · AU10TIX",
+  "country": "US",
+  "sector": "Financial services",
+  "status": "Notifying",
+  "access": "Supplier vulnerability",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some Coinbase verification information was taken. A state filing identifies 17,382 Texans. The overall count is unknown.",
+  "how": "An intruder exploited a flaw at identity verification supplier AU10TIX. Coinbase said its own systems were unaffected.",
+  "priority": "Avoid relying on previously submitted identity details alone during account recovery.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "event": "AU10TIX discovered unauthorised access."
+    },
+    {
+      "date": "2026-12-05",
+      "event": "The provider disclosed a security incident."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Coinbase sent customer notices about the exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AU10TIX · 5 Dec 2026",
+      "url": "https://www.au10tix.com/blog/security-incident-update/"
+    },
+    {
+      "label": "BleepingComputer · 21 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-18"
+}

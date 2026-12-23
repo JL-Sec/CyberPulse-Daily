@@ -9,7 +9,7 @@
   "impact": "Abbott is notifying people whose personal or health information may have been affected. The information varied by individual and could include medical, insurance and claims data. Abbott’s notice does not give a total.",
   "how": "Abbott reported unauthorised access to certain internal systems of its cancer diagnostics business. The company said manufacturing and laboratory operations were unaffected. The precise scope of exposure remains uncertain.",
   "priority": "Verify unexpected contacts about tests or insurance using a known healthcare provider number.",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-06-19",
@@ -30,9 +30,17 @@
     {
       "date": "2026-12-11",
       "event": "Abbott announced individual notifications following its review."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "A US federal complaint alleged inadequate protection of diagnostic information. The allegations have not been adjudicated."
     }
   ],
   "sources": [
+    {
+      "label": "Bloomberg Law · 22 Dec 2026",
+      "url": "https://news.bloomberglaw.com/privacy-and-data-security/abbott-labs-patient-sues-over-shinyhunters-claimed-data-breach"
+    },
     {
       "label": "Abbott · 11 Dec 2026",
       "url": "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business"
@@ -47,5 +55,6 @@
     }
   ],
   "added_at": "2026-12-18T07:04:37Z",
-  "disclosed_on": "2026-07-16"
+  "disclosed_on": "2026-07-16",
+  "updated_at": "2026-12-23T07:07:17Z"
 }

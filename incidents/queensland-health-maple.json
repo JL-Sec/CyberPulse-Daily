@@ -1,0 +1,31 @@
+{
+  "name": "Queensland Health · Maple",
+  "country": "Australia",
+  "sector": "Healthcare",
+  "status": "Notifying",
+  "access": "Supplier platform",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Queensland Health notified 28,965 people and 6,841 businesses. Contact and licensing details were involved. The department excluded patient and clinical records.",
+  "how": "An unauthorised user accessed the third-party Maple licensing platform. The department revised its initial low-risk assessment.",
+  "priority": "Review licensing records separately from clinical records when assessing supplier incidents.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "event": "The reported access window began and ran through 10 December."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "The department announced notifications following reassessment."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 22 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-22"
+}

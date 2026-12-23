@@ -9,7 +9,7 @@
   "impact": "Woolworths expects online shopping to remain unavailable through Christmas. It estimated a sales shortfall of A$180 million through 13 December.",
   "how": "The first disclosure concerned a database of around 14 million customer records. A separate incident led Woolworths to isolate systems supporting online shopping and distribution. The public evidence does not establish a common cause or a shared attacker.",
   "priority": "Test how stores can replenish stock and fulfil existing orders if central ordering systems are unavailable.",
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-12-04",
@@ -34,9 +34,17 @@
     {
       "date": "2026-12-17",
       "event": "The chief executive estimated that restoring services would take weeks. She gave no firm reopening date."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Australia’s prime minister said national supplies had stabilised, although some stores still had gaps."
     }
   ],
   "sources": [
+    {
+      "label": "The Guardian · 22 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+    },
     {
       "label": "The Guardian · 17 Dec 2026",
       "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
@@ -64,5 +72,5 @@
   ],
   "added_at": "2026-12-16T07:07:17Z",
   "disclosed_on": "2026-12-04",
-  "updated_at": "2026-12-17T07:13:29Z"
+  "updated_at": "2026-12-23T07:07:17Z"
 }

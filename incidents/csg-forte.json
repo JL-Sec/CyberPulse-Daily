@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "CSG Forte reported disruption affecting access to its services. Parent company CSG said recovery was still under way on Saturday evening.",
+  "impact": "The outage disrupted payment terminals and utility billing. Services are returning in stages and customer recovery times vary.",
   "how": "CSG confirmed a cyberattack and said it was working with outside security specialists and US federal authorities. The published updates do not establish a data breach or explain the entry route.",
   "priority": "Retain independent records of pending transactions and reconcile them before retrying payments.",
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-12-16",
@@ -22,9 +22,21 @@
     {
       "date": "2026-12-19",
       "event": "CSG confirmed it was working with the FBI and other authorities to restore services."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "CSG confirmed a staged recovery that began on 20 December. Riverhead had still reported card terminal disruption on 21 December."
     }
   ],
   "sources": [
+    {
+      "label": "CSG · 22 Dec 2026",
+      "url": "https://www.csgi.com/csg-service-update"
+    },
+    {
+      "label": "Riverhead News-Review · 21 Dec 2026",
+      "url": "https://riverheadnewsreview.timesreview.com/2026/12/141985/riverhead-town-hall-credit-card-terminals-still-down-after-cyberattack/"
+    },
     {
       "label": "CSG · 19 Dec 2026",
       "url": "https://www.csgi.com/csg-service-update"
@@ -35,5 +47,6 @@
     }
   ],
   "added_at": "2026-12-20T07:11:06Z",
-  "disclosed_on": "2026-12-16"
+  "disclosed_on": "2026-12-16",
+  "updated_at": "2026-12-23T07:07:17Z"
 }

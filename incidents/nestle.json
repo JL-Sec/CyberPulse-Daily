@@ -6,10 +6,10 @@
   "actor": "Emperador and The CABAL (alleged)",
   "status": "Investigating",
   "confidence": "Reported",
-  "impact": "Employee, consumer and business partner information was stolen. A former US employee has brought a lawsuit. The volume of data remains unverified.",
+  "impact": "Employee, consumer and business partner data was taken. More than one million email addresses were reported in directory data, including guests. This is not a count of affected individuals.",
   "how": "Two groups claimed responsibility. Matching samples reported by BleepingComputer do not establish who entered the network or how.",
   "priority": "Brief staff and suppliers on impersonation risks and independently check changes to payment instructions.",
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-23",
   "timeline": [
     {
       "date": "2026-12-08",
@@ -22,9 +22,17 @@
     {
       "date": "2026-12-16",
       "event": "FoodNavigator reported a US lawsuit alleging inadequate protection of personal information. The allegations have not been adjudicated."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "SecurityWeek reported that Have I Been Pwned identified more than one million email addresses in a copy of the Entra ID directory."
     }
   ],
   "sources": [
+    {
+      "label": "SecurityWeek · 22 Dec 2026",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
     {
       "label": "FoodNavigator · 16 Dec 2026",
       "url": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/"
@@ -36,5 +44,5 @@
   ],
   "added_at": "2026-12-15T21:19:38Z",
   "disclosed_on": "2026-12-08",
-  "updated_at": "2026-12-17T07:13:29Z"
+  "updated_at": "2026-12-23T07:07:17Z"
 }

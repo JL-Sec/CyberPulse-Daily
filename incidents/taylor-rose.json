@@ -1,0 +1,26 @@
+{
+  "name": "Taylor Rose",
+  "country": "UK",
+  "sector": "Legal services",
+  "status": "Investigating",
+  "access": "Phishing",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The firm said a limited part of its document store was affected and excluded core case management and financial systems.",
+  "how": "The firm attributed the incident to phishing. It notified the ICO and the Solicitors Regulation Authority. Claims about the volume of stolen files remain unverified.",
+  "priority": "Independently verify changes to client payment instructions.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Reporting documented the firm’s acknowledgement of the incident and its response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "International Business Times UK · 22 Dec 2026",
+      "url": "https://www.ibtimes.co.uk/english-law-firms-cyber-incidents-ransomware-leak-site-1840337"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z"
+}

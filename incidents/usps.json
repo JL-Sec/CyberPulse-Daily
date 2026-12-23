@@ -1,0 +1,35 @@
+{
+  "name": "US Postal Service",
+  "country": "US",
+  "sector": "Postal services",
+  "status": "Contained",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "USPS said operations continued. The extent of any theft of customer, employee or financial information remains unverified.",
+  "how": "USPS detected suspicious server activity. An extortion group calling itself The Cabal claimed responsibility. USPS has not confirmed that attribution.",
+  "priority": "Authenticate delivery and redelivery messages through official tracking channels.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "event": "An extortion group claimed it had stolen postal data."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "USPS confirmed an incident and said it had contained the activity."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Recorded Future News · 22 Dec 2026",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+    },
+    {
+      "label": "BleepingComputer · 22 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-22"
+}

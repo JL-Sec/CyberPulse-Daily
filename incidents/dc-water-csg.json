@@ -1,0 +1,31 @@
+{
+  "name": "DC Water · CSG",
+  "country": "US",
+  "sector": "Utilities",
+  "status": "Recovering",
+  "access": "Supplier outage",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Customers lost access to bill copies and paper billing was disrupted. DC Water reported no indication of compromised payment information or disruption to water supply.",
+  "how": "A cybersecurity incident at billing provider CSG interrupted bill production and distribution.",
+  "priority": "Maintain alternative channels for customers to verify balances during outages.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "DC Water described the disruption to electronic and paper billing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "DC Water · 18 Dec 2026",
+      "url": "https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption"
+    },
+    {
+      "label": "Hoodline · 21 Dec 2026",
+      "url": "https://hoodline.com/2026/12/dc-water-billing-services-disrupted-by-cyberattack-late-fees-paused/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-18"
+}

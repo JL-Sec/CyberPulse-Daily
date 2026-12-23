@@ -1,0 +1,35 @@
+{
+  "name": "Yazio",
+  "country": "Germany",
+  "sector": "Health technology",
+  "status": "Notifying",
+  "access": "Analytics environment",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "At least 26.5 million users may have been affected. Exposed information varied and could include email addresses and health or diet information.",
+  "how": "An intruder accessed an internal analytics environment. The company said it revoked affected credentials and integration tokens.",
+  "priority": "Minimise identifying data in health analytics systems.",
+  "reviewed": "2026-12-23",
+  "timeline": [
+    {
+      "date": "2026-11-15",
+      "event": "Unauthorised access occurred. Yazio detected it three days later."
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Yazio initially disclosed the incident."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "BleepingComputer reported the scale of exposure following further notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 21 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    }
+  ],
+  "added_at": "2026-12-23T07:07:17Z",
+  "disclosed_on": "2026-12-02"
+}
