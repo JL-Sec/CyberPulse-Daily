@@ -1,0 +1,35 @@
+{
+  "name": "Orlando Health",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The organisation reported disruption to electronic systems and telephone services. Patients reported difficulties accessing portals. No patient data theft was established.",
+  "how": "Orlando Health described a cyber event. The technical cause and full geographical scope remain unclear.",
+  "priority": "Maintain alternative routes for appointments and communication during portal outages.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Orlando Health reported electronic service and phone disruption."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Reporting described continuing problems for patients trying to use online portals."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC 33/40 · 21 Dec 2026",
+      "url": "https://abc3340.com/news/local/orlando-health-reports-cyber-incident-impact-on-alabama-hospitals-unclear"
+    },
+    {
+      "label": "Digital Boom · 22 Dec 2026",
+      "url": "https://adigitalboom.com/news/orlando-health-cyber-event/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-21"
+}

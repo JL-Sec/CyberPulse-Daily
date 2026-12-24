@@ -1,0 +1,35 @@
+{
+  "name": "Petbarn",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Customer database",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Contact and order details may have been exposed, alongside partial card information or PayPal identifiers for some customers. Petbarn excluded full card numbers, card security codes and PayPal passwords.",
+  "how": "An unauthorised party entered the retailer’s customer database. The initial route and the number of affected customers remain unclear.",
+  "priority": "Treat refund messages quoting order histories or partial card details as unverified.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The reported access window began."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Petbarn detected the activity."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Customers received warnings about the information potentially exposed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "7NEWS · 23 Dec 2026",
+      "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-23"
+}

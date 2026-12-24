@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Practices have limited access to clinical records, practice management and the patient portal. Electronic prescribing is back. Some integrations may still be unreliable.",
+  "impact": "Telehealth and the patient portal are operational again. Mobile and kiosk functions remain limited. Claims processing may be slower during recovery.",
   "how": "AdvancedMD detected unauthorised activity and took the platform offline. Its investigation continues. The company currently believes patient and customer personal information was unaffected.",
   "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -22,9 +22,17 @@
     {
       "date": "2026-12-22",
       "event": "AdvancedMD began restoring clinical services and re-enabled prescribing and third-party API access, with some limitations."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "AdvancedMD reported that telehealth, patient portals, online scheduling and third-party integrations were available again. Some mobile and kiosk functions were only partly restored."
     }
   ],
   "sources": [
+    {
+      "label": "AdvancedMD service status · 23 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+    },
     {
       "label": "AdvancedMD resource centre · 22 Dec 2026",
       "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
@@ -40,5 +48,5 @@
   ],
   "added_at": "2026-12-20T07:11:06Z",
   "disclosed_on": "2026-12-17",
-  "updated_at": "2026-12-23T07:07:17Z"
+  "updated_at": "2026-12-24T07:10:03Z"
 }

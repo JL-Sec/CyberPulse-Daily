@@ -1,0 +1,39 @@
+{
+  "name": "Voya Financial",
+  "country": "US",
+  "sector": "Financial services",
+  "status": "Notifying",
+  "access": "Online portals",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Personal information belonging to financial advisers was obtained. State notices cover at least 7,696 people across Texas and South Carolina. Voya said customer funds remained secure.",
+  "how": "The company detected unauthorised access to two portals. It said it contained the activity promptly and the investigation was continuing. The entry method remains unknown.",
+  "priority": "Verify requests appearing to come from advisers through a separate channel.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-10-29",
+      "event": "Voya detected the portal intrusion."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Voya filed its account with the US securities regulator."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "SecurityWeek reported the scale indicated by two state notices."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Voya SEC filing · 21 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm"
+    },
+    {
+      "label": "SecurityWeek · 23 Dec 2026",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-21"
+}

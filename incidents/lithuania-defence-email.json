@@ -1,0 +1,27 @@
+{
+  "name": "Lithuanian Ministry of National Defence and Armed Forces",
+  "country": "Lithuania",
+  "sector": "Defence",
+  "status": "Investigating",
+  "access": "Email servers",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Work correspondence and unclassified documents were accessible. The minister ruled out a classified leak. The investigation into what was taken continues.",
+  "how": "Intruders accessed public-facing email servers. The minister reported containment. The evidence does not establish which vulnerability was involved.",
+  "priority": "Check mailbox access and forwarding changes separately from classified network monitoring.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "The defence minister confirmed the previous week’s compromise in a television interview."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Delfi and ELTA · 23 Dec 2026",
+      "url": "https://www.delfi.lt/en/politics/hackers-breach-servers-of-defence-ministry-and-lithuanian-armed-forces-120352478"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-22"
+}

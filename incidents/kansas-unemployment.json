@@ -1,0 +1,34 @@
+{
+  "name": "Kansas Department of Labor",
+  "country": "US",
+  "sector": "Government",
+  "status": "Recovering",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Claimants faced delays and possible exposure of sensitive identifiers. Reporting puts claims from July 2018 to December 2026 in scope. The final number affected remains unclear.",
+  "how": "The state reported a cyberattack on unemployment insurance systems. The specific entry route remains unconfirmed.",
+  "priority": "Preserve access to alternative filing channels and verify requests to redirect benefits.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Kansas declared an emergency and relaxed filing deadlines after the system became unavailable."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Recorded Future News reported theft of personal data including Social Security numbers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "KSHB · 21 Dec 2026",
+      "url": "https://www.kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack"
+    },
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

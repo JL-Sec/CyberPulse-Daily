@@ -1,0 +1,27 @@
+{
+  "name": "Punjab & Sind Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Attempted intrusion",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The bank reported an attempted incident. Its preliminary assessment identified no financial loss to customers or the bank.",
+  "how": "The lender has not established successful entry or disclosed a technical route. Its assessment continues.",
+  "priority": "Reconcile payment records independently while assessing attempted access.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The bank disclosed the attempt and its preliminary findings in a regulatory filing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BW Businessworld · 23 Dec 2026",
+      "url": "https://www.businessworld.in/article/punjab-sind-bank-detects-cybersecurity-incident-says-no-financial-loss-identified-639561"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-23"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Clarip · Barnes & Noble and other retailers",
+  "country": "US",
+  "sector": "Retail technology",
+  "status": "Remediated",
+  "access": "Third-party scripts",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Sites loading the affected scripts included Barnes & Noble, SparkNotes, Paper Source, Tattered Cover, Joseph-Beth, Music & Arts and Musician’s Friend. Customer losses have not been established.",
+  "how": "Sansec linked two modified privacy scripts to QuickFetch. This incident is separate from the exposure of Barnes & Noble review data at Yotpo.",
+  "priority": "Keep an inventory of scripts that can run on checkout pages, including privacy services.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Two scripts were altered, reported and cleaned up the same day, according to Sansec."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Sansec published its findings on the supplier compromise."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Sansec research update · 23 Dec 2026",
+      "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    },
+    {
+      "label": "BleepingComputer · 23 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-22"
+}

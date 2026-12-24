@@ -1,0 +1,30 @@
+{
+  "name": "Thémis Banque",
+  "country": "France",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Supplier access",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The bank temporarily suspended its online portal. It reported no detected leak or compromise of core banking.",
+  "how": "A provider hosting remote access reported unauthorised activity. The bank did not name it, so a link to Cegid remains unconfirmed.",
+  "priority": "Confirm alternative payment arrangements through known bank contacts.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Reporting documented the bank’s temporary portal closure and supplier notice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    },
+    {
+      "label": "L’Informatique · 23 Dec 2026",
+      "url": "https://www.linformatique.org/cegid-cyberattaque-plateformes-crb-csb-qonto-themis-banque/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

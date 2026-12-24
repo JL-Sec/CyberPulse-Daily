@@ -1,0 +1,39 @@
+{
+  "name": "Cegid · banking services",
+  "country": "France",
+  "sector": "Financial technology",
+  "status": "Investigating",
+  "access": "Banking integration",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Customers lost the ability to exchange statements and payment orders through two services. Qonto said about 22,000 businesses and freelancers lost access through this link.",
+  "how": "Cegid disconnected its CRB and CSB services. Qonto detected small attempted transactions through the connection on a limited number of accounts. It did not confirm whether any succeeded and said its own systems were unaffected.",
+  "priority": "Reconcile transactions with bank records before resubmitting payments after an outage.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "Qonto said Cegid detected the incident and the connection was suspended."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Cegid confirmed it had taken both banking services offline."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Qonto described the attempted transactions and the extent of the disruption."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    },
+    {
+      "label": "L’Informatique · 23 Dec 2026",
+      "url": "https://www.linformatique.org/cegid-cyberattaque-plateformes-crb-csb-qonto-themis-banque/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-22"
+}

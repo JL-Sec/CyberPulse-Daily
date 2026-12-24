@@ -1,0 +1,26 @@
+{
+  "name": "Foot Anstey",
+  "country": "UK",
+  "sector": "Legal services",
+  "status": "Scope unknown",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Legal Business reported that Foot Anstey acknowledged a cybersecurity incident. The extent of any client data exposure is unknown.",
+  "how": "The firm was named on a leak site. The acknowledgement does not establish how access occurred, what files were taken or who was responsible.",
+  "priority": "Verify any change to client payment or document transfer instructions with an established contact.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Legal Business included Foot Anstey among eight legal practices that had acknowledged incidents."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Legal Business · 22 Dec 2026",
+      "url": "https://www.legalbusiness.co.uk/law-firms/more-than-30-firms-named-on-data-leak-site-as-howard-kennedy-and-slater-gordon-among-those-confirming-cyber-incidents/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

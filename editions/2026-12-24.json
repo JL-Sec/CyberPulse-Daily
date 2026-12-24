@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-24",
+  "archive_title": "Cegid, Barbour & checkout skimmers",
+  "overview": "About 22,000 Qonto customers lost their link to accounting software after Cegid suspended two banking services. Qonto also reported small attempted transactions on a small number of accounts, but it has not said whether money moved. In retail, Barbour warned that its former reviews supplier still held shoppers’ order details, while researchers found card skimmers at Supré and Homary.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "topic": "Financial infrastructure",
+      "title": "Cegid shutdown cuts 22,000 Qonto customers off from their accounting link",
+      "short_title": "Qonto reports attempted payments during Cegid disruption",
+      "paragraphs": [
+        "About 22,000 small businesses and freelancers cannot sync transactions or send payment orders through Qonto’s connection to Cegid. The French software company confirmed on Tuesday that it had taken two banking services offline after detecting a security incident on 20 December.",
+        "On Wednesday, Qonto told Recorded Future News it had seen attempts to make small test transactions through the connection on a very limited number of accounts. It did not say whether any succeeded. Qonto said its own systems were unaffected and gave no date for reconnecting."
+      ],
+      "sources": [
+        {
+          "label": "Recorded Future News · 23 Dec 2026",
+          "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+        },
+        {
+          "label": "L’Informatique · 23 Dec 2026",
+          "url": "https://www.linformatique.org/cegid-cyberattaque-plateformes-crb-csb-qonto-themis-banque/"
+        }
+      ],
+      "incident": "cegid-banking"
+    },
+    {
+      "tag": "Breach",
+      "topic": "UK retail",
+      "title": "Barbour warns shoppers about data left with a former supplier",
+      "short_title": "Barbour and Casio warn UK shoppers over Yotpo breach",
+      "paragraphs": [
+        "Barbour stopped using Yotpo for reviews in July. This week it warned customers that the supplier breach exposed contact details and previous orders. Reporting on Wednesday confirmed that the retailer excluded passwords and payment information and had seen no misuse.",
+        "Casio separately put its potential exposure at 1,350,867 records across the UK, US and Japan. It did not give a UK figure. Both warnings concern the same supplier incident."
+      ],
+      "sources": [
+        {
+          "label": "Modaes · 23 Dec 2026",
+          "url": "https://www.modaes.com/global/companies/barbour-reports-a-customer-data-breach-due-to-a-cyberattack-on-a-former-vendor"
+        },
+        {
+          "label": "FashionUnited · 23 Dec 2026",
+          "url": "https://fashionunited.in/news/business/barbour-customers-warned-after-cyber-breach-at-former-data-provider/2026122357419"
+        },
+        {
+          "label": "Casio · 22 Dec 2026",
+          "url": "https://www.casio.co.jp/release/2026/1222-yotpo/"
+        },
+        {
+          "label": "BleepingComputer · 23 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+        },
+        {
+          "label": "International Business Times Singapore · 23 Dec 2026",
+          "url": "https://www.ibtimes.sg/speedo-warns-customers-data-breach-yotpo-cyberattack-hits-more-90-businesses-97941"
+        }
+      ],
+      "incident": "yotpo"
+    },
+    {
+      "tag": "Web security",
+      "topic": "Payment security",
+      "title": "Researchers find card skimmers on more retail checkouts",
+      "short_title": "Supré and Homary join DigiCert in checkout investigation",
+      "paragraphs": [
+        "Sansec reported on Wednesday that it found payment skimmers at fashion retailer Supré and furniture seller Homary. The scripts came from analytics and advertising suppliers. A day earlier, researchers found similar code on DigiCert’s shopping cart through a translation service.",
+        "Sansec linked the incidents to a group it calls QuickFetch. It has not established how many shoppers lost card details. The DigiCert finding concerns the checkout and provides no evidence of a compromise of certificate issuance."
+      ],
+      "sources": [
+        {
+          "label": "Sansec research update · 23 Dec 2026",
+          "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+        },
+        {
+          "label": "BleepingComputer · 23 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+        }
+      ],
+      "incident": "digicert-checkout"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Employment services",
+      "title": "MatchWorks tells Australian jobseekers their files were downloaded",
+      "short_title": "MatchWorks confirms theft of jobseeker information",
+      "paragraphs": [
+        "MatchWorks said on Thursday that it had contacted clients whose files an unauthorised party downloaded. A notice seen by Guardian Australia listed medical information and government identification for one person. The employment provider said the information varied between clients.",
+        "The company is working with Services Australia to protect affected benefit records. It has not confirmed the number of people involved or the wider claims about stolen files."
+      ],
+      "sources": [
+        {
+          "label": "MatchWorks · 24 Dec 2026",
+          "url": "https://www.matchworks.com.au/news/data-breach-december-2026/"
+        },
+        {
+          "label": "The Guardian · 24 Dec 2026",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+        }
+      ],
+      "incident": "matchworks"
+    },
+    {
+      "tag": "Active exploitation",
+      "topic": "Web infrastructure",
+      "title": "CISA adds two Movable Type flaws to its exploited catalogue",
+      "short_title": "CISA confirms exploitation of Movable Type flaws",
+      "paragraphs": [
+        "CISA added two vulnerabilities in Six Apart’s Movable Type publishing software to its catalogue on 23 December. One allows remote commands without signing in and the other can expose sensitive information through the data API. The listings do not establish how many sites were compromised."
+      ],
+      "sources": [
+        {
+          "label": "CISA catalogue · 23 Dec 2026",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+        },
+        {
+          "label": "Six Apart · CVE-2026-125615 · 1 Dec 2026",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
+        },
+        {
+          "label": "Six Apart · CVE-2026-144980 · 22 Dec 2026",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage to 07:01 GMT on 24 December. The UK NCSC feed available at publication stopped at 16 December. CISA’s 23 December catalogue was checked through its official GitHub mirror. Some regional reporting and The Grocer were unavailable."
+}

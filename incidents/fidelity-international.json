@@ -3,24 +3,41 @@
   "country": "UK",
   "sector": "Financial services",
   "status": "Notifying",
-  "access": "Email supplier",
+  "access": "Email platform",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Some customers’ names, email addresses, birth dates and postcodes were obtained. Fidelity says money and investments remain secure. The affected count is unknown.",
-  "how": "The access involved a customer email platform separate from investment systems. Fidelity said the access was removed.",
+  "impact": "Names, email addresses, dates of birth and postcodes were obtained for some UK Personal Investing customers. Fidelity said investments and money remain secure. It has not given an affected count.",
+  "how": "An intruder accessed data through a customer email platform separate from investment systems. Fidelity removed the access. It has not said who operated the platform or how the intruder entered.",
   "priority": "Verify pension correspondence independently, even if it contains correct personal details.",
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "timeline": [
     {
       "date": "2026-12-21",
       "event": "Fidelity’s customer notice confirmed exposure and direct contact with affected customers. The incident date is unknown."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Fidelity clarified the exposure concerned its UK Personal Investing business. The total UK customer base is not the number affected."
     }
   ],
   "sources": [
+    {
+      "label": "The Guardian · 23 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+    },
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+    },
+    {
+      "label": "Fidelity International (checked) · 24 Dec 2026",
+      "url": "https://www.fidelity.co.uk/customer-communication/"
+    },
     {
       "label": "Fidelity International (checked) · 23 Dec 2026",
       "url": "https://www.fidelity.co.uk/customer-communication/"
     }
   ],
-  "added_at": "2026-12-23T07:07:17Z"
+  "added_at": "2026-12-23T07:07:17Z",
+  "updated_at": "2026-12-24T07:10:03Z"
 }

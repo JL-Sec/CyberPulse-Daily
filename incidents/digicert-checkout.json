@@ -1,0 +1,31 @@
+{
+  "name": "DigiCert · online checkout",
+  "country": "US",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Third-party script",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Researchers found code capable of collecting card and contact information from shoppers. The number affected is unknown. The finding concerns the shop and does not establish compromise of certificate issuance.",
+  "how": "Sansec traced the checkout code to a translation service configuration and attributed it to a group it calls QuickFetch. The initial supplier compromise is unclear.",
+  "priority": "Monitor third-party scripts on payment pages for unexpected changes and data transfers.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Sansec identified a payment skimmer in the shopping cart."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Sansec research update · 23 Dec 2026",
+      "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    },
+    {
+      "label": "BleepingComputer · 23 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-22"
+}

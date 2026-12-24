@@ -1,0 +1,46 @@
+{
+  "name": "Omaha and Douglas County",
+  "country": "US",
+  "sector": "Local government",
+  "status": "Recovering",
+  "access": "Ransomware",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Officials confirmed data theft and disruption to phones, internet access and police systems. Offices reopened with limited services. The affected population is unknown.",
+  "how": "Officials described ransomware and extortion. The INC group claimed responsibility, but officials did not independently confirm attribution.",
+  "priority": "Maintain alternative public contact channels and identify records affected before sending notifications.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "event": "The incident began disrupting local government systems."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Local office closures were reported."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Local reporting dates the joint confirmation of data theft to Tuesday evening."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Further reporting confirmed ransomware. The forensic review continued."
+    }
+  ],
+  "sources": [
+    {
+      "label": "KMTV · 23 Dec 2026",
+      "url": "https://www.3newsnow.com/central-omaha/city-of-omaha-douglas-county-data-was-stolen-in-ongoing-cyberattack"
+    },
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    },
+    {
+      "label": "Recorded Future News · 16 Dec 2026",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

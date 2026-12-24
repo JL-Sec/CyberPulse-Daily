@@ -1,0 +1,35 @@
+{
+  "name": "Casa",
+  "country": "US",
+  "sector": "Financial technology",
+  "status": "Notifying",
+  "access": "Subscription system",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Customer email addresses and membership information were exposed. Casa excluded wallet balances, private keys and transaction histories.",
+  "how": "A third party accessed subscription records. The entry point and number of accounts affected remain unclear.",
+  "priority": "Treat messages quoting a membership level as unverified, particularly requests for wallet recovery information.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "event": "An intruder accessed subscription information."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Casa disclosed the breach and said it notified affected users."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FinanceFeeds · 22 Dec 2026",
+      "url": "https://financefeeds.com/bitcoin-wallet-casa-discloses-customer-data-breach-and-warns-of-phishing-attacks/"
+    },
+    {
+      "label": "Crowdfund Insider · 22 Dec 2026",
+      "url": "https://www.crowdfundinsider.com/2026/12/331728-casa-data-breach-exposes-customer-emails-and-plan-tiers-triggering-urgent-phishing-warnings-for-bitcoin-holders/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-21"
+}

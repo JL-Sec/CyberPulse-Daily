@@ -1,0 +1,39 @@
+{
+  "name": "MoneyGram",
+  "country": "US",
+  "sector": "Money transfers",
+  "status": "Remediated",
+  "access": "Helpdesk impersonation",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "The 2024 attack interrupted transfers and exposed personal and transaction data. MoneyGram agreed to a US$5 million regulatory settlement and said it completed remediation.",
+  "how": "New York investigators found that impersonators persuaded support staff to reset employee authentication credentials. They identified weaknesses in oversight of the outsourced helpdesk.",
+  "priority": "Require independent identity checks for resets and audit outsourced support decisions.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2024-09-20",
+      "event": "The incident began, according to the consent order."
+    },
+    {
+      "date": "2024-09-22",
+      "event": "MoneyGram reported the incident to the New York regulator."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "New York published the settlement and findings on authentication resets."
+    }
+  ],
+  "sources": [
+    {
+      "label": "New York Department of Financial Services · 23 Dec 2026",
+      "url": "https://www.dfs.ny.gov/system/files/documents/2026/12/12-23-26-Moneygram-Consent-Order.pdf"
+    },
+    {
+      "label": "Recorded Future News · 23 Dec 2026",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2024-09-22"
+}

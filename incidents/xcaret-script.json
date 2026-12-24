@@ -1,0 +1,27 @@
+{
+  "name": "Grupo Xcaret",
+  "country": "Mexico",
+  "sector": "Tourism",
+  "status": "Investigating",
+  "access": "Advertising script",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "An advertising script used by the operator was modified. The number of visitors exposed and any resulting payment losses remain unclear.",
+  "how": "Sansec identified a change to the operator’s Preciso script in its QuickFetch investigation. It did not establish how the supplier was accessed.",
+  "priority": "Separate advertising code from pages that collect payment data.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Sansec reported the altered supplier script."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Sansec research update · 23 Dec 2026",
+      "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-23"
+}

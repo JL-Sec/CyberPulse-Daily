@@ -1,0 +1,26 @@
+{
+  "name": "Rolex",
+  "country": "Switzerland",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Corporate systems",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The Chinese notice covered possible exposure of contact information, identity document numbers, photographs and customer preferences. The global count is unknown.",
+  "how": "A third party reportedly entered Swiss systems in early December. Regional notices relate to the same reported intrusion.",
+  "priority": "Treat unsolicited authentication or collection requests quoting purchase preferences with caution.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Rolex Shanghai reportedly notified Chinese customers after notices in other markets, including the UK."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Star · 24 Dec 2026",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/rolex-alerts-chinese-customers-to-data-breach"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

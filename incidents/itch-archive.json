@@ -1,0 +1,34 @@
+{
+  "name": "itch.io",
+  "country": "US",
+  "sector": "Gaming",
+  "status": "Investigating",
+  "access": "Legacy server",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "A copy of the April 2015 database and older source code were stolen. The database included password hashes and some purchase records. The company reported no evidence of access to the current database.",
+  "how": "The intruder used still-valid credentials from the archive to read some current information and entered ten accounts. The company said those accounts were unchanged.",
+  "priority": "Expire old verification links and keys when applications are retired.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "An intruder accessed an old server and took an eleven-year-old database copy."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "BleepingComputer reported the company’s finding that historic credentials still allowed some access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "itch.io notice (checked) · 24 Dec 2026",
+      "url": "https://itch.io/docs/general/security-incident-2026"
+    },
+    {
+      "label": "BleepingComputer · 23 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

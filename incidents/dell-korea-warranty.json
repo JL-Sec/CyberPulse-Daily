@@ -1,0 +1,34 @@
+{
+  "name": "Dell International · Korea",
+  "country": "South Korea",
+  "sector": "Technology",
+  "status": "Impact assessed",
+  "access": "Compromised accounts",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Korean authorities reported that warranty information relating to 16,420 people was downloaded and imposed a fine of 634 million won.",
+  "how": "The regulator traced the 2024 incident to compromised portal accounts and unusually high volumes of data requests that went undetected.",
+  "priority": "Monitor bulk access against normal activity for each support account.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The Korean privacy commission decided on sanctions for the 2024 incident."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "The commission announced the findings and financial penalty."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Money Today · 24 Dec 2026",
+      "url": "https://www.mt.co.kr/en/tech/2026/12/24/2026122411231130367"
+    },
+    {
+      "label": "ChosunBiz · 24 Dec 2026",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/24/IMCIJMCFGNE2FA6XIUVM5IORHI/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

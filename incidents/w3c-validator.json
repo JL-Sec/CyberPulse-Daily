@@ -1,0 +1,39 @@
+{
+  "name": "World Wide Web Consortium",
+  "country": "US",
+  "sector": "Web standards",
+  "status": "Investigating",
+  "access": "Validator vulnerability",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "An intruder copied account password hashes and read or copied some mailboxes. Internal databases, private documents and code repositories were also exposed. W3C reset all account passwords.",
+  "how": "A flaw in the Nu HTML Checker led to access to internal systems through credentials available to the compromised service. W3C said it cut off the intruder and began rebuilding systems.",
+  "priority": "Isolate public validation services from backup and configuration systems.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "event": "The intruder gained access through the HTML validator."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "W3C detected the intrusion and revoked access."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "W3C disclosed the exposure and explained the password reset."
+    }
+  ],
+  "sources": [
+    {
+      "label": "W3C · 21 Dec 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+    },
+    {
+      "label": "BleepingComputer · 23 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-21"
+}

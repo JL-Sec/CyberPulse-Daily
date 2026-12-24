@@ -1,0 +1,39 @@
+{
+  "name": "MatchWorks",
+  "country": "Australia",
+  "sector": "Employment services",
+  "status": "Notifying",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Client files were downloaded. The Guardian saw a notice covering medical and identity information for one client. The provider said the data varied by person. The total affected is unknown.",
+  "how": "An unauthorised third party accessed files. MatchWorks said it stopped the access and is working with Services Australia. Claims about the number of files have not been verified.",
+  "priority": "Use the individual notice to identify which identity documents and benefit records may need extra protection.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "MatchWorks published an initial notice about unauthorised file access."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "The provider confirmed downloads and direct notification of affected clients."
+    }
+  ],
+  "sources": [
+    {
+      "label": "MatchWorks · 24 Dec 2026",
+      "url": "https://www.matchworks.com.au/news/data-breach-december-2026/"
+    },
+    {
+      "label": "The Guardian · 24 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+    },
+    {
+      "label": "MatchWorks news listing · 23 Dec 2026",
+      "url": "https://www.matchworks.com.au/"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-23"
+}

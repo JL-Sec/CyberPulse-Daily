@@ -1,0 +1,26 @@
+{
+  "name": "F1 Arcade",
+  "country": "UK",
+  "sector": "Hospitality",
+  "status": "Investigating",
+  "access": "Booking supplier",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Guest names, emails, marketing choices and visit information were accessed. Some records included telephone numbers or birth dates. Card details and passwords were excluded.",
+  "how": "An unnamed software supplier reported containing the incident and fixing a vulnerability. F1 Arcade said bookings were unaffected. The incident date and guest count are unknown.",
+  "priority": "Verify requests for new deposits directly with the venue.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Insurance Business reported an undated customer notice and a referral to the UK regulator."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Insurance Business UK · 22 Dec 2026",
+      "url": "https://www.insurancebusinessmag.com/uk/news/cyber/f1-arcade-reports-guest-data-breach-at-unnamed-software-provider-601794.aspx"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z"
+}

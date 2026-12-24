@@ -1,0 +1,27 @@
+{
+  "name": "Homary",
+  "country": "China",
+  "sector": "Furniture",
+  "status": "Investigating",
+  "access": "Third-party script",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Researchers identified a payment skimmer on the retailer’s site. No confirmed count of affected shoppers was available.",
+  "how": "Sansec traced the code to a modified Preciso advertising script and linked it to QuickFetch. The supplier entry route remains uncertain.",
+  "priority": "Restrict scripts on payment pages to those required for the transaction.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Sansec reported evidence of card skimming through a supplier script."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Sansec research update · 23 Dec 2026",
+      "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-23"
+}

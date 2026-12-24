@@ -1,0 +1,35 @@
+{
+  "name": "Caixa Geral de Depósitos",
+  "country": "Portugal",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The bank temporarily suspended its website and mobile app. Payment cards continued working and the bank reported no evidence of customer account compromise.",
+  "how": "Internal security systems detected a cyberattack. The bank took digital channels offline as a precaution. The entry route remains unknown.",
+  "priority": "Use verified channels to confirm messages about restoring banking access.",
+  "reviewed": "2026-12-24",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "The bank detected an attack and suspended digital access as a precaution."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "The bank confirmed the interruption and said card services remained available."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Arab Times · 21 Dec 2026",
+      "url": "https://www.arabtimesonline.com/news/portugals-biggest-bank-shuts-online-services-after-cyberattack/"
+    },
+    {
+      "label": "Gadget Review · 23 Dec 2026",
+      "url": "https://www.gadgetreview.com/portugals-largest-bank-hit-by-cyberattack-ahead-of-holidays"
+    }
+  ],
+  "added_at": "2026-12-24T07:09:19Z",
+  "disclosed_on": "2026-12-21"
+}

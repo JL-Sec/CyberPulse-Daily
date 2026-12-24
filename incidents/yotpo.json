@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "The incident includes review data for retailers such as Kmart, Ledger and IKEA. In Belgium, approximately 935,000 IKEA Family members’ names and email addresses were involved. Exposure varies by retailer.",
+  "impact": "Barbour identified contact and order data. Casio reported possible exposure of 1,350,867 contact records across three countries. Other affected brands include IKEA, Kmart and Ledger. Counts vary by retailer and cannot be added as unique people.",
   "how": "Yotpo confirmed that an intruder downloaded data from internal systems. Liverpool reported contact and some order details at risk, while passwords and payment details were outside the data it shared. The entry method remains unknown.",
-  "priority": "Limit the order history shared with review platforms and check how long providers retain it after contracts end.",
-  "reviewed": "2026-12-23",
+  "priority": "Check how long review platforms retain contact and order data after a contract ends.",
+  "reviewed": "2026-12-24",
   "timeline": [
     {
       "date": "2026-12-10",
@@ -50,9 +50,37 @@
     {
       "date": "2026-12-22",
       "event": "RetailDetail reported that about 935,000 Belgian IKEA Family members were affected, alongside exposure in other countries."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Barbour notified customers about data held by its former supplier. Casio separately put the potential exposure at 1,350,867 records across Japan, the US and UK."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Reporting also documented a Speedo warning and identified Ann Summers, Bravissimo and T.M. Lewin among retailers reporting the incident."
     }
   ],
   "sources": [
+    {
+      "label": "Modaes · 23 Dec 2026",
+      "url": "https://www.modaes.com/global/companies/barbour-reports-a-customer-data-breach-due-to-a-cyberattack-on-a-former-vendor"
+    },
+    {
+      "label": "FashionUnited · 23 Dec 2026",
+      "url": "https://fashionunited.in/news/business/barbour-customers-warned-after-cyber-breach-at-former-data-provider/2026122357419"
+    },
+    {
+      "label": "Casio · 22 Dec 2026",
+      "url": "https://www.casio.co.jp/release/2026/1222-yotpo/"
+    },
+    {
+      "label": "BleepingComputer · 23 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "label": "International Business Times Singapore · 23 Dec 2026",
+      "url": "https://www.ibtimes.sg/speedo-warns-customers-data-breach-yotpo-cyberattack-hits-more-90-businesses-97941"
+    },
     {
       "label": "RetailDetail · 22 Dec 2026",
       "url": "https://www.retaildetail.eu/news/home/ikea-customers-also-affected-by-yotpo-data-breach/"
@@ -104,5 +132,5 @@
   ],
   "added_at": "2026-12-17T07:13:29Z",
   "disclosed_on": "2026-12-12",
-  "updated_at": "2026-12-23T07:07:17Z"
+  "updated_at": "2026-12-24T07:10:03Z"
 }
