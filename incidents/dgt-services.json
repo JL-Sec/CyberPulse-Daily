@@ -1,0 +1,34 @@
+{
+  "name": "Dirección General de Tráfico",
+  "country": "Spain",
+  "sector": "Government",
+  "status": "Recovering",
+  "access": "Digital services",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Disruption affected driving, vehicle and fine procedures. Data theft is unconfirmed.",
+  "how": "A reported cyberattack led to restrictions on digital services. The technical cause remains unclear.",
+  "priority": "Offer alternative routes for time-sensitive applications.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "The period covered by deadline extensions began."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Motor16 reported extensions for affected procedures."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor16 · 25 Dec 2026",
+      "url": "https://www.motor16.com/las-ultimas-noticias/dgt-amplia-plazos-ciberataque/"
+    },
+    {
+      "label": "International Business Times · 24 Dec 2026",
+      "url": "https://mx.ibtimes.com/spain-cyberattacks-ai-accelerates-intrusions-8801"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

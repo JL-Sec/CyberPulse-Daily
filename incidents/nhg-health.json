@@ -1,0 +1,31 @@
+{
+  "name": "NHG Health",
+  "country": "Singapore",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Survey application",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Administrative data on about 1.1 million people included identifiers and chronic condition codes. Investigators found no evidence of downloads or changes.",
+  "how": "A third-party survey application session gave access to customer records on three occasions in August and September. Clinical and financial systems were separate.",
+  "priority": "Limit survey integrations to the fields each survey requires.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "NHG detected the incident."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "NHG disclosed the scope and reported disabling the account and suspending surveys."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 24 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

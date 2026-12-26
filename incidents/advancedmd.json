@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Telehealth and the patient portal are operational again. Mobile and kiosk functions remain limited. Claims processing may be slower during recovery.",
+  "impact": "The patient portal became unavailable again. Telehealth had returned, but some mobile and kiosk services remained limited. The cause of the renewed outage is unclear.",
   "how": "AdvancedMD detected unauthorised activity and took the platform offline. Its investigation continues. The company currently believes patient and customer personal information was unaffected.",
   "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-26",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -26,16 +26,24 @@
     {
       "date": "2026-12-23",
       "event": "AdvancedMD reported that telehealth, patient portals, online scheduling and third-party integrations were available again. Some mobile and kiosk functions were only partly restored."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "AdvancedMD reported renewed patient portal disruption after the previous day’s recovery."
     }
   ],
   "sources": [
     {
-      "label": "AdvancedMD service status · 23 Dec 2026",
+      "label": "AdvancedMD service status · 24 Dec 2026",
       "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
     },
     {
       "label": "AdvancedMD resource centre · 22 Dec 2026",
       "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
+    },
+    {
+      "label": "AdvancedMD service status · 23 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
     },
     {
       "label": "AdvancedMD service update · 22 Dec 2026",
@@ -48,5 +56,5 @@
   ],
   "added_at": "2026-12-20T07:11:06Z",
   "disclosed_on": "2026-12-17",
-  "updated_at": "2026-12-24T07:10:03Z"
+  "updated_at": "2026-12-26T07:10:46Z"
 }

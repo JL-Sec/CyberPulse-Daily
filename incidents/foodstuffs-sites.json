@@ -1,0 +1,35 @@
+{
+  "name": "Foodstuffs",
+  "country": "New Zealand",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Web services",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "New World and Pak’nSave shopping sites went offline. Foodstuffs reported no data loss.",
+  "how": "The retailer disconnected sites after detecting malicious activity. Successful data access remains unconfirmed.",
+  "priority": "Separate online ordering from essential shop operations.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Foodstuffs took sites offline after detecting unusual activity."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting carried the company’s assessment of data loss."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NZ Herald · 24 Dec 2026",
+      "url": "https://www.nzherald.co.nz/nz/cyber-attacks-kiwisaver-provider-kernel-caught-up-in-data-hacks/DTGDFPI7CREE3FET73GHANIWC4/"
+    },
+    {
+      "label": "Otago Daily Times · 25 Dec 2026",
+      "url": "https://www.odt.co.nz/business/new-world-paknsave-websites-offline-after-attempted-cyber-attack-ose5mxzx"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

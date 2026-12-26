@@ -2,14 +2,14 @@
   "name": "Orlando Health",
   "country": "US",
   "sector": "Healthcare",
-  "status": "Recovering",
+  "status": "Investigating",
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "The organisation reported disruption to electronic systems and telephone services. Patients reported difficulties accessing portals. No patient data theft was established.",
-  "how": "Orlando Health described a cyber event. The technical cause and full geographical scope remain unclear.",
+  "impact": "MyChart scheduling, billing and prescription refill services were disrupted. Patient data theft remains unconfirmed.",
+  "how": "Orlando Health confirmed a cyberattack and deliberately took selected systems offline. The initial access route remains unknown.",
   "priority": "Maintain alternative routes for appointments and communication during portal outages.",
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-26",
   "timeline": [
     {
       "date": "2026-12-21",
@@ -18,9 +18,29 @@
     {
       "date": "2026-12-22",
       "event": "Reporting described continuing problems for patients trying to use online portals."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Proposed class actions alleged data theft. The allegations remain unproven."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "News 6 documented a public statement on 20 December, correcting the previously recorded first disclosure of 21 December."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Orlando Health said containment work continued before restoration of affected systems."
     }
   ],
   "sources": [
+    {
+      "label": "Orlando Health · 25 Dec 2026",
+      "url": "https://www.orlandohealth.com/updates"
+    },
+    {
+      "label": "News 6 Orlando · 24 Dec 2026",
+      "url": "https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/"
+    },
     {
       "label": "ABC 33/40 · 21 Dec 2026",
       "url": "https://abc3340.com/news/local/orlando-health-reports-cyber-incident-impact-on-alabama-hospitals-unclear"
@@ -31,5 +51,6 @@
     }
   ],
   "added_at": "2026-12-24T07:09:19Z",
-  "disclosed_on": "2026-12-21"
+  "disclosed_on": "2026-12-20",
+  "updated_at": "2026-12-26T07:10:46Z"
 }

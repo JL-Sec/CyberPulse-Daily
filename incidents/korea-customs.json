@@ -1,0 +1,35 @@
+{
+  "name": "Korea Customs Service",
+  "country": "South Korea",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Traveller declarations",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Around 860,000 people may have had declaration details, names, dates of birth and partial passport numbers exposed.",
+  "how": "Officials detected suspicious access to the online declaration service. The precise method remains uncertain.",
+  "priority": "Monitor unusual volumes of requests for traveller records.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Officials blocked suspicious access."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Authorities reported possible exposure of traveller data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SBS News · 26 Dec 2026",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910160"
+    },
+    {
+      "label": "ILKHA · 25 Dec 2026",
+      "url": "https://ilkha.com/english/science-technology/south-korea-investigates-cyberattack-targeting-customs-system-860000-affected-584761"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-25"
+}

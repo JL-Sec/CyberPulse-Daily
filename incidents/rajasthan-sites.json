@@ -1,0 +1,26 @@
+{
+  "name": "Rajasthan government",
+  "country": "India",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Public websites",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "More than 100 government websites were reportedly unavailable. The extent of any data loss is unclear.",
+  "how": "Reporting suggested ransomware, but the cause remains unconfirmed.",
+  "priority": "Publish essential service contacts independently of shared hosting.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Regional reporting described a third consecutive day of disruption."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Khas Khabar · 26 Dec 2026",
+      "url": "https://www.khaskhabar.com/en/over-100-rajasthan-government-websites-remain-down-for-third-consecutive-day--suspected-ransomware-attack-experts-warn-of-data-being-sold-on-dark-web-business-continuity-plan-also-missing-1-26038-KKN.html"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

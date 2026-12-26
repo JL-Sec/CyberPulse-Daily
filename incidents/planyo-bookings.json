@@ -1,0 +1,39 @@
+{
+  "name": "Planyo",
+  "country": "Switzerland",
+  "sector": "Booking software",
+  "status": "Investigating",
+  "access": "Reservation servers",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Contact and reservation data were stolen. Oslo’s Deichman library notified 56,000 users about exposed email addresses.",
+  "how": "Planyo confirmed unauthorised server access and said the vulnerability was no longer present. Data fields varied by booking service.",
+  "priority": "Set retention limits for completed bookings and identify affected customers by service.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Planyo confirmed theft and said it had reported the incident to the Swiss regulator."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Deichman confirmed notifications and reported the breach to Norway’s regulator."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planyo · 21 Dec 2026",
+      "url": "https://www.planyo.com/whatsnew.php?news_date=2026-12-21"
+    },
+    {
+      "label": "Avisa Oslo · 23 Dec 2026",
+      "url": "https://www.ao.no/datainnbrudd-hos-deichman-56-000-kunder-rammet/s/80-128-122868"
+    },
+    {
+      "label": "Hacked.com · 24 Dec 2026",
+      "url": "https://hacked.com/news/coop-yotpo-nordic-data-breaches/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-21"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Praemium Powerwrap",
+  "country": "Australia",
+  "sector": "Finance",
+  "status": "Investigating",
+  "access": "Cloud credentials",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Client names, contact information, dates of birth and account details may be exposed. There was no evidence of access to funds.",
+  "how": "Compromised credentials enabled access to a secondary AWS environment used for Powerwrap.",
+  "priority": "Apply production access controls to secondary copies of client data.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Reporting described the unauthorised access and revocation of credentials."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kalkine Media · 24 Dec 2026",
+      "url": "https://kalkinemedia.com/au/stocks/financial/praemium-asxpps-an-asx-200-stock-warns-client-details-may-be-involved-in-a-powerwrap-breach"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

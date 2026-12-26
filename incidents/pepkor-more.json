@@ -1,0 +1,30 @@
+{
+  "name": "Pepkor +more",
+  "country": "South Africa",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Rewards platform",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "About 1.57 million members may have had emails and rewards numbers exposed. A subset of 105,187 may have had additional details exposed. No payment cards were involved.",
+  "how": "Pepkor confirmed theft of rewards data. The entry route is unclear.",
+  "priority": "Do not use rewards numbers alone to authenticate callers.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "An attacker took rewards information."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Cape Times reported customer warnings and the estimated scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cape Times · 25 Dec 2026",
+      "url": "https://capetimes.co.za/technology/2026-12-25-pepkors-more-customers-targeted-in-latest-cyberattack-on-south-african-retailers/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

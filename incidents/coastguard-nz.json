@@ -1,0 +1,26 @@
+{
+  "name": "Coastguard New Zealand",
+  "country": "New Zealand",
+  "sector": "Maritime",
+  "status": "Notifying",
+  "access": "Email provider",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "A third party accessed database information. Rescue boat operations continued.",
+  "how": "Access occurred through an external email platform. The full set of fields accessed remains unclear.",
+  "priority": "Restrict mailing providers to essential contact fields.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The NZ Herald reported disconnection of the platform and notification of database contacts and the privacy commissioner."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NZ Herald · 24 Dec 2026",
+      "url": "https://www.nzherald.co.nz/nz/cyber-attacks-kiwisaver-provider-kernel-caught-up-in-data-hacks/DTGDFPI7CREE3FET73GHANIWC4/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "archive_title": "Ubuntu, Coinbase & traveller data",
+  "overview": "A backdoor in a scheduling tool shipped with Ubuntu 26.10 could let a local user take full control of a Linux machine. Coinbase confirmed a theft of its own money and said customers lost nothing. South Korean customs and Iberia reported separate incidents involving travellers’ details, while HelloFresh warned Australian customers that their contact and order information may have been exposed.",
+  "stories": [
+    {
+      "tag": "Linux",
+      "topic": "Software supply chain",
+      "title": "A year-old backdoor shipped with Ubuntu 26.10",
+      "short_title": "Backdoor found in Ubuntu’s Anacron package",
+      "paragraphs": [
+        "Google researchers found a backdoor in Debian packages of Anacron, a tool that runs scheduled tasks. Versions 2.3-46 to 2.3-53 could give someone with local access full control of the machine. Ubuntu 26.10 shipped an affected version, while Ubuntu 26.04 LTS and Debian 13 stable were unaffected. Kali imported a corrected package on Christmas Day. The reports do not establish exploitation in the wild."
+      ],
+      "sources": [
+        {
+          "label": "Ubuntu · CVE-2026-159651 · 25 Dec 2026",
+          "url": "https://ubuntu.com/security/CVE-2026-159651"
+        },
+        {
+          "label": "BleepingComputer · 25 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        },
+        {
+          "label": "Kali Linux · 25 Dec 2026",
+          "url": "https://pkg.kali.org/news/733449/anacron-23-531-imported-into-kali-rolling/"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "topic": "Financial services",
+      "title": "Coinbase says attackers stole company money through a deposit flaw",
+      "short_title": "Coinbase confirms theft of company funds",
+      "paragraphs": [
+        "Coinbase said on Christmas Day that someone exploited a flaw in its deposit processing. The exchange said it fixed the fault and was trying to recover the money. It reported no customer losses or unauthorised account access. The size of the loss remains unconfirmed."
+      ],
+      "sources": [
+        {
+          "label": "Crowdfund Insider · 25 Dec 2026",
+          "url": "https://www.crowdfundinsider.com/2026/12/332375-coinbase-says-christmas-breach-did-not-result-in-lost-funds/"
+        },
+        {
+          "label": "Hacked.com · 26 Dec 2026",
+          "url": "https://hacked.com/news/coinbase-christmas-hack-corporate-funds/"
+        }
+      ],
+      "incident": "coinbase-deposits"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Public services",
+      "title": "South Korea investigates possible exposure of 860,000 travellers’ details",
+      "short_title": "Customs incident puts 860,000 travellers’ details at risk",
+      "paragraphs": [
+        "South Korean customs officials blocked suspicious access on 22 December. Reports on 25 and 26 December said declaration details, birth dates and the first three digits of passport numbers could have been exposed. That combination could help someone impersonate a customs official."
+      ],
+      "sources": [
+        {
+          "label": "SBS News · 26 Dec 2026",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910160"
+        },
+        {
+          "label": "ILKHA · 25 Dec 2026",
+          "url": "https://ilkha.com/english/science-technology/south-korea-investigates-cyberattack-targeting-customs-system-860000-affected-584761"
+        }
+      ],
+      "incident": "korea-customs"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Travel",
+      "title": "Iberia warns passengers who reported missing bags",
+      "short_title": "Iberia warns of lost baggage data exposure",
+      "paragraphs": [
+        "Iberia began notifying a limited group of passengers on 24 December. The airline confirmed unauthorised access to its baggage system. Itineraries, bag tags and delivery addresses could make a fraudulent courier message convincing. The airline excluded passwords and bank card details."
+      ],
+      "sources": [
+        {
+          "label": "International Business Times · 25 Dec 2026",
+          "url": "https://mx.ibtimes.com/iberia-lost-luggage-data-breach-9081"
+        }
+      ],
+      "incident": "iberia-baggage"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Retail",
+      "title": "HelloFresh emails Australian customers about possible data exposure",
+      "short_title": "HelloFresh warns Australian customers",
+      "paragraphs": [
+        "Australian customers received notices on 26 December after HelloFresh discovered unauthorised access on 21 December. Contact details and order histories could help scammers imitate delivery updates. The company excluded passwords and full payment details and said it had seen no indication of account access. The number affected is unclear."
+      ],
+      "sources": [
+        {
+          "label": "GC Mag · 26 Dec 2026",
+          "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+        }
+      ],
+      "incident": "hellofresh-orders"
+    }
+  ],
+  "note": "Coverage to 07:02 GMT on 26 December. The UK NCSC feed stopped at 16 December. CISA’s direct feed was inaccessible, so coverage uses its official GitHub catalogue dated 23 December. The Grocer and some regional reporting were unavailable."
+}

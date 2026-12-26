@@ -1,0 +1,30 @@
+{
+  "name": "Electrolux",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Online payments",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The company suspended payment gateways on five Australian sites. Theft of card data remains unconfirmed.",
+  "how": "Electrolux reported suspicious online activity without identifying the cause. There is no established link to Supré.",
+  "priority": "Verify checkout integrity before accepting payments.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "Electrolux became aware of suspicious activity."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "The Guardian reported the suspension. Visible portals alone did not establish that payment processing had resumed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 26 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

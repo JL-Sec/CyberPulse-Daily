@@ -2,26 +2,35 @@
   "name": "Supré",
   "country": "Australia",
   "sector": "Fashion",
-  "status": "Investigating",
+  "status": "Notifying",
   "access": "Third-party script",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Researchers identified a payment skimmer on the retailer’s site. No confirmed count of affected shoppers was available.",
+  "impact": "Supré said attackers collected personal and payment card details between 10 November and Christmas Eve. It said it had verified the site was secure.",
   "how": "Sansec traced the code to a modified SkyGlue analytics script and linked it to QuickFetch. The supplier entry route remains uncertain.",
   "priority": "Restrict scripts on payment pages to those required for the transaction.",
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-26",
   "timeline": [
     {
       "date": "2026-12-23",
       "event": "Sansec reported evidence of card skimming through a supplier script."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Supré notified 32,462 online shoppers and reported disabling the analytics service and notifying regulators."
     }
   ],
   "sources": [
+    {
+      "label": "The Guardian · 26 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks"
+    },
     {
       "label": "Sansec research update · 23 Dec 2026",
       "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
     }
   ],
   "added_at": "2026-12-24T07:09:19Z",
-  "disclosed_on": "2026-12-23"
+  "disclosed_on": "2026-12-23",
+  "updated_at": "2026-12-26T07:10:46Z"
 }

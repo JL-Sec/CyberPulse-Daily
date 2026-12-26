@@ -1,0 +1,31 @@
+{
+  "name": "French Interior Ministry",
+  "country": "France",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Staff email",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The ministry suspended the affected mail service. Police and gendarmerie operations were reportedly unaffected.",
+  "how": "Officials reported unauthorised access affecting staff email. The route and extent of access remain unclear.",
+  "priority": "Keep emergency communications independent of staff email.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The ministry disclosed the incident and referred it to prosecutors."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Brussels Times · 24 Dec 2026",
+      "url": "https://www.brusselstimes.com/belgium/2463182/french-interior-ministry-probes-breach-targeting-staff-mail-system"
+    },
+    {
+      "label": "Infomédiaire · 25 Dec 2026",
+      "url": "https://www.infomediaire.net/france-cyberattaque-ministere-interieur/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

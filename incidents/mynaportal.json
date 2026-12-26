@@ -1,0 +1,26 @@
+{
+  "name": "Mynaportal",
+  "country": "Japan",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Public services portal",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Around 300,000 people may be affected, including about 9,000 whose national identification numbers may be exposed.",
+  "how": "Japan’s digital minister described unauthorised access to the portal. The extent of any extraction is unclear.",
+  "priority": "Require independent identity verification for sensitive changes.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "NHK reported the minister’s estimate of possible exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NHK · 25 Dec 2026",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

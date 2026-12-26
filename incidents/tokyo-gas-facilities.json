@@ -1,0 +1,35 @@
+{
+  "name": "Tokyo Gas Facility Service",
+  "country": "Japan",
+  "sector": "Utilities",
+  "status": "Investigating",
+  "access": "Cloud supplier",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "About 655,000 records may be affected across outsourced services. Tokyo Gas Network identified a smaller group of business contacts within its own assessment.",
+  "how": "Tokyo Gas Network reported ransomware at a cloud provider used for support operations. External disclosure remains unconfirmed.",
+  "priority": "Map which customer records are copied into support systems.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "The contractor informed Tokyo Gas Network of possible exposure."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Tokyo Gas Network described its own scope and NHK reported the wider estimate."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tokyo Gas Network · 25 Dec 2026",
+      "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+    },
+    {
+      "label": "NHK · 25 Dec 2026",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97845"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-15"
+}

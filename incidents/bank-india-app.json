@@ -1,0 +1,27 @@
+{
+  "name": "Bank of India",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Universal Application",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The bank paused transfers and the addition of beneficiaries on its app. The scope of any losses is uncertain.",
+  "how": "The bank suspected compromised customer credentials. This disclosure concerned the Indian app.",
+  "priority": "Require separate confirmation for new beneficiaries.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The bank disclosed the suspected compromise and temporary restrictions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Business Standard · 24 Dec 2026",
+      "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

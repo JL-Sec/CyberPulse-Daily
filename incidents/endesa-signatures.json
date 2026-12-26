@@ -1,0 +1,35 @@
+{
+  "name": "Endesa",
+  "country": "Spain",
+  "sector": "Energy",
+  "status": "Notifying",
+  "access": "Electronic signature provider",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Potential exposure includes names, identity numbers and contact details. Endesa excluded passwords and banking data.",
+  "how": "The incident involved a supplier handling electronic signatures. The initial entry route remains unclear.",
+  "priority": "Limit supplier retention of identity documents.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "event": "Endesa detected the incident."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Customer notifications began."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Telecinco · 24 Dec 2026",
+      "url": "https://www.telecinco.es/noticias/economia/20261224/segundo-ciberataque-endesa-tarda-dos-semana-comunicacion-fallo-seguridad-datos-personales-clientes_18_021047525.html"
+    },
+    {
+      "label": "International Business Times · 24 Dec 2026",
+      "url": "https://mx.ibtimes.com/endesa-cyberattack-data-breach-8894"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-23"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Coinbase",
+  "country": "US",
+  "sector": "Finance",
+  "status": "Investigating",
+  "access": "Deposit processing",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Company money was stolen. Coinbase reported no loss of customer funds. The amount remains unconfirmed.",
+  "how": "Coinbase attributed the theft to a deposit processing flaw. It reported no compromise of customer accounts.",
+  "priority": "Reconcile credits against independently confirmed deposits.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "Coinbase confirmed the theft, said it had fixed the flaw and described recovery efforts."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Crowdfund Insider · 25 Dec 2026",
+      "url": "https://www.crowdfundinsider.com/2026/12/332375-coinbase-says-christmas-breach-did-not-result-in-lost-funds/"
+    },
+    {
+      "label": "Hacked.com · 26 Dec 2026",
+      "url": "https://hacked.com/news/coinbase-christmas-hack-corporate-funds/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-25"
+}

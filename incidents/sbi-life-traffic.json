@@ -1,0 +1,31 @@
+{
+  "name": "SBI Life",
+  "country": "India",
+  "sector": "Insurance",
+  "status": "Contained",
+  "access": "Abnormal traffic",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "The insurer reported continued service and no evidence of a data breach.",
+  "how": "An unusual surge in traffic prompted filtering. The cause remains uncertain.",
+  "priority": "Monitor service availability alongside traffic volume.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The insurer reported blocking source addresses and a return to normal traffic."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Business Standard · 24 Dec 2026",
+      "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+    },
+    {
+      "label": "PSU Connect · 25 Dec 2026",
+      "url": "https://www.psuconnect.in/insurance/sbi-life-blocks-ip-addresses-after-unusual-surge-on-internet-facing-application/69993"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

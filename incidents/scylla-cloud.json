@@ -1,0 +1,47 @@
+{
+  "name": "ScyllaDB",
+  "country": "US",
+  "sector": "Cloud",
+  "status": "Investigating",
+  "access": "Build monitoring",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Attackers reached customer clusters and read data in some environments. The scale of extraction remains uncertain.",
+  "how": "A flaw in build monitoring exposed credentials. The attacker returned using other credentials after the initial response.",
+  "priority": "Review every service identity reachable from build systems after a compromise.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "The revised investigation places the start of access here."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "ScyllaDB detected unexpected firewall changes."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "The attacker returned and ScyllaDB disclosed the incident."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "ScyllaDB corrected the end of the attack window from 18 to 19 December."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ScyllaDB update · 24 Dec 2026",
+      "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+    },
+    {
+      "label": "NebuSec · 22 Dec 2026",
+      "url": "https://nebusec.ai/research/scylladb-security-incident/"
+    },
+    {
+      "label": "SecurityWeek · 24 Dec 2026",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-19"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Iberia",
+  "country": "Spain",
+  "sector": "Aviation",
+  "status": "Notifying",
+  "access": "Lost baggage system",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "A limited group of passengers may have had contact details, delivery addresses, flight and baggage identifiers exposed.",
+  "how": "The airline confirmed unauthorised access in December. The entry route remains unclear.",
+  "priority": "Give passengers an independent way to verify baggage delivery messages.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Iberia began notifying affected passengers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "International Business Times · 25 Dec 2026",
+      "url": "https://mx.ibtimes.com/iberia-lost-luggage-data-breach-9081"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

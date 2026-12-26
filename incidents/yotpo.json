@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Barbour identified contact and order data. Casio reported possible exposure of 1,350,867 contact records across three countries. Other affected brands include IKEA, Kmart and Ledger. Counts vary by retailer and cannot be added as unique people.",
+  "impact": "Contact or order data varied by brand. Potential exposure includes around 2.88 million IKEA Japan members, a million Norwegian Coop shoppers and 1,350,867 Casio contact records. Barbour, Kmart and Ledger were also affected. Counts may overlap.",
   "how": "Yotpo confirmed that an intruder downloaded data from internal systems. Liverpool reported contact and some order details at risk, while passwords and payment details were outside the data it shared. The entry method remains unknown.",
   "priority": "Check how long review platforms retain contact and order data after a contract ends.",
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-26",
   "timeline": [
     {
       "date": "2026-12-10",
@@ -58,9 +58,33 @@
     {
       "date": "2026-12-23",
       "event": "Reporting also documented a Speedo warning and identified Ann Summers, Bravissimo and T.M. Lewin among retailers reporting the incident."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Coop Norge warned around a million Obs and Obs BYGG shoppers of potential contact and order data exposure. It excluded passwords and payment data."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Reporting identified Megaflis as another affected retailer."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "IKEA Japan reported that its reviews provider incident may have exposed names and email addresses of around 2.88 million members."
     }
   ],
   "sources": [
+    {
+      "label": "NHK · 25 Dec 2026",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97901"
+    },
+    {
+      "label": "Coop Norge · 23 Dec 2026",
+      "url": "https://www.coop.no/informasjon-til-vaare-kunder"
+    },
+    {
+      "label": "Hacked.com · 24 Dec 2026",
+      "url": "https://hacked.com/news/coop-yotpo-nordic-data-breaches/"
+    },
     {
       "label": "Modaes · 23 Dec 2026",
       "url": "https://www.modaes.com/global/companies/barbour-reports-a-customer-data-breach-due-to-a-cyberattack-on-a-former-vendor"
@@ -132,5 +156,5 @@
   ],
   "added_at": "2026-12-17T07:13:29Z",
   "disclosed_on": "2026-12-12",
-  "updated_at": "2026-12-24T07:10:03Z"
+  "updated_at": "2026-12-26T07:10:46Z"
 }

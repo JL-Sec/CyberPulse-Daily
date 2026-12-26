@@ -1,0 +1,34 @@
+{
+  "name": "Yonsei University",
+  "country": "South Korea",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Website server",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Restrictions on external access disrupted coursework and grade checks. Data theft remains unconfirmed.",
+  "how": "Police suspected ransomware following a reported ransom demand. No link to the earlier October incident is established.",
+  "priority": "Maintain independent access to time-sensitive assessment services.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "A server attack affected university web services."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Investigators examined a suspected ransomware incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SBS News · 25 Dec 2026",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909741"
+    },
+    {
+      "label": "SBS News · 26 Dec 2026",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910160"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

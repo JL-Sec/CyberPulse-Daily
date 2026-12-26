@@ -1,0 +1,27 @@
+{
+  "name": "CSB Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Digital banking",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Unauthorised transactions affected some accounts. Total losses are unclear.",
+  "how": "The bank suspended some digital services while examining suspicious transactions. It did not establish the entry route publicly.",
+  "priority": "Reconcile disputed transfers separately from service recovery.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "CSB reported unauthorised transactions and the restoration of suspended services."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Business Standard · 24 Dec 2026",
+      "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

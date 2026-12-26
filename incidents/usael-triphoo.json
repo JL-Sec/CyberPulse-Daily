@@ -1,0 +1,47 @@
+{
+  "name": "USAEL TRIPHOO",
+  "country": "Japan",
+  "sector": "Travel",
+  "status": "Investigating",
+  "access": "Booking software",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "impact": "Travel itineraries and personal details may have been exposed. Around 650,000 registrations include passport numbers. Extraction remains unconfirmed.",
+  "how": "USAEL traced unauthorised server access to a software vulnerability.",
+  "priority": "Separate travel document records from routine reservation searches.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "event": "Logs later showed suspicious activity."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "USAEL detected unauthorised access."
+    },
+    {
+      "date": "2026-12-07",
+      "event": "It notified agencies and suspended bookings."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Bookings resumed after checks."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "USAEL published its assessment of possible exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "USAEL · 25 Dec 2026",
+      "url": "https://www.usael.co.jp/news/incident-202612/"
+    },
+    {
+      "label": "Crypto Times · 26 Dec 2026",
+      "url": "https://crypto-times.jp/news-japan-data-breaches-ikea-fujicco-zurich-1226/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-07"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Worcester Community Lottery",
+  "country": "UK",
+  "sector": "Charity",
+  "status": "Contained",
+  "access": "Gatherwell lottery platform",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Names, addresses, dates of birth, email addresses, entries and donation details were accessible. The council excluded banking details, cards and passwords.",
+  "how": "The council attributed access to a framework vulnerability on the lottery operator’s platform.",
+  "priority": "Check supplier incident reports against the specific lottery’s participant records.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Worcester News reported player notifications, containment and referral to the ICO."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Worcester News · 24 Dec 2026",
+      "url": "https://www.worcesternews.co.uk/news/26843187.worcester-lottery-players-personal-data-accessed-breach/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Samsung Electronics Benelux",
+  "country": "Netherlands",
+  "sector": "Technology",
+  "status": "Notifying",
+  "access": "IT supplier",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Dutch pre-order and trade-in customers may have had contact and payment method information exposed. Bank details were excluded.",
+  "how": "The incident involved an external service provider. The exact product coverage remains unclear.",
+  "priority": "Remove customer histories from supplier systems after fulfilment.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Tweakers reported warnings to Dutch customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tweakers · 23 Dec 2026",
+      "url": "https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html"
+    },
+    {
+      "label": "Dutch IT Channel · 24 Dec 2026",
+      "url": "https://www.dutchitchannel.nl/news/768251/klantgegevens-van-samsung-preorders-mogelijk-uitgelekt-na-hack"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z"
+}

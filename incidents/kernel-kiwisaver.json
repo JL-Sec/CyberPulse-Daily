@@ -1,0 +1,27 @@
+{
+  "name": "Kernel",
+  "country": "New Zealand",
+  "sector": "Finance",
+  "status": "Notifying",
+  "access": "Reused passwords",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "Some KiwiSaver accounts were accessed. Kernel said customer balances were safe.",
+  "how": "Attackers used credentials obtained elsewhere to sign in to accounts with reused passwords.",
+  "priority": "Require additional verification for unfamiliar sign-ins.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Kernel notified customers of unauthorised account access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NZ Herald · 24 Dec 2026",
+      "url": "https://www.nzherald.co.nz/nz/cyber-attacks-kiwisaver-provider-kernel-caught-up-in-data-hacks/DTGDFPI7CREE3FET73GHANIWC4/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-24"
+}

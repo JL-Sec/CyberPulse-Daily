@@ -1,0 +1,39 @@
+{
+  "name": "Lea Bank",
+  "country": "Norway",
+  "sector": "Banking",
+  "status": "Notifying",
+  "access": "Customer portal",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "impact": "National identifiers and account numbers were exposed. The bank cited around 2,100 active customers in Norway and more in Sweden. Deposits were reportedly safe.",
+  "how": "An unauthorised party accessed the customer portal. The initial access method remains unclear.",
+  "priority": "Do not rely on account numbers and national identifiers alone when verifying callers.",
+  "reviewed": "2026-12-26",
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "event": "The bank traced the start of access to this date."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "The reported access window ended."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Lea Bank notified customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "E24 · 23 Dec 2026",
+      "url": "https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie"
+    },
+    {
+      "label": "Hacked.com · 24 Dec 2026",
+      "url": "https://hacked.com/news/coop-yotpo-nordic-data-breaches/"
+    }
+  ],
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-23"
+}
