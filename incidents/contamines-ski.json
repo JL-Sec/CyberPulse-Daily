@@ -1,0 +1,30 @@
+{
+  "name": "Les Contamines-Montjoie",
+  "country": "France",
+  "sector": "Leisure",
+  "status": "Notifying",
+  "access": "e-Liberty ski pass sales",
+  "impact": "Customer contact information and ski pass purchase histories may have been viewed or copied. The number affected is unknown.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An outsider accessed systems belonging to the resort’s online pass supplier. The specific access method remains unclear.",
+  "priority": "Verify pass replacement and refund messages through the resort.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "event": "An outsider accessed the provider’s infrastructure."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting documented the customer warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/les-contamines-montjoie-les-donnees-des-skieurs-menacees-par-une-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

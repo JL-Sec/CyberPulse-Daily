@@ -1,0 +1,26 @@
+{
+  "name": "RailAway",
+  "country": "Switzerland",
+  "sector": "Travel",
+  "status": "Notifying",
+  "access": "Online shop supplier",
+  "impact": "Around 31,000 customers were affected. Contact details and birth dates varied by profile. Payment details and passwords were excluded.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An attacker exploited a flaw at the shop’s technology partner. SBB ticket offices and mobile ticket purchases were unaffected.",
+  "priority": "Scope customer notifications by booking channel.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "Reporting confirmed customer notifications and a supplier fix."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bernama / Anadolu · 25 Dec 2026",
+      "url": "https://www.bernama.com/en/world/news.php?id=2651944"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

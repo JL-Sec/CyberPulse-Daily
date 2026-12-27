@@ -1,0 +1,31 @@
+{
+  "name": "Toss",
+  "country": "South Korea",
+  "sector": "Finance",
+  "status": "Investigating",
+  "access": "Security supplier key",
+  "impact": "Data on 4,507 workers at affiliates and partner firms included contact details and profile information. Toss reported no evidence of access to financial systems.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Toss said a key stolen from Nightfall gave access to internal collaboration tools. The information exposed varied by individual.",
+  "priority": "Restrict security integrations to the workspaces and permissions they need.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Nightfall alerted Toss, which disconnected the service and revoked the key."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Toss disclosed the affected population and individual notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ChosunBiz · 27 Dec 2026",
+      "url": "https://biz.chosun.com/en/en-finance/2026/12/27/LNZ2EIBAIFCV7CLPQVNGKYL2VQ/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

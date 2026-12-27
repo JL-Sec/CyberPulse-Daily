@@ -3,13 +3,13 @@
   "country": "Australia",
   "sector": "Retail",
   "status": "Investigating",
-  "access": "Online payments",
+  "access": "Supplier access",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "The company suspended payment gateways on five Australian sites. Theft of card data remains unconfirmed.",
-  "how": "Electrolux reported suspicious online activity without identifying the cause. There is no established link to Supré.",
+  "impact": "Contact and payment card details of around 18,000 Australian shoppers may have been captured. The actual number remains uncertain.",
+  "how": "Electrolux said a script apparently placed using supplier access redirected shoppers to a fraudulent payment form. The company traced the script back to 1 September.",
   "priority": "Verify checkout integrity before accepting payments.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "timeline": [
     {
       "date": "2026-12-25",
@@ -18,13 +18,23 @@
     {
       "date": "2026-12-26",
       "event": "The Guardian reported the suspension. Visible portals alone did not establish that payment processing had resumed."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Electrolux said the five sites were operating normally and estimated that around 18,000 customers may have been affected by code present since 1 September."
     }
   ],
   "sources": [
+    {
+      "label": "The Guardian · 27 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+    },
     {
       "label": "The Guardian · 26 Dec 2026",
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks"
     }
   ],
-  "added_at": "2026-12-26T07:10:46Z"
+  "added_at": "2026-12-26T07:10:46Z",
+  "disclosed_on": "2026-12-26",
+  "updated_at": "2026-12-27T07:08:54Z"
 }

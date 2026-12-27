@@ -1,0 +1,31 @@
+{
+  "name": "Enseignement catholique",
+  "country": "France",
+  "sector": "Education",
+  "status": "Notifying",
+  "access": "Recruitment portal",
+  "impact": "Applications may have exposed CVs, diplomas, photographs and copies of identity documents.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The organisation reported unauthorised access to its teacher recruitment portal. The technical cause remains unclear.",
+  "priority": "Restrict access to uploaded identity documents and expire old applications.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-10-30",
+      "event": "The reported intrusion window began and continued into 2 November."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "The organisation notified applicants."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 26 Dec 2026",
+      "url": "https://www.cyberattaque.org/jedeviensenseignant-fr-une-cyberattaque-expose-les-pieces-didentite-des-futurs-enseignants/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-21"
+}

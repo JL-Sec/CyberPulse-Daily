@@ -1,0 +1,27 @@
+{
+  "name": "La Poste Mobile",
+  "country": "France",
+  "sector": "Telecoms",
+  "status": "Notifying",
+  "access": "Infflux logistics",
+  "impact": "Delivery addresses, contact information and order contents were exposed. The number of customers affected is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "La Poste Mobile attributed the leak to its logistics provider Infflux. The specific access method remains unknown.",
+  "priority": "Verify unexpected redelivery requests in the original order account.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "La Poste Mobile notified customers about the supplier incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 27 Dec 2026",
+      "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-26"
+}

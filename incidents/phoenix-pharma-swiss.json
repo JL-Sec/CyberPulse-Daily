@@ -1,0 +1,35 @@
+{
+  "name": "McDrogerie and Benu",
+  "country": "Switzerland",
+  "sector": "Pharmacy",
+  "status": "Notifying",
+  "access": "Online stores",
+  "impact": "Contact and order data were copied from two Swiss online stores. Card details were not stored there.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Phoenix Pharma reported unauthorised access to both shops and said it had corrected the vulnerability.",
+  "priority": "Treat pharmacy order histories as sensitive even without payment details.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Unauthorised access occurred."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Customers received warnings."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Phoenix Pharma confirmed the incident and regulator notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Keystone-SDA via blue News · 25 Dec 2026",
+      "url": "https://www.bluewin.ch/en/news/data-breach-confirmed-at-online-stores-mcdrogerie-and-benu.ch-li.3728397"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

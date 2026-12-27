@@ -1,0 +1,31 @@
+{
+  "name": "Suez",
+  "country": "France",
+  "sector": "Water",
+  "status": "Investigating",
+  "access": "Customer portals",
+  "impact": "Customers lost online account access across multiple towns. The evidence does not establish theft of subscriber data or interruption of water supplies.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Suez suspended access to online services as a precaution following a cyberattack. The technical cause remains unclear.",
+  "priority": "Maintain separate routes for urgent supply issues during website outages.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The national customer portal became unavailable."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting identified at least 24 suspended water service portals."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-services-en-ligne-paralyses-dans-de-nombreuses-villes/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

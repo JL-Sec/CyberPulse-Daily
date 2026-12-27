@@ -1,0 +1,31 @@
+{
+  "name": "Nice Côte d’Azur Airport",
+  "country": "France",
+  "sector": "Aviation",
+  "status": "Notifying",
+  "access": "Isoskèle supplier",
+  "impact": "Some online customers’ details were accessed. Possible fields include contact information, dates of birth and customer references. Banking information was excluded.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The airport said the intrusion was confined to an external provider supporting online services.",
+  "priority": "Distinguish affected web customers from other passengers when issuing notices.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The airport confirmed unauthorised access to customer data at Isoskèle."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Nice Côte d’Azur Airport · 24 Dec 2026",
+      "url": "https://www.nice.aeroport.fr/actualites/information-relative-a-une-violation-de-donnees-personnelles-chez-un-prestataire-externe"
+    },
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/laeroport-de-nice-confirme-une-fuite-de-donnees-apres-une-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

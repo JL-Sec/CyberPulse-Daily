@@ -1,0 +1,30 @@
+{
+  "name": "Clickeat",
+  "country": "France",
+  "sector": "Food ordering",
+  "status": "Investigating",
+  "access": "Unconfirmed",
+  "impact": "A claimant alleged exposure of nearly a million customers and order histories. The publisher reported examining samples but could not verify the totals.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "The origin of the data remains uncertain. The publisher found no public company confirmation.",
+  "priority": "Verify unexpected refund messages through the original restaurant.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "A claimant alleged theft of ordering data."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting described partial evidence and uncertainty over the scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/clickeat-les-donnees-de-pres-dun-million-de-clients-de-restaurants-en-fuite/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

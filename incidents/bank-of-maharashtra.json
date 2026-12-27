@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Police are investigating alleged transfers involving accounts linked to India’s cricket board and a government road scheme. The bank said it did not expect a material impact on business continuity.",
+  "impact": "Police are investigating transfers totalling a reported ₹92.5 crore. The arrests do not establish guilt or the amount ultimately recoverable.",
   "how": "The bank acknowledged a security incident in a regulatory filing. Reports of losses are based on the police investigation. The bank did not confirm the amount or the method in its quoted disclosure.",
   "priority": "Reconcile payment approvals and transfers with the affected account holders through independent channels.",
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-27",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -18,9 +18,17 @@
     {
       "date": "2026-12-19",
       "event": "The bank disclosed the incident to the stock exchanges and said it was assessing the impact."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Pune police confirmed two arrests in the investigation. The suspects’ wider roles remain under investigation."
     }
   ],
   "sources": [
+    {
+      "label": "The Indian Express · 27 Dec 2026",
+      "url": "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-rs-92-5-crore-pune-police-arrest-couple-11022528/"
+    },
     {
       "label": "Republic World · 20 Dec 2026",
       "url": "https://www.republicworld.com/india/cyber-attack-hits-bank-of-maharashtra-rs-35-cr-stolen-from-bcci-account-rs-88-cr-from-govt-scheme-account-2026-12-20-143712"
@@ -31,5 +39,6 @@
     }
   ],
   "added_at": "2026-12-20T07:11:06Z",
-  "disclosed_on": "2026-12-19"
+  "disclosed_on": "2026-12-19",
+  "updated_at": "2026-12-27T07:08:54Z"
 }

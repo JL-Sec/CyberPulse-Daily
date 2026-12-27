@@ -1,0 +1,31 @@
+{
+  "name": "Snappi",
+  "country": "Greece",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Customer records",
+  "impact": "Personal data concerning 20,737 customers may have been exposed, including tax identifiers. The bank found no evidence of impact on customer money.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The bank reported containing the intrusion. The initial access route remains unclear.",
+  "priority": "Do not rely on tax identifiers alone during account recovery.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The attack took place."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Snappi disclosed the incident and said customers and regulators had been notified."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Greek City Times · 26 Dec 2026",
+      "url": "https://greekcitytimes.com/2026/12/26/snappi-cyberattack/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-25"
+}

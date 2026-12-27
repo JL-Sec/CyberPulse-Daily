@@ -1,0 +1,31 @@
+{
+  "name": "New Zealand Police",
+  "country": "New Zealand",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Supplier system",
+  "impact": "Police believe some information was retrieved. Its nature remains unclear and police said core operational systems were unaffected.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A supplier and the police cyber team shut down the affected system. RNZ identified it as an intelligence service, but police did not name it in their quoted response.",
+  "priority": "Preserve supplier access logs to establish which records left the service.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Police noticed suspicious activity on an externally provided system."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Police told RNZ they had contained the attack and were checking what information was taken."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RNZ · 27 Dec 2026",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-27"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "La Ciotat",
+  "country": "France",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Municipal website",
+  "impact": "Identity documents may have been exposed. The municipality had not confirmed the scale of the alleged theft.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "A claimant alleged a website compromise. A publisher reported evidence consistent with exposure, but the route and scope remain unverified.",
+  "priority": "Prepare identity fraud support for residents if exposure is confirmed.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "A publisher reported the allegation and noted that official confirmation was pending."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 26 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

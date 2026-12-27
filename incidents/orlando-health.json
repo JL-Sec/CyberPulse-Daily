@@ -2,14 +2,14 @@
   "name": "Orlando Health",
   "country": "US",
   "sector": "Healthcare",
-  "status": "Investigating",
+  "status": "Contained",
   "access": "Unknown",
   "actor": "Unknown",
-  "confidence": "Reported",
+  "confidence": "Confirmed",
   "impact": "MyChart scheduling, billing and prescription refill services were disrupted. Patient data theft remains unconfirmed.",
-  "how": "Orlando Health confirmed a cyberattack and deliberately took selected systems offline. The initial access route remains unknown.",
+  "how": "Orlando Health identified the ARTEX tool in the attack and took selected systems offline on 20 December. The tool name does not identify the operator or the entry route.",
   "priority": "Maintain alternative routes for appointments and communication during portal outages.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "timeline": [
     {
       "date": "2026-12-21",
@@ -30,9 +30,21 @@
     {
       "date": "2026-12-25",
       "event": "Orlando Health said containment work continued before restoration of affected systems."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Orlando Health said it believed the incident was contained. Independent checks were still needed before planning restoration."
     }
   ],
   "sources": [
+    {
+      "label": "Orlando Health · 26 Dec 2026",
+      "url": "https://www.orlandohealth.com/updates"
+    },
+    {
+      "label": "BleepingComputer · 26 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
     {
       "label": "Orlando Health · 25 Dec 2026",
       "url": "https://www.orlandohealth.com/updates"
@@ -52,5 +64,5 @@
   ],
   "added_at": "2026-12-24T07:09:19Z",
   "disclosed_on": "2026-12-20",
-  "updated_at": "2026-12-26T07:10:46Z"
+  "updated_at": "2026-12-27T07:08:54Z"
 }

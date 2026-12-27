@@ -2,25 +2,38 @@
   "name": "Rajasthan government",
   "country": "India",
   "sector": "Government",
-  "status": "Investigating",
+  "status": "Recovering",
   "access": "Public websites",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "More than 100 government websites were reportedly unavailable. The extent of any data loss is unclear.",
-  "how": "Reporting suggested ransomware, but the cause remains unconfirmed.",
+  "impact": "Taking more than 100 sites offline disrupted property registrations and electronic filing. Officials reported no data loss.",
+  "how": "Officials described precautionary shutdowns after detecting suspected ransomware. The extent of any successful compromise remains unclear.",
   "priority": "Publish essential service contacts independently of shared hosting.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "timeline": [
     {
       "date": "2026-12-26",
       "event": "Regional reporting described a third consecutive day of disruption."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reporting described a phased return of public websites following security reviews. Some departmental sites remained offline."
     }
   ],
   "sources": [
+    {
+      "label": "NYOOOZ · 27 Dec 2026",
+      "url": "https://www.nyoooz.com/jaipur/rajasthan-takes-government-websites-offline-after-ransomware-2026-12-26"
+    },
+    {
+      "label": "Free Press Journal · 25 Dec 2026",
+      "url": "https://www.freepressjournal.in/india/rajasthan-cyberattack-over-100-govt-portals-hit-by-disruption-amid-suspected-ransomware-attack-property-registration-affected"
+    },
     {
       "label": "Khas Khabar · 26 Dec 2026",
       "url": "https://www.khaskhabar.com/en/over-100-rajasthan-government-websites-remain-down-for-third-consecutive-day--suspected-ransomware-attack-experts-warn-of-data-being-sold-on-dark-web-business-continuity-plan-also-missing-1-26038-KKN.html"
     }
   ],
-  "added_at": "2026-12-26T07:10:46Z"
+  "added_at": "2026-12-26T07:10:46Z",
+  "updated_at": "2026-12-27T07:08:54Z"
 }

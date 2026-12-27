@@ -1,0 +1,30 @@
+{
+  "name": "Sklavenitis",
+  "country": "Greece",
+  "sector": "Retail",
+  "status": "Contained",
+  "access": "Online supermarket",
+  "impact": "Customer names, phone numbers and email addresses were accessed. The retailer excluded payment details and central IT systems.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The retailer disconnected the website in response. No common cause with the earlier employee incident has been established.",
+  "priority": "Use a separate trusted channel for order payment changes.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The retailer detected and contained unauthorised access to the shop."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Reporting confirmed customer warnings."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Proto Thema · 26 Dec 2026",
+      "url": "https://en.protothema.gr/2026/12/26/hackers-access-customer-data-in-second-cyberattack-on-greek-supermarket-chain-sklavenitis-in-days/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

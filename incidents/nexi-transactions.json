@@ -1,0 +1,39 @@
+{
+  "name": "Nexi",
+  "country": "Italy",
+  "sector": "Payments",
+  "status": "Notifying",
+  "access": "Payment system",
+  "impact": "Stolen card data related to about 42,000 transactions. A limited number included security codes. This is a transaction count, not a count of cardholders.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "Nexi found unauthorised system access and reported high confidence that payment data was taken. The entry route was not disclosed.",
+  "priority": "Use transaction-level records to identify cards requiring fraud monitoring.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "event": "Nexi detected unauthorised access."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "It published a data protection notice."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Nexi quantified the affected transactions and confirmed notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Nexi privacy notice · 21 Dec 2026",
+      "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+    },
+    {
+      "label": "Nexi clarification (PDF) · 25 Dec 2026",
+      "url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-21"
+}

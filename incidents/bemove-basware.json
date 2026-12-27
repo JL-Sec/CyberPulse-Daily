@@ -1,0 +1,30 @@
+{
+  "name": "Bemove",
+  "country": "France",
+  "sector": "Digital services",
+  "status": "Investigating",
+  "access": "Basware invoicing",
+  "impact": "Business contacts, orders, invoices and bank details appearing on invoices may have been exposed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Bemove suspended access to its invoice validation provider after a security incident at Basware. The scope of extraction remains uncertain.",
+  "priority": "Confirm changes to supplier bank details through established contacts.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Basware detected the incident."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting documented Bemove’s warning to partners."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

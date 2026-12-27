@@ -1,0 +1,30 @@
+{
+  "name": "My Little Box",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Subscription service",
+  "impact": "Customer email addresses and protected passwords were affected. The protection method remains unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The company reported unauthorised access and closed its website while responding. The entry route remains unknown.",
+  "priority": "Invalidate exposed credentials and check for unusual customer sign-ins.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "My Little Box detected the intrusion."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting documented the site closure and customer warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "KLM",
+  "country": "Netherlands",
+  "sector": "Aviation",
+  "status": "Notifying",
+  "access": "Uniform supplier",
+  "impact": "Staff names, addresses, roles, uniform sizes and order histories were reportedly stolen. Around 30,000 staff were asked to change passwords, which does not establish the number affected.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The incident involved a supplier’s employee uniform ordering system. The scope is separate from passenger bookings.",
+  "priority": "Limit employee profile information shared with fulfilment suppliers.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "KLM warned staff about the Aravel ordering service."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting identified the categories of staff data taken."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NL Times · 25 Dec 2026",
+      "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach"
+    },
+    {
+      "label": "Aviacionline · 26 Dec 2026",
+      "url": "https://www.aviacionline.com/english/commercial-aviation/europe/klm-asks-30-000-employees-to-change-their-passwords-after-hack-at-its-uniform-supplier_a6b3023f95854ea63b1e294f8"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nexity",
+  "country": "France",
+  "sector": "Property",
+  "status": "Notifying",
+  "access": "Kaliti supplier",
+  "impact": "An older database exposed buyer login identifiers, email addresses and protected passwords. The strength of that protection is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Nexity said an outsider extracted information from its provider’s database before access was stopped within an hour of detection.",
+  "priority": "Apply retention limits and access reviews to legacy customer databases.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Kaliti detected the intrusion and blocked access."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Nexity notified buyers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-25"
+}

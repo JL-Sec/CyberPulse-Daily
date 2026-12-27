@@ -1,0 +1,26 @@
+{
+  "name": "Sklavenitis employees",
+  "country": "Greece",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Staff data",
+  "impact": "Tax and social security identifiers for 700 employees were reportedly stolen.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The route into employee information remains unclear. A separate online supermarket incident followed.",
+  "priority": "Require independent confirmation of payroll changes.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "Reporting placed the theft of staff identifiers on this date."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Proto Thema · 26 Dec 2026",
+      "url": "https://en.protothema.gr/2026/12/26/hackers-access-customer-data-in-second-cyberattack-on-greek-supermarket-chain-sklavenitis-in-days/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Wego",
+  "country": "Singapore",
+  "sector": "Travel",
+  "status": "Investigating",
+  "access": "Hotel booking system",
+  "impact": "Viewed records included guest and contact details, hotel dates and partial card numbers. Wego excluded passwords and full card numbers.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A flaw allowed unauthorised viewing of reservations. Wego said it blocked the source and corrected the flaw.",
+  "priority": "Verify repeat payment requests separately from incoming booking messages.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "An outsider accessed booking details."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "AsiaOne reported the customer notice and Wego’s response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AsiaOne · 27 Dec 2026",
+      "url": "https://www.asiaone.com/singapore/wego-data-security-incident"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

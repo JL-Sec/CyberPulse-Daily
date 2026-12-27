@@ -1,0 +1,26 @@
+{
+  "name": "Dayuse",
+  "country": "France",
+  "sector": "Travel",
+  "status": "Notifying",
+  "access": "Reservation management",
+  "impact": "Names, phone numbers and booking details for stays from 17 December were stolen. Fraudulent payment requests followed on WhatsApp.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Dayuse said an outsider exploited a flaw in its reservation tool. It reported closing access and fixing the vulnerability.",
+  "priority": "Provide an authenticated route for guests to check payment status.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Reporting documented the company’s warning about theft and targeted payment scams."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 26 Dec 2026",
+      "url": "https://www.cyberattaque.org/dayuse-ses-donnees-volees-pour-pieger-les-clients-dhotel-sur-whatsapp/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

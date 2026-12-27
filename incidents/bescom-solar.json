@@ -1,0 +1,34 @@
+{
+  "name": "BESCOM",
+  "country": "India",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Solar application server",
+  "impact": "A ransomware incident disrupted the rooftop solar application and website. Theft of data remains unconfirmed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A police complaint described file encryption and suspected LockBit malware. This does not establish the identity of the operator.",
+  "priority": "Isolate public application servers from operational electricity systems.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "BESCOM reported that its solar service was attacked on this date."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Reporting confirmed a police case had been registered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Business Standard · 26 Dec 2026",
+      "url": "https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html"
+    },
+    {
+      "label": "The Hindu BusinessLine · 27 Dec 2026",
+      "url": "https://www.thehindubusinessline.com/news/national/bescom-reports-lockbit-ransomware-attack-on-application-server/article71861292.ece"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

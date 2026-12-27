@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "archive_title": "Care records, Camden & supplier access",
+  "overview": "PointClickCare began restoring the electronic records that North American care homes use to track medicines after a Christmas Day shutdown. Camden Council warned that residents’ contact details may have been exposed, while New Zealand Police said attackers may have taken information from a supplier’s system. In South Korea, Toss traced a staff data leak to a stolen supplier key. Electrolux said checkout tampering may have exposed card details among 18,000 Australian shoppers.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "incident": "pointclickcare-ehr",
+      "topic": "Healthcare",
+      "short_title": "Care homes face a phased return to electronic records",
+      "title": "PointClickCare starts restoring care records after Christmas Day shutdown",
+      "paragraphs": [
+        "PointClickCare confirmed a security incident on Boxing Day and began reconnecting its Senior Care platform in stages. Care homes in the US and Canada use it to track medicines and residents’ health records. The company had told facilities to switch to emergency procedures after it reported suspicious activity on Christmas Day. It has yet to say whether anyone accessed residents’ data."
+      ],
+      "sources": [
+        {
+          "label": "PointClickCare service update · 26 Dec 2026",
+          "url": "https://status.pointclickcare.com/"
+        },
+        {
+          "label": "The Next Web · 26 Dec 2026",
+          "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "camden-accounts",
+      "topic": "UK local government",
+      "short_title": "Camden warns residents over online accounts",
+      "title": "Camden Council investigates possible access to residents’ contact details",
+      "paragraphs": [
+        "The London borough said on Christmas Day that names, phone numbers and email addresses may have been accessible. The Standard reported the warning on Boxing Day. Camden said the site was secure and considered financial information unlikely to be affected. It has yet to confirm how many accounts, if any, were accessed."
+      ],
+      "sources": [
+        {
+          "label": "Camden Council · 25 Dec 2026",
+          "url": "https://news.camden.gov.uk/security-incident-affecting-camden-online-accounts/"
+        },
+        {
+          "label": "The Standard · 26 Dec 2026",
+          "url": "https://www.standard.co.uk/news/london/camden-council-cyber-attack-security-b1310239.html"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "nz-police-provider",
+      "topic": "Public safety",
+      "short_title": "New Zealand Police suspect information was taken",
+      "title": "New Zealand Police say attackers may have retrieved information before shutdown",
+      "paragraphs": [
+        "Police told RNZ on 27 December that a supplier and the police cyber team shut down an externally provided system after spotting suspicious activity on Christmas Eve. Police believe some information was retrieved and are determining what it contained. They said core operational systems were unaffected."
+      ],
+      "sources": [
+        {
+          "label": "RNZ · 27 Dec 2026",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "toss-nightfall",
+      "topic": "Enterprise identity",
+      "short_title": "Stolen supplier key exposed staff data at Toss",
+      "title": "Toss links exposure of 4,507 workers’ details to a security supplier",
+      "paragraphs": [
+        "Toss said an access key stolen from security provider Nightfall let an intruder view or download information from internal work tools. The data covered staff at affiliates and partner firms. Toss said it revoked the key on 24 December and found no evidence that its app or financial systems had been compromised."
+      ],
+      "sources": [
+        {
+          "label": "ChosunBiz · 27 Dec 2026",
+          "url": "https://biz.chosun.com/en/en-finance/2026/12/27/LNZ2EIBAIFCV7CLPQVNGKYL2VQ/"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "electrolux-australia",
+      "topic": "Online payments",
+      "short_title": "Electrolux warns 18,000 shoppers of possible card exposure",
+      "title": "Electrolux traces checkout tampering to September",
+      "paragraphs": [
+        "Electrolux said on Sunday that code on five Australian retail sites appeared to have been placed through a supplier’s access. It redirected shoppers to an unauthorised payment form. About 18,000 customers may have had their details exposed, including card information. The sites were back online, but the number of cards actually captured remains unclear."
+      ],
+      "sources": [
+        {
+          "label": "The Guardian · 27 Dec 2026",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage to 07:00 GMT on 27 December. The latest item in the available UK NCSC feed was dated 16 December. CISA’s website was inaccessible, so the exploited vulnerabilities check used its official GitHub catalogue dated 23 December. The Grocer and some regional reports were unavailable."
+}

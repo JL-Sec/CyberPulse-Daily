@@ -1,0 +1,51 @@
+{
+  "name": "Sagawa Express",
+  "country": "Japan",
+  "sector": "Logistics",
+  "status": "Investigating",
+  "access": "Parcel tracking",
+  "impact": "Up to 53.23 million shipment records may be affected, with repeat entries. Sender and recipient names, addresses and phone numbers were at risk.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "Unauthorised access affected tracking data for parcels handled from 21 June to 30 September. The cause is under investigation.",
+  "priority": "Limit how much historic delivery information tracking services can retrieve.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-09-30",
+      "event": "Sagawa detected and publicly disclosed unauthorised access."
+    },
+    {
+      "date": "2026-10-01",
+      "event": "Sagawa warned that personal information may have been exposed."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Sagawa began notifying business customers."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Sharp reported possible exposure of up to 17,269 records."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Zoff confirmed its customers could also be affected."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Zoff · 26 Dec 2026",
+      "url": "https://www.zoff.com/news/20261226-9415/"
+    },
+    {
+      "label": "Sharp · 25 Dec 2026",
+      "url": "https://corporate.jp.sharp/info/notices/261225-a.html"
+    },
+    {
+      "label": "Crypto Times · 26 Dec 2026",
+      "url": "https://crypto-times.jp/news-sagawa-breach-zoff-sharp-cainz-customer-data-1226/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-09-30"
+}

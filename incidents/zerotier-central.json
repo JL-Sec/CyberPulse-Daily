@@ -1,0 +1,38 @@
+{
+  "name": "ZeroTier",
+  "country": "US",
+  "sector": "Networking",
+  "status": "Investigating",
+  "access": "Legacy Central",
+  "impact": "Administrator contact details, device and network metadata and limited billing data may be exposed. Access to hosted controller keys is possible but unconfirmed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Customer notices described access to internal systems and databases. Potential controller exposure creates a risk of unauthorised network membership.",
+  "priority": "Check hosted network membership against independent device inventories.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The preliminary access window began."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "ZeroTier reportedly detected the incident."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "The reported access window ended."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Customers reported receiving notices about Legacy Central."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Born’s IT and Windows Blog · 25 Dec 2026",
+      "url": "https://borncity.com/blog/2026/12/25/cyberangriff-auf-us-anbieter-zerotier-21-12-2026/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Japan Post Bank",
+  "country": "Japan",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "International remittances",
+  "impact": "The bank confirmed some customer information leaked. It found no related unauthorised transfers and did not quantify the affected population in its notice.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "An outsider accessed the international remittance service. The bank suspended the website while investigating the cause.",
+  "priority": "Review transfer instructions independently of contact details held by the service.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The bank suspended the remittance site for emergency maintenance."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "It confirmed a data leak and announced individual written notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Japan Post Bank · 25 Dec 2026",
+      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-25"
+}

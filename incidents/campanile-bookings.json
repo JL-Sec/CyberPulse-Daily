@@ -1,0 +1,30 @@
+{
+  "name": "Campanile",
+  "country": "France",
+  "sector": "Hotels",
+  "status": "Notifying",
+  "access": "Reservation lookup",
+  "impact": "Contact details, hotels and stay dates were viewed. The extent of copying is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Louvre Hotels Group reported unauthorised access to the Campanile reservation lookup service. Other brands were not identified in the notice.",
+  "priority": "Confirm payment requests directly with the hotel.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The hotel group discovered the incident."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Reporting documented a customer notification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 26 Dec 2026",
+      "url": "https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

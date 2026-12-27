@@ -1,0 +1,27 @@
+{
+  "name": "City of Lyon",
+  "country": "France",
+  "sector": "Local government",
+  "status": "Notifying",
+  "access": "Parking supplier",
+  "impact": "Residents’ identity, contact, location and some socioeconomic information may have been exposed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An intrusion at a residential parking supplier briefly disrupted service. The exact scope remains uncertain.",
+  "priority": "Limit supplier retention of evidence used to assess parking eligibility.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The city emailed residents with parking permits about the incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 25 Dec 2026",
+      "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-24"
+}

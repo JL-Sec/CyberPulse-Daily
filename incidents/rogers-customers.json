@@ -1,0 +1,30 @@
+{
+  "name": "Rogers Communications",
+  "country": "Canada",
+  "sector": "Telecoms",
+  "status": "Investigating",
+  "access": "Internal support system",
+  "impact": "Contact details and account numbers for some internet and TV customers in three eastern provinces may be exposed. Rogers excluded financial information, passwords and dates of birth.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Rogers identified third-party access to an internal staff system. The initial access route is unclear.",
+  "priority": "Verify service changes independently of customer account numbers.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "Rogers detected the intrusion and secured the platform."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Rogers confirmed notifications and law enforcement involvement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Canadian Press via CityNews · 26 Dec 2026",
+      "url": "https://toronto.citynews.ca/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

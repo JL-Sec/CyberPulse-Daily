@@ -1,0 +1,27 @@
+{
+  "name": "Gravelines",
+  "country": "France",
+  "sector": "Local government",
+  "status": "Notifying",
+  "access": "Ticketing provider",
+  "impact": "Names and postal addresses were taken from eight municipal online shops. The city excluded banking and payment information.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A supplier providing online ticketing suffered an intrusion. The entry route is unclear.",
+  "priority": "Limit ticketing data retained after events.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The city warned users of the affected services."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Delta FM · 23 Dec 2026",
+      "url": "https://www.deltafm.fr/gravelines-cyberattaque-sur-la-billetterie-en-ligne-de-la-ville"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-23"
+}

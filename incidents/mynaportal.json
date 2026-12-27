@@ -6,21 +6,30 @@
   "access": "Public services portal",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Around 300,000 people may be affected, including about 9,000 whose national identification numbers may be exposed.",
+  "impact": "Up to 300,000 people may be affected. The estimate includes about 9,000 national identifiers and 11,000 bank account numbers. The groups may overlap.",
   "how": "Japan’s digital minister described unauthorised access to the portal. The extent of any extraction is unclear.",
   "priority": "Require independent identity verification for sensitive changes.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "timeline": [
     {
       "date": "2026-12-25",
       "event": "NHK reported the minister’s estimate of possible exposure."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Further reporting put the possible exposure of bank account numbers at roughly 11,000."
     }
   ],
   "sources": [
+    {
+      "label": "International Business Times · 26 Dec 2026",
+      "url": "https://www.ibtimes.sg/japan-government-portal-hack-exposes-data-300000-people-9000-my-number-ids-11000-bank-98090"
+    },
     {
       "label": "NHK · 25 Dec 2026",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443"
     }
   ],
-  "added_at": "2026-12-26T07:10:46Z"
+  "added_at": "2026-12-26T07:10:46Z",
+  "updated_at": "2026-12-27T07:08:54Z"
 }

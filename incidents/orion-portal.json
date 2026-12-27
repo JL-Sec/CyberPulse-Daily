@@ -1,0 +1,35 @@
+{
+  "name": "Orion",
+  "country": "South Korea",
+  "sector": "Food manufacturing",
+  "status": "Investigating",
+  "access": "Partner portal",
+  "impact": "Orion reported 2,440 records exposed. Some contained identity, bank or passport numbers. Fields varied by person.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An outsider accessed posts and attachments in the partner portal. Orion revoked misused cloud permissions and isolated servers.",
+  "priority": "Separate identity documents from routine partner communications.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Attacks began against the portal and internal systems."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Orion reported the incident to authorities."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Orion described the affected records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Maeil Business Newspaper · 27 Dec 2026",
+      "url": "https://www.mk.co.kr/en/business/12243497"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-27"
+}

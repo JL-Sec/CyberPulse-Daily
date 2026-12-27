@@ -1,0 +1,34 @@
+{
+  "name": "Bunnings",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Online shopping",
+  "impact": "Contact and address information, order details and Flybuys numbers may have been accessed. Bunnings reported no evidence of access to cards, passwords or birth dates.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Bunnings stopped unauthorised access to its e-commerce platforms. The cause and full customer scope remain uncertain.",
+  "priority": "Treat unexpected messages quoting genuine orders as potentially fraudulent.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "event": "Bunnings discovered the incident."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "The retailer began widening warnings to all online customers after contacting those already identified."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Notices continued because the company could not exclude further exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 27 Dec 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z"
+}

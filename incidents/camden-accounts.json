@@ -1,0 +1,31 @@
+{
+  "name": "Camden Council",
+  "country": "UK",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Online accounts",
+  "impact": "Names, phone numbers and email addresses may have been accessed. The council considered financial information unlikely to be affected.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The incident affected online accounts. The entry route and number of affected residents remain unknown.",
+  "priority": "Give residents an independent channel to verify unexpected requests about council services.",
+  "reviewed": "2026-12-27",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "Camden said the site was secure and that it was investigating possible access to personal details."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Camden Council · 25 Dec 2026",
+      "url": "https://news.camden.gov.uk/security-incident-affecting-camden-online-accounts/"
+    },
+    {
+      "label": "The Standard · 26 Dec 2026",
+      "url": "https://www.standard.co.uk/news/london/camden-council-cyber-attack-security-b1310239.html"
+    }
+  ],
+  "added_at": "2026-12-27T07:08:54Z",
+  "disclosed_on": "2026-12-25"
+}
