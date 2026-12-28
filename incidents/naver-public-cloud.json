@@ -1,0 +1,42 @@
+{
+  "name": "Naver Cloud",
+  "country": "South Korea",
+  "sector": "Cloud",
+  "status": "Investigating",
+  "access": "Managed Kubernetes",
+  "impact": "Administrator accounts at around 200 public-sector clients were affected. Some contact details leaked. Naver reported no harm to users of the institutions’ services.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An outsider accessed the public-sector managed Kubernetes service. The provider invalidated authentication credentials and restricted some account management functions. The entry route is under investigation.",
+  "priority": "Check management activity separately from workloads running in customer clusters.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Naver later dated detection to 22 December, a day earlier than initial reporting suggested."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Reporting disclosed an intrusion affecting public-sector cloud accounts."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Naver quantified the affected clients and described restrictions on account management."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SBS News · 27 Dec 2026",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911272"
+    },
+    {
+      "label": "ChosunBiz · 27 Dec 2026",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/27/CETJGFAM7VAANE5V3RBH2PH3WM/"
+    },
+    {
+      "label": "ChosunBiz · 25 Dec 2026",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/25/VDKMHNU6TVDHXM52D64LAHMNYY/"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z"
+}

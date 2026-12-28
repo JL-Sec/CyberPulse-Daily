@@ -4,12 +4,12 @@
   "sector": "Transport",
   "access": "Unknown",
   "actor": "Unknown",
-  "status": "Contained",
+  "status": "Investigating",
   "confidence": "Confirmed",
-  "impact": "The exposure affected about five million customers as well as current and former staff. Operations continued.",
+  "impact": "Around five million customers and some current and former staff were affected. Customer data offered for sale may include addresses and delivery instructions. Australia Post identified no banking, card or identity document data in its customer notice.",
   "how": "Customer names, addresses and email addresses were taken. The initial access method was not disclosed.",
-  "priority": "Direct customers to check deliveries through official channels and monitor impersonation reports.",
-  "reviewed": "2026-12-15",
+  "priority": "Verify delivery changes through the original service even where a message includes genuine delivery instructions.",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-04",
@@ -18,9 +18,21 @@
     {
       "date": "2026-12-08",
       "event": "The operator announced containment and began notifications while assessing the full scope."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Australia Post confirmed that stolen data had been offered for sale online. It described this as the existing incident and said investigations continued."
     }
   ],
   "sources": [
+    {
+      "label": "Australia Post notification (PDF) · 23 Dec 2026",
+      "url": "https://auspost.com.au/content/dam/auspost/documents/service-updates/customer-statement-of-notification.pdf"
+    },
+    {
+      "label": "TechCrunch · 27 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
     {
       "label": "Australia Post · 8 Dec 2026",
       "url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident"
@@ -31,5 +43,6 @@
     }
   ],
   "added_at": "2026-12-15T21:19:38Z",
-  "disclosed_on": "2026-12-08"
+  "disclosed_on": "2026-12-08",
+  "updated_at": "2026-12-28T07:03:49Z"
 }

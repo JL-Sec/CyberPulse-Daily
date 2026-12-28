@@ -1,0 +1,35 @@
+{
+  "name": "Saraswat Co-operative Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Recovering",
+  "access": "Digital banking",
+  "impact": "The suspension affected web and mobile banking and some cash withdrawals. The bank said customer accounts were unaffected.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The bank shut down digital channels as a precaution and began a forensic review. The initial cause remains unclear.",
+  "priority": "Maintain alternative channels for customers who need cash or urgent transfers.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Saraswat disclosed the suspension of its digital services."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "An official reported branch operations had resumed. Digital recovery was expected later that day but was unconfirmed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "PTI via Rediff · 28 Dec 2026",
+      "url": "https://money.rediff.com/news/market/saraswat-bank-digital-services-restored-after-cyber-incident/60928720261228"
+    },
+    {
+      "label": "Fortune India · 28 Dec 2026",
+      "url": "https://www.fortuneindia.com/personal-finance/banking/axis-bank-saraswat-bank-report-cyber-incidents-as-indias-banking-sector-faces-fresh-security-test/178091"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-27"
+}

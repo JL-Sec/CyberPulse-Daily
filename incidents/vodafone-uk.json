@@ -1,0 +1,39 @@
+{
+  "name": "Vodafone UK",
+  "country": "UK",
+  "sector": "Telecoms",
+  "status": "Notifying",
+  "access": "Customer systems",
+  "impact": "Fewer than 25,000 customers were affected. Possible exposure varied and included contact details, bank account numbers, sort codes, partial payment card details and recent purchases.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An outsider accessed parts of Vodafone’s digital environment. The initial route remains unclear. Vodafone reported no further suspicious activity or interruption to communications services.",
+  "priority": "Do not rely on order histories or partial payment details alone to verify callers.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Vodafone identified unauthorised access and disconnected affected systems."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Vodafone emailed affected customers and confirmed the scale of the breach."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 27 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+      "label": "Sky News · 27 Dec 2026",
+      "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+    },
+    {
+      "label": "The Guardian · 27 Dec 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-27"
+}

@@ -4,12 +4,12 @@
   "sector": "Banking",
   "status": "Investigating",
   "access": "International remittances",
-  "impact": "The bank confirmed some customer information leaked. It found no related unauthorised transfers and did not quantify the affected population in its notice.",
+  "impact": "Around 45,000 registered customers and their remittance recipients may be affected. Possible exposure includes names, addresses, account numbers and transfer details. The bank reported no linked unauthorised transfers.",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "how": "An outsider accessed the international remittance service. The bank suspended the website while investigating the cause.",
+  "how": "The bank detected the earlier unauthorised access to its remittance website on 24 December. The initial access method remains under investigation.",
   "priority": "Review transfer instructions independently of contact details held by the service.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-24",
@@ -18,14 +18,27 @@
     {
       "date": "2026-12-25",
       "event": "It confirmed a data leak and announced individual written notifications."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "A separate bank statement clarified that the access occurred on 20 and 21 December. Potential exposure extends to around 45,000 registered users and their recipients."
     }
   ],
   "sources": [
+    {
+      "label": "Japan Post Bank detailed notice (PDF) · 25 Dec 2026",
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+    },
+    {
+      "label": "TechCrunch · 27 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
     {
       "label": "Japan Post Bank · 25 Dec 2026",
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
     }
   ],
   "added_at": "2026-12-27T07:08:54Z",
-  "disclosed_on": "2026-12-25"
+  "disclosed_on": "2026-12-25",
+  "updated_at": "2026-12-28T07:03:49Z"
 }

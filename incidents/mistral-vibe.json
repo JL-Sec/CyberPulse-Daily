@@ -1,0 +1,43 @@
+{
+  "name": "Mistral AI",
+  "country": "France",
+  "sector": "Developer tools",
+  "status": "Investigating",
+  "access": "Vibe cloud workspaces",
+  "impact": "A limited number of environments could have contained code, uploaded documents, conversations or credentials. The extent of copying is unknown.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An intruder accessed active Vibe sandboxes created on 3 and 4 November. Mistral said it contained the incident within hours. The initial entry method is unclear.",
+  "priority": "Identify long-lived credentials used in affected sessions and revoke them.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-11-03",
+      "event": "The first affected workspaces were created. Mistral also identified workspaces created the following day."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Mistral notified affected customers."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "The company publicly confirmed the November incident to AFP."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AFP via Le Figaro · 27 Dec 2026",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+    },
+    {
+      "label": "Cyberattaque.org · 27 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/"
+    },
+    {
+      "label": "The Hacker News · 28 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-24"
+}

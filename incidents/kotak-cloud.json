@@ -1,0 +1,30 @@
+{
+  "name": "Kotak Mahindra Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Restored",
+  "access": "Cloud environment",
+  "impact": "Web, mobile and UPI services were interrupted. The bank reported no evidence of data compromise or financial loss.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The bank suspended services after identifying suspicious cloud activity. The reports do not establish a successful intrusion.",
+  "priority": "Preserve cloud audit records through recovery so investigators can distinguish attempted access from actual changes.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "event": "The bank reported suspicious activity and restoration of services after an outage."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rediff Money · 14 Dec 2026",
+      "url": "https://money.rediff.com/news/market/kotak-bank-outage-suspicious-cloud-activity-halts-services/60032420261214"
+    },
+    {
+      "label": "Outlook Money · 27 Dec 2026",
+      "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z"
+}

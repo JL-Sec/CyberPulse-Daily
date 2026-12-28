@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "archive_title": "Vodafone, Halo & Maybank",
+  "overview": "Vodafone warned fewer than 25,000 UK customers that an intruder had accessed their information, potentially including bank details. IT support provider Halo brought its hosted services back online after an overnight shutdown. In Singapore, Maybank promised to reimburse 138 customers after unauthorised transfers totalling S$227,000. Mistral confirmed an intrusion into temporary coding workspaces, while Spark reported access to around 85,000 customers’ details in New Zealand.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "incident": "vodafone-uk",
+      "topic": "UK telecoms",
+      "short_title": "Vodafone warns UK customers over possible bank data exposure",
+      "title": "Vodafone breach affects fewer than 25,000 UK customers",
+      "paragraphs": [
+        "Vodafone told affected customers on Sunday that an intruder had accessed information in its UK systems. The company detected the intrusion on 22 December and took the affected systems offline without interrupting communications. A customer notice reported by BleepingComputer listed bank account numbers, sort codes, partial card details and recent purchases among the possible exposures. The fields varied by customer. A caller who knows a recent handset order could use it to make a bogus bank warning sound genuine."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · 27 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        },
+        {
+          "label": "Sky News · 27 Dec 2026",
+          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+        },
+        {
+          "label": "The Guardian · 27 Dec 2026",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+        }
+      ]
+    },
+    {
+      "tag": "App security",
+      "incident": "halo-hosted",
+      "topic": "IT service management",
+      "short_title": "Halo restores hosted services after critical flaw",
+      "title": "Halo brings hosted systems back online after overnight shutdown",
+      "paragraphs": [
+        "A publicly disclosed HaloPSA flaw could allow code execution without signing in on servers used to manage IT support and client work. Halo took hosted instances offline on Sunday night and reported all were patched and back online by 06:25 GMT on Monday. It said its firewall log review found no evidence of a breach. Its investigation continues."
+      ],
+      "sources": [
+        {
+          "label": "Halo Service Solutions incident log · 28 Dec 2026",
+          "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+        },
+        {
+          "label": "The Hacker News · 28 Dec 2026",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "maybank-singapore",
+      "topic": "Online banking",
+      "short_title": "Maybank reports S$227,000 in unauthorised transfers",
+      "title": "Maybank promises reimbursement after transfers from 138 customers’ accounts",
+      "paragraphs": [
+        "Maybank Singapore said about 1,160 customers were affected by an incident involving web banking. Of those, 138 experienced unauthorised transfers totalling S$227,000. The bank detected unusual transactions on Christmas Eve and restricted web access from Christmas Day. It has promised reimbursement, but has yet to explain how the transfers were made."
+      ],
+      "sources": [
+        {
+          "label": "CNA · 27 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+        },
+        {
+          "label": "AsiaOne · 28 Dec 2026",
+          "url": "https://www.asiaone.com/singapore/maybank-singapore-cybersecurity-incident"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "mistral-vibe",
+      "topic": "Developer tools",
+      "short_title": "Mistral confirms access to Vibe workspaces",
+      "title": "Mistral confirms intrusion into temporary coding workspaces",
+      "paragraphs": [
+        "Mistral confirmed on Sunday that an intruder reached a limited number of Vibe workspaces created on 3 and 4 November. Those environments can contain customer code, uploaded files and credentials that remain usable after a session ends. Mistral said it contained the incident within hours. Which files or credentials, if any, were copied remains unclear."
+      ],
+      "sources": [
+        {
+          "label": "AFP via Le Figaro · 27 Dec 2026",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+        },
+        {
+          "label": "Cyberattaque.org · 27 Dec 2026",
+          "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/"
+        },
+        {
+          "label": "The Hacker News · 28 Dec 2026",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ]
+    },
+    {
+      "tag": "Breach",
+      "incident": "spark-nz",
+      "topic": "Telecoms",
+      "short_title": "Spark reports access to 85,000 customers’ details",
+      "title": "Spark says about 85,000 customers’ details were accessed",
+      "paragraphs": [
+        "New Zealand’s Spark said on Monday that the information included contact and account numbers, plus physical addresses for around 2,000 customers. The Spark and Skinny websites were taken offline on Boxing Day and returned that evening. Spark said the incident did not expose banking details, passwords or identity documents."
+      ],
+      "sources": [
+        {
+          "label": "NZ Herald · 28 Dec 2026",
+          "url": "https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage to 06:58 GMT on 28 December. The latest entries available from the UK NCSC feeds were dated 16 and 9 December. CISA’s website was inaccessible, so the exploited vulnerabilities check used its official GitHub catalogue dated 23 December. Google News and The Grocer were unavailable."
+}

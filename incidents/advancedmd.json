@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "The patient portal became unavailable again. Telehealth had returned, but some mobile and kiosk services remained limited. The cause of the renewed outage is unclear.",
+  "impact": "Historical and imported clinical documents are available again. Some connections to external health systems remain affected. The update did not resolve the earlier patient portal warning.",
   "how": "AdvancedMD detected unauthorised activity and took the platform offline. Its investigation continues. The company currently believes patient and customer personal information was unaffected.",
   "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -30,9 +30,17 @@
     {
       "date": "2026-12-24",
       "event": "AdvancedMD reported renewed patient portal disruption after the previous day’s recovery."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "AdvancedMD restored historical and imported clinical documents and normal reporting performance for Change Healthcare transactions. Some external interfaces remained affected."
     }
   ],
   "sources": [
+    {
+      "label": "AdvancedMD service status · 27 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+    },
     {
       "label": "AdvancedMD service status · 24 Dec 2026",
       "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
@@ -56,5 +64,5 @@
   ],
   "added_at": "2026-12-20T07:11:06Z",
   "disclosed_on": "2026-12-17",
-  "updated_at": "2026-12-26T07:10:46Z"
+  "updated_at": "2026-12-28T07:03:49Z"
 }

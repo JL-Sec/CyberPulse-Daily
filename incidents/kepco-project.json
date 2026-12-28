@@ -1,0 +1,27 @@
+{
+  "name": "Korea Electric Power Corporation",
+  "country": "South Korea",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Project documents",
+  "impact": "More than 460 documents were reportedly exposed, including six confidential military documents relating to an infrastructure project.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "KEPCO reported a November breach involving material from a joint project with the Air Force. The initial access method remains unclear.",
+  "priority": "Separate sensitive project documents from routine supplier collaboration systems.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "KEPCO confirmed exposure of sensitive documents from a November incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TechCrunch · 27 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-24"
+}

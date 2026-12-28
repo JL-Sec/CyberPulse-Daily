@@ -1,0 +1,39 @@
+{
+  "name": "Maybank Singapore",
+  "country": "Singapore",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Web banking",
+  "impact": "Around 1,160 customers were affected. Unauthorised transfers from 138 customers’ accounts totalled S$227,000. The bank promised reimbursement.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Maybank identified unusual activity on the Maybank2u SG web platform. The access method remains unclear. Mobile banking, cards and ATMs remained available.",
+  "priority": "Reconcile unauthorised transfers individually and verify reimbursement requests independently.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Maybank detected unusual transactions."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "The bank restricted web banking access."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Maybank disclosed the loss and temporary transfer limits. It said it was working with police and regulators."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 27 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+    },
+    {
+      "label": "AsiaOne · 28 Dec 2026",
+      "url": "https://www.asiaone.com/singapore/maybank-singapore-cybersecurity-incident"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-27"
+}

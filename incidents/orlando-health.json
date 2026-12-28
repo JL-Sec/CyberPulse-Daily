@@ -2,14 +2,14 @@
   "name": "Orlando Health",
   "country": "US",
   "sector": "Healthcare",
-  "status": "Contained",
+  "status": "Recovering",
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "MyChart scheduling, billing and prescription refill services were disrupted. Patient data theft remains unconfirmed.",
+  "impact": "Recovery teams are preparing to restore Epic after disruption to scheduling, billing and prescription services. There is no confirmed date for complete restoration. Patient data theft remains unconfirmed.",
   "how": "Orlando Health identified the ARTEX tool in the attack and took selected systems offline on 20 December. The tool name does not identify the operator or the entry route.",
   "priority": "Maintain alternative routes for appointments and communication during portal outages.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-21",
@@ -34,9 +34,17 @@
     {
       "date": "2026-12-26",
       "event": "Orlando Health said it believed the incident was contained. Independent checks were still needed before planning restoration."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Orlando Health announced plans to reload the hospital census into Epic before testing at one facility. It had not confirmed a full return to service."
     }
   ],
   "sources": [
+    {
+      "label": "Orlando Health · 27 Dec 2026",
+      "url": "https://www.orlandohealth.com/updates"
+    },
     {
       "label": "Orlando Health · 26 Dec 2026",
       "url": "https://www.orlandohealth.com/updates"
@@ -64,5 +72,5 @@
   ],
   "added_at": "2026-12-24T07:09:19Z",
   "disclosed_on": "2026-12-20",
-  "updated_at": "2026-12-27T07:08:54Z"
+  "updated_at": "2026-12-28T07:03:49Z"
 }

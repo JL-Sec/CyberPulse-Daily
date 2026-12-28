@@ -1,0 +1,31 @@
+{
+  "name": "Spark",
+  "country": "New Zealand",
+  "sector": "Telecoms",
+  "status": "Notifying",
+  "access": "Customer information",
+  "impact": "About 85,000 customers had personal information accessed. Around 2,000 also had physical addresses exposed. Spark excluded financial details, passwords and identification documents.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Spark detected suspicious activity and suspended the Spark and Skinny websites. It said core systems were unaffected. The entry route is unknown.",
+  "priority": "Require independent verification before changing account contact details.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Spark disconnected both websites and restored them that evening."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Spark confirmed the scale of access and reported contacting customers and the Privacy Commissioner."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NZ Herald · 28 Dec 2026",
+      "url": "https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-28"
+}

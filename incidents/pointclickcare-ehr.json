@@ -4,12 +4,12 @@
   "sector": "Healthcare",
   "status": "Recovering",
   "access": "Senior Care EHR",
-  "impact": "Care facilities lost access to electronic records used for resident care and medication tracking. Access to patient data by outsiders remains unconfirmed.",
+  "impact": "The main records application is operational. Pharmacy, laboratory and radiology messages and inbound referrals may still need to be resent. Access to resident data by outsiders remains unconfirmed.",
   "actor": "Unknown",
   "confidence": "Confirmed",
   "how": "PointClickCare took the platform offline after detecting suspicious activity. The cause remains undisclosed.",
-  "priority": "Maintain an offline medication record and reconcile changes when access returns.",
-  "reviewed": "2026-12-27",
+  "priority": "Reconcile missing or duplicate clinical messages with sending partners before relying on the restored record.",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-25",
@@ -18,9 +18,17 @@
     {
       "date": "2026-12-26",
       "event": "The provider confirmed a security incident and announced phased restoration."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "PointClickCare reported messaging recovery and asked partners to resend messages and referrals dating back to 25 December. The main Senior Care application was listed as operational."
     }
   ],
   "sources": [
+    {
+      "label": "PointClickCare service status · 27 Dec 2026",
+      "url": "https://status.pointclickcare.com/"
+    },
     {
       "label": "PointClickCare service update · 26 Dec 2026",
       "url": "https://status.pointclickcare.com/"
@@ -31,5 +39,6 @@
     }
   ],
   "added_at": "2026-12-27T07:08:54Z",
-  "disclosed_on": "2026-12-25"
+  "disclosed_on": "2026-12-25",
+  "updated_at": "2026-12-28T07:03:49Z"
 }

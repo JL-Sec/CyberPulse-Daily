@@ -5,11 +5,11 @@
   "status": "Investigating",
   "access": "Public services portal",
   "actor": "Unknown",
-  "confidence": "Reported",
-  "impact": "Up to 300,000 people may be affected. The estimate includes about 9,000 national identifiers and 11,000 bank account numbers. The groups may overlap.",
-  "how": "Japan’s digital minister described unauthorised access to the portal. The extent of any extraction is unclear.",
+  "confidence": "Confirmed",
+  "impact": "Data from unfinished applications may have been exposed, affecting around 300,000 people. The agency estimated 9,000 national identifiers and 11,000 account numbers. It excluded balances and had not confirmed misuse.",
+  "how": "The Digital Agency traced unauthorised access to services connected to Mynaportal, including local government and company formation applications. It suspended those services on 19 December after detecting errors.",
   "priority": "Require independent identity verification for sensitive changes.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-25",
@@ -22,6 +22,14 @@
   ],
   "sources": [
     {
+      "label": "Japan Digital Agency · 25 Dec 2026",
+      "url": "https://www.digital.go.jp/en/press/20261225_01"
+    },
+    {
+      "label": "TechCrunch · 27 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
       "label": "International Business Times · 26 Dec 2026",
       "url": "https://www.ibtimes.sg/japan-government-portal-hack-exposes-data-300000-people-9000-my-number-ids-11000-bank-98090"
     },
@@ -31,5 +39,6 @@
     }
   ],
   "added_at": "2026-12-26T07:10:46Z",
-  "updated_at": "2026-12-27T07:08:54Z"
+  "updated_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-25"
 }

@@ -1,0 +1,30 @@
+{
+  "name": "Twimmo",
+  "country": "France",
+  "sector": "Property",
+  "status": "Investigating",
+  "access": "Unconfirmed",
+  "impact": "Property owner contact details, prospective buyer files and agency records may have been exposed. The total and the number of individuals remain unverified.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "Cyberattaque.org reported evidence consistent with an alleged exposure at the property software provider. It found no public confirmation from Twimmo. The origin remains unclear.",
+  "priority": "Independently confirm changes to payment instructions during property transactions.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "A claimant alleged access to property records."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reporting described partial corroboration without confirmation from the provider."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 28 Dec 2026",
+      "url": "https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Axis Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The bank reported no interruption to operations or customer services. It has not established publicly whether customer data was accessed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The lender disclosed a cybersecurity incident to stock exchanges. The cause and scope remain under assessment.",
+  "priority": "Track customer data access separately from service availability.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Axis Bank disclosed the incident and said operations continued."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mint · 28 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html"
+    },
+    {
+      "label": "Fortune India · 28 Dec 2026",
+      "url": "https://www.fortuneindia.com/personal-finance/banking/axis-bank-saraswat-bank-report-cyber-incidents-as-indias-banking-sector-faces-fresh-security-test/178091"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-27"
+}

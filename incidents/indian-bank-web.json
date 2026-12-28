@@ -1,0 +1,30 @@
+{
+  "name": "Indian Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Restored",
+  "access": "Automated traffic",
+  "impact": "Web banking was disrupted for several days. The mobile app remained available. Data theft has not been established.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The bank reported unusual volumes of malicious requests and temporarily suspended internet banking.",
+  "priority": "Keep mobile and web service outage communications independent.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Indian Bank confirmed the return of internet banking after a multi-day disruption."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Hindu BusinessLine · 23 Dec 2026",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-restores-internet-banking/article71848243.ece"
+    },
+    {
+      "label": "Outlook Money · 27 Dec 2026",
+      "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z"
+}

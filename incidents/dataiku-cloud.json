@@ -1,0 +1,39 @@
+{
+  "name": "Dataiku Cloud",
+  "country": "France",
+  "sector": "Cloud analytics",
+  "status": "Investigating",
+  "access": "Cloud sessions",
+  "impact": "Attackers accessed data in several customer environments. V Point Marketing identified nearly 70,000 potentially affected loyalty records, which can include repeat entries.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Reporting on V Point Marketing’s notice points to misuse of authenticated sessions. The reported issue concerns Dataiku Cloud. The total number of affected organisations remains unknown.",
+  "priority": "Review access across affected workspaces after invalidating sessions.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "Dataiku detected the intrusion, invalidated sessions and applied a fix."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Customer notifications began."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Dataiku disclosed the cloud incident."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "V Point Marketing described possible exposure of member characteristics and loyalty activity."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 28 Dec 2026",
+      "url": "https://www.cyberattaque.org/dataiku-lia-francaise-confrontee-a-une-nouvelle-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-19"
+}

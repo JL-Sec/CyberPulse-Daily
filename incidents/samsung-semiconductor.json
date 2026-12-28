@@ -1,0 +1,30 @@
+{
+  "name": "Samsung Electronics",
+  "country": "South Korea",
+  "sector": "Semiconductors",
+  "status": "Investigating",
+  "access": "Supplier certificate",
+  "impact": "A downloaded file reportedly contained more than 1,600 employee phone numbers and some names. Reports did not establish theft of semiconductor designs.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A South Korean lawmaker described a vendor certificate being used to reach a Microsoft cloud system. Samsung reportedly replaced the certificate and restricted external access.",
+  "priority": "Restrict supplier certificates to specific services and monitor their use outside expected work periods.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "event": "Investigators reportedly traced access to a period beginning on 6 December and ending on 8 December."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "NewsBytes reported exposure of employee contacts and an investigation by the privacy regulator."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NewsBytes · 28 Dec 2026",
+      "url": "https://www.newsbytesapp.com/news/science/hackers-steal-employee-data-in-samsung-s-semiconductor-division-breach/story"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z"
+}

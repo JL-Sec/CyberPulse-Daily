@@ -5,11 +5,11 @@
   "status": "Notifying",
   "access": "Website server",
   "actor": "Unknown",
-  "confidence": "Reported",
-  "impact": "Personal data including bank account numbers, national identifiers and academic or employment information was exposed. The total affected remains unclear.",
+  "confidence": "Confirmed",
+  "impact": "Fields vary by person and include national identifiers, contact details, academic and employment information. The university specified that bank account numbers were a staff field. The total affected is unclear.",
   "how": "An outsider accessed the main website and Yonsei Portal on 24 December. An earlier suspected ransomware link remains unconfirmed.",
-  "priority": "Maintain independent access to time-sensitive assessment services.",
-  "reviewed": "2026-12-27",
+  "priority": "Verify payroll changes independently and tailor warnings to each person’s exposed fields.",
+  "reviewed": "2026-12-28",
   "timeline": [
     {
       "date": "2026-12-24",
@@ -22,9 +22,17 @@
     {
       "date": "2026-12-27",
       "event": "A university notice reported by Asia Business Daily confirmed that personal information was obtained on 24 December, including bank and national identification numbers."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Yonsei scheduled individual access to a breakdown of exposed fields from 09:00 local time. Its original notice was dated 24 December and clarified that exposed account numbers applied to staff."
     }
   ],
   "sources": [
+    {
+      "label": "Yonsei University · 24 Dec 2026",
+      "url": "https://mirae.yonsei.ac.kr/bbs/wj/104/945089/artclView.do"
+    },
     {
       "label": "Asia Business Daily · 27 Dec 2026",
       "url": "https://www.asiae.co.kr/en/article/2026122712583664036"
@@ -39,5 +47,6 @@
     }
   ],
   "added_at": "2026-12-26T07:10:46Z",
-  "updated_at": "2026-12-27T07:08:54Z"
+  "updated_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-24"
 }

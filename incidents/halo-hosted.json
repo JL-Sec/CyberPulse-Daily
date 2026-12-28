@@ -1,0 +1,35 @@
+{
+  "name": "Halo Service Solutions",
+  "country": "UK",
+  "sector": "IT services",
+  "status": "Investigating",
+  "access": "HaloPSA vulnerability",
+  "impact": "Hosted instances were temporarily unavailable. Halo reported no evidence of a breach in its firewall logs.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "A ticketing vulnerability raised the risk of unauthorised code execution. Halo disconnected its hosted service as a precaution. The outage does not establish exploitation.",
+  "priority": "Maintain an independent support channel for customers during ticketing outages.",
+  "reviewed": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Halo reported a security issue and took its hosted instances offline."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "At 06:25 GMT Halo reported all hosted instances patched and online. Log monitoring continued."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Halo Service Solutions incident log · 28 Dec 2026",
+      "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+    },
+    {
+      "label": "The Hacker News · 28 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    }
+  ],
+  "added_at": "2026-12-28T07:03:49Z",
+  "disclosed_on": "2026-12-27"
+}
