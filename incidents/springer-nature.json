@@ -1,0 +1,39 @@
+{
+  "name": "Springer Nature",
+  "country": "Germany",
+  "sector": "Publishing",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Access to scientific journals was disrupted. The publisher reported no impact on the scientific record. The extent of any data access is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Springer Nature disconnected several systems while investigating a cyberattack. It did not disclose the initial access route.",
+  "priority": "Maintain independent access to archived publications and editorial records.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The publisher detected the incident and disconnected systems."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "It publicly acknowledged the attack."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reporting documented continuing disruption to journal access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 28 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "label": "The Record · 28 Dec 2026",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bandhan Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The bank reported uninterrupted banking and payments. It did not establish the extent of any data access in its initial assessment.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Bandhan disclosed a cybersecurity incident and said a detailed assessment was underway. The initial route is unknown.",
+  "priority": "Review access to customer records independently of payment availability.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Bandhan detected a security incident."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting described its regulatory filing and preliminary findings."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Hindu BusinessLine · 29 Dec 2026",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/bandhan-bank-detects-cybersecurity-incident-says-banking-operations-remain-unaffected/article71867616.ece"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

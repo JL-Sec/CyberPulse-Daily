@@ -1,0 +1,34 @@
+{
+  "name": "Lantern",
+  "country": "US",
+  "sector": "VPN",
+  "status": "Investigating",
+  "access": "Signing infrastructure",
+  "impact": "Reporting identified exposure of Android and Linux signing keys. There is no confirmed distribution of fraudulent updates.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A development record documents a replacement Google Play upload key. A separate direct Android distribution channel still used a key reported exposed. The original entry route is unclear.",
+  "priority": "Track signing credentials by distribution channel and independently verify release provenance.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "Developers documented the Google Play upload key change."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "The Hacker News reported that a direct Android test release still used an exposed key."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lantern development record · 23 Dec 2026",
+      "url": "https://github.com/getlantern/lantern/pull/9435"
+    },
+    {
+      "label": "The Hacker News · 29 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

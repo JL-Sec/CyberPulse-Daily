@@ -1,0 +1,27 @@
+{
+  "name": "Booster",
+  "country": "New Zealand",
+  "sector": "Finance",
+  "status": "Investigating",
+  "access": "Historical customer records",
+  "impact": "Historical customer information was accessed. Booster excluded individual accounts, login credentials and KiwiSaver funds.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The provider confirmed unauthorised access to historical information. The entry route and number of people involved remain unclear.",
+  "priority": "Review retention and access rules for archived customer files.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Booster disclosed unauthorised access to historical records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RNZ via Otago Daily Times · 29 Dec 2026",
+      "url": "https://www.odt.co.nz/business/tracking-the-hacks-the-latest-look-at-nzs-cyber-breaches-l05iov4s"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}

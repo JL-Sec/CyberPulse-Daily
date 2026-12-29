@@ -4,12 +4,12 @@
   "sector": "Healthcare",
   "status": "Recovering",
   "access": "Senior Care EHR",
-  "impact": "The main records application is operational. Pharmacy, laboratory and radiology messages and inbound referrals may still need to be resent. Access to resident data by outsiders remains unconfirmed.",
+  "impact": "Core records and messaging returned. PointClickCare clarified that laboratory and radiology messages need no resend. It has not confirmed outside access to resident data.",
   "actor": "Unknown",
   "confidence": "Confirmed",
   "how": "PointClickCare took the platform offline after detecting suspicious activity. The cause remains undisclosed.",
-  "priority": "Reconcile missing or duplicate clinical messages with sending partners before relying on the restored record.",
-  "reviewed": "2026-12-28",
+  "priority": "Confirm receipt with pharmacies and referral partners before resending anything to avoid duplicate processing.",
+  "reviewed": "2026-12-29",
   "timeline": [
     {
       "date": "2026-12-25",
@@ -22,9 +22,17 @@
     {
       "date": "2026-12-27",
       "event": "PointClickCare reported messaging recovery and asked partners to resend messages and referrals dating back to 25 December. The main Senior Care application was listed as operational."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "PointClickCare narrowed its earlier advice. Laboratory and radiology messages no longer require resending. It still advised confirmation with pharmacies and referral partners."
     }
   ],
   "sources": [
+    {
+      "label": "PointClickCare status · 28 Dec 2026",
+      "url": "https://status.pointclickcare.com/"
+    },
     {
       "label": "PointClickCare service status · 27 Dec 2026",
       "url": "https://status.pointclickcare.com/"
@@ -40,5 +48,5 @@
   ],
   "added_at": "2026-12-27T07:08:54Z",
   "disclosed_on": "2026-12-25",
-  "updated_at": "2026-12-28T07:03:49Z"
+  "updated_at": "2026-12-29T07:20:28Z"
 }

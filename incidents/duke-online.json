@@ -1,0 +1,31 @@
+{
+  "name": "Duke University",
+  "country": "US",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "University websites",
+  "impact": "The incident restricted access to Duke Stores and Fuqua School of Business resources. No data loss was established in the notice.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "Duke restricted web access following a security incident. The notice did not establish a connection with other campus incidents.",
+  "priority": "Maintain independent communications for students who cannot reach campus services.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "Duke reported restricted access to online resources."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Duke University · 20 Dec 2026",
+      "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident"
+    },
+    {
+      "label": "The Record · 28 Dec 2026",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-20"
+}

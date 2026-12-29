@@ -1,0 +1,34 @@
+{
+  "name": "AdalFlow",
+  "country": "Unknown",
+  "sector": "Software supply chain",
+  "status": "Investigating",
+  "access": "Package publishing",
+  "impact": "Nine releases of the Python package contained credential-stealing code. The number of affected developers is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "StepSecurity identified malicious code in versions 1.1.5 through 1.1.13 on PyPI. The original publishing compromise remains unclear.",
+  "priority": "Identify build environments that ran the affected versions and replace potentially exposed credentials.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "StepSecurity detected a compromised release and alerted maintainers."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Further reporting described the impact across nine releases."
+    }
+  ],
+  "sources": [
+    {
+      "label": "StepSecurity · 24 Dec 2026",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+    },
+    {
+      "label": "The Hacker News · 28 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

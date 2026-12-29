@@ -1,0 +1,30 @@
+{
+  "name": "Phoenix Contact",
+  "country": "Germany",
+  "sector": "Manufacturing",
+  "status": "Investigating",
+  "access": "IT infrastructure",
+  "impact": "The company confirmed theft of data and disruption to operations. It had found no indication of critical business data theft. The personal data impact is unknown.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "Phoenix Contact disconnected systems as a precaution. Investigators saw signs of preparations for ransomware, without confirming encryption.",
+  "priority": "Maintain independent order and delivery records during IT recovery.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Phoenix Contact confirmed the theft and described a precautionary shutdown."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Phoenix Contact · 28 Dec 2026",
+      "url": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact"
+    },
+    {
+      "label": "Hacked.com · 28 Dec 2026",
+      "url": "https://hacked.com/news/phoenix-contact-data-theft-it-shutdown/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

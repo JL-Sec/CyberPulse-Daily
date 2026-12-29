@@ -1,0 +1,38 @@
+{
+  "name": "State of Wyoming",
+  "country": "US",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Public web services",
+  "impact": "Officials confirmed exposure of resident and employee information. They excluded payroll and retirement data. The affected population remains unknown.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The state described successive attacks affecting servers and applications. It did not establish a ransom demand or a common perpetrator.",
+  "priority": "Review each intrusion window separately when identifying people to notify.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "event": "State technology teams isolated affected systems."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "A further attack targeted web applications."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Additional unauthorised activity prompted shutdowns."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Officials confirmed data exposure and a state of emergency."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SweetwaterNOW · 28 Dec 2026",
+      "url": "https://www.sweetwaternow.com/state-confirms-data-breach-public-and-employees-affected/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "University of Arizona",
+  "country": "US",
+  "sector": "Education",
+  "status": "Recovering",
+  "access": "Campus systems",
+  "impact": "Winter classes were delayed. Campus Wi-Fi and services requiring university sign-in were unavailable. Data theft remains unconfirmed.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The university restricted access to systems following a cyberattack. The precise entry route is unknown.",
+  "priority": "Keep teaching continuity and emergency notices accessible independently of campus authentication.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Campus services were disconnected."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "The university announced a delay to winter classes."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "It announced a temporary route for classes to resume on Tuesday."
+    }
+  ],
+  "sources": [
+    {
+      "label": "University of Arizona · 28 Dec 2026",
+      "url": "https://it.arizona.edu/incident"
+    },
+    {
+      "label": "The Record · 28 Dec 2026",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

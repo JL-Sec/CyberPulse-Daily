@@ -1,0 +1,30 @@
+{
+  "name": "Mr.Bricolage",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "Supplier database",
+  "impact": "Contact information, loyalty card numbers and purchase histories were exposed. The retailer excluded payment information and passwords.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A third party accessed customer account information in a provider’s database. The initial access method is unclear.",
+  "priority": "Treat order-specific refund messages as unverified until confirmed independently.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "An intruder accessed the supplier database."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting documented customer notices."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/mr-bricolage-les-habitudes-dachat-de-ses-clients-exposees-lors-dune-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

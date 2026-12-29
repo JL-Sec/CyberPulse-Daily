@@ -1,0 +1,34 @@
+{
+  "name": "Carnegie Mellon University",
+  "country": "US",
+  "sector": "Education",
+  "status": "Recovering",
+  "access": "Campus services",
+  "impact": "Remote access to some university services was restricted. The university reported no evidence of data extraction and said several cloud services continued normally.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The university described an AI-assisted attack and increased restrictions after detection. Earlier planned restrictions were separate.",
+  "priority": "Maintain alternate access to teaching resources while internal services are isolated.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "The university detected an attack and restricted remote access."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "It described the impact and progress of its assessment."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Carnegie Mellon University (PDF) · 21 Dec 2026",
+      "url": "https://www.cmu.edu/computing/verify/12.21.26_campus_update.pdf?_sp=bb302e07-044a-47ea-8c38-e50e4d763394.1798472830613"
+    },
+    {
+      "label": "The Record · 28 Dec 2026",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

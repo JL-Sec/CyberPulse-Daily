@@ -1,0 +1,31 @@
+{
+  "name": "Le Temps",
+  "country": "Switzerland",
+  "sector": "Media",
+  "status": "Notifying",
+  "access": "Reader website",
+  "impact": "Reader names and email addresses were compromised. The total affected is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The newspaper reported correcting a website flaw after detecting an intrusion. It did not specify the technical cause.",
+  "priority": "Make renewal and subscription verification available directly through the publisher.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "The incident affected the newspaper’s website."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Le Temps notified readers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 28 Dec 2026",
+      "url": "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}

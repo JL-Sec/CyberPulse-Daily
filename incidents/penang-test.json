@@ -1,0 +1,26 @@
+{
+  "name": "Penang state administration",
+  "country": "Malaysia",
+  "sector": "Government",
+  "status": "Contained",
+  "access": "Test environment",
+  "impact": "Officials reported a breach of a testing server and said the live administration system was not involved. The number of records affected remains unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The state isolated the test environment and required password resets. The entry route remains under investigation.",
+  "priority": "Use synthetic data in testing and keep test credentials separate from production.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "State officials described the affected server and preservation of evidence for forensic review."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bernama · 28 Dec 2026",
+      "url": "https://www.bernama.com/en/general/news.php?id=2652757"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

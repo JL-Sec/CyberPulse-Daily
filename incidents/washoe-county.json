@@ -1,0 +1,34 @@
+{
+  "name": "Washoe County",
+  "country": "US",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The county reported no interruption to public services. It was investigating whether information had been compromised.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The county detected unauthorised activity and said it contained it within two hours. The method and attribution remain uncertain.",
+  "priority": "Review data access during the incident separately from operational uptime.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The county detected and contained unauthorised activity."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "It described the continuing investigation with law enforcement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Washoe County · 28 Dec 2026",
+      "url": "https://washoelife.washoecounty.gov/washoe-county/washoe-county-responds-to-cybersecurity-incident/"
+    },
+    {
+      "label": "News 4 · 28 Dec 2026",
+      "url": "https://mynews4.com/news/local/washoe-county-reports-christmas-eve-cyber-incident-fbi-joins-investigation"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-29",
+  "archive_title": "Citrix, HaloPSA & Blackboard",
+  "overview": "Citrix confirmed that an attacker copied customer data from its Endpoint Management cloud on Christmas Eve. The company is treating stored credentials and keys for affected customers as exposed. Halo confirmed attacks on self-hosted support servers, while Blackboard restored most learning platforms after a sign-in breach. Researchers also found that an intrusion at Ansible Galaxy targeted developers’ GitHub tokens.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "topic": "Enterprise identity",
+      "title": "Citrix confirms theft of customer data from its device management cloud",
+      "short_title": "Citrix says stolen cloud data may include credentials",
+      "paragraphs": [
+        "An attacker exploited a known flaw in a third-party component on Christmas Eve and reached customer databases and backups. Citrix said on Monday that it had rebuilt the affected environment. It considers every credential, key and certificate stored for affected customers exposed, even where encrypted. Those secrets can grant access beyond the device management service. Citrix excluded self-hosted XenMobile deployments from this incident."
+      ],
+      "sources": [
+        {
+          "label": "Citrix security notice · 28 Dec 2026",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        },
+        {
+          "label": "The Hacker News · 29 Dec 2026",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        }
+      ],
+      "incident": "citrix-endpoint-cloud"
+    },
+    {
+      "tag": "Active exploitation",
+      "topic": "IT service management",
+      "title": "Halo confirms attacks against self-hosted HaloPSA servers",
+      "short_title": "Halo confirms exploitation on self-hosted servers",
+      "paragraphs": [
+        "After restoring its hosted platform, Halo confirmed on Monday afternoon that attackers had exploited some unpatched, self-hosted HaloPSA installations. The flaw can allow remote code execution without a login on servers used to manage client support. Halo said it had found no evidence of compromise in its own hosted service."
+      ],
+      "sources": [
+        {
+          "label": "Halo Service Solutions incident log · 28 Dec 2026",
+          "url": "https://status.haloservicesolutions.com/pages/63ef45da7ee94905308a1a4a"
+        },
+        {
+          "label": "BleepingComputer · 28 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        }
+      ],
+      "incident": "halo-hosted"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Education",
+      "title": "Blackboard restores most learning platforms after sign-in breach",
+      "short_title": "Blackboard links global outage to sign-in breach",
+      "paragraphs": [
+        "Blackboard traced unauthorised access to a single sign-on configuration issue. It disconnected the learning platform on Boxing Day and said on Monday that service had returned except for a small group of affected customers. Blackboard notified those institutions directly but did not specify which data was compromised."
+      ],
+      "sources": [
+        {
+          "label": "Blackboard service status · 28 Dec 2026",
+          "url": "https://status.blackboard.com/"
+        },
+        {
+          "label": "BleepingComputer · 28 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        },
+        {
+          "label": "SecurityWeek · 28 Dec 2026",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ],
+      "incident": "blackboard-lms"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Software supply chain",
+      "title": "Ansible Galaxy intrusion targeted GitHub authorisation tokens",
+      "short_title": "Ansible Galaxy attack targeted GitHub tokens",
+      "paragraphs": [
+        "Ansible’s community registry went offline on Boxing Day. On Monday, StepSecurity reported that uploads dating to 7 December targeted infrastructure credentials and users’ GitHub authorisation tokens. The incident put access to connected developer accounts at risk. The research did not establish that published collections had been altered."
+      ],
+      "sources": [
+        {
+          "label": "Ansible Community update · 28 Dec 2026",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "label": "StepSecurity · 28 Dec 2026",
+          "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+        },
+        {
+          "label": "The Hacker News · 29 Dec 2026",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+        }
+      ],
+      "incident": "ansible-galaxy"
+    },
+    {
+      "tag": "Active exploitation",
+      "topic": "Print infrastructure",
+      "title": "PaperCut confirms flaws can combine to give attackers remote control",
+      "short_title": "PaperCut reports attacks on internet-facing servers",
+      "paragraphs": [
+        "PaperCut released updates on Monday after reports of targeted attacks on internet-facing NG and MF print servers. The company confirmed that combining several flaws could allow remote code execution on the application server. It did not identify affected customers in the bulletin."
+      ],
+      "sources": [
+        {
+          "label": "PaperCut security bulletin · 28 Dec 2026",
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
+          "label": "SecurityWeek · 28 Dec 2026",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        }
+      ]
+    }
+  ],
+  "note": "Coverage to 07:03 GMT on 29 December. CISA’s direct feeds were unavailable. Its official GitHub catalogue was current to 28 December. The latest available UK NCSC feed item was dated 16 December. The Grocer and some regional publications were inaccessible."
+}

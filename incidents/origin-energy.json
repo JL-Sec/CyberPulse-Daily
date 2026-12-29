@@ -1,0 +1,26 @@
+{
+  "name": "Origin Energy",
+  "country": "Australia",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Customer portal",
+  "impact": "Names, addresses and telephone numbers may have been accessed. The number affected is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Security testing uncovered unauthorised access through the portal. Origin distinguished this from a separate billing supplier incident.",
+  "priority": "Assess portal access logs separately from supplier records.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Reporting described the company’s market disclosure and continuing assessment."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kalkine Media · 29 Dec 2026",
+      "url": "https://kalkinemedia.com/au/stocks/energy/origin-energy-asxorg-investigates-cyber-incident-on-customer-portal"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

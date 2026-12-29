@@ -1,0 +1,34 @@
+{
+  "name": "Golf New Zealand",
+  "country": "New Zealand",
+  "sector": "Sport",
+  "status": "Investigating",
+  "access": "Club software provider",
+  "impact": "Membership identifiers, emails, names and golf-related information were stolen. Golf NZ excluded passwords, birth dates and financial details.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The attack affected an international handicap and club software supplier. The provider reported disabling access and Golf NZ said its systems remained operational.",
+  "priority": "Independently verify membership renewal and payment requests.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "The provider suffered a breach."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Golf NZ became aware of the incident."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting described the data involved and work to identify affected members."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RNZ via Otago Daily Times · 29 Dec 2026",
+      "url": "https://www.odt.co.nz/business/tracking-the-hacks-the-latest-look-at-nzs-cyber-breaches-l05iov4s"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

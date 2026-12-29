@@ -1,0 +1,30 @@
+{
+  "name": "Kakao Cloud",
+  "country": "South Korea",
+  "sector": "Cloud",
+  "status": "Investigating",
+  "access": "Administrative account",
+  "impact": "Email addresses, usernames and password information were affected. Kakao reported signs of exposure of credentials used to control cloud resources.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Kakao Enterprise detected abnormal access and suspected an administrator account had been taken. It confirmed internal access and reset passwords.",
+  "priority": "Check machine credentials separately from user passwords.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Kakao detected suspicious activity."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Kakao Enterprise reported internal access and possible cloud key exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Digital Today · 28 Dec 2026",
+      "url": "https://www.digitaltoday.co.kr/en/view/144650/kakao-cloud-also-breached-signs-of-leak-of-personal-and-authentication-information"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

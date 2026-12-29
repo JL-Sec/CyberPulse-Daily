@@ -1,0 +1,30 @@
+{
+  "name": "Vision Intérim",
+  "country": "France",
+  "sector": "Recruitment",
+  "status": "Investigating",
+  "access": "Unconfirmed",
+  "impact": "Identity and employment documents may have been exposed. A claim concerning 376,000 documents does not establish a count of affected workers.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "A publisher found evidence consistent with applicant data but could not establish the full scope or source. Company confirmation is pending.",
+  "priority": "Provide an independent channel for temporary workers to verify payroll and identity requests.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "A claimant alleged theft of employment records."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "A publisher reported partial evidence while the overall claim remained unverified."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/vision-interim-un-hacker-revendique-le-vol-de-376-000-documents-dinterimaires/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

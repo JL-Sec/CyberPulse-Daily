@@ -1,0 +1,43 @@
+{
+  "name": "Ansible Galaxy",
+  "country": "US",
+  "sector": "Software registry",
+  "status": "Investigating",
+  "access": "Registry processing",
+  "impact": "The community registry went offline. Researchers found evidence of attempts to obtain GitHub tokens and infrastructure credentials. The number of tokens obtained is unclear.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "StepSecurity traced suspicious uploads to the registry’s import process. The analysis did not establish tampering with published collections.",
+  "priority": "Review connected developer accounts for unexpected authorisations and verify the integrity of downloaded dependencies.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "event": "Researchers later traced suspicious uploads to this date."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Community Galaxy went offline."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The community confirmed containment measures including session invalidation. StepSecurity reported the targeting of GitHub tokens."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ansible Community update · 28 Dec 2026",
+      "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+    },
+    {
+      "label": "StepSecurity · 28 Dec 2026",
+      "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+    },
+    {
+      "label": "The Hacker News · 29 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-26"
+}

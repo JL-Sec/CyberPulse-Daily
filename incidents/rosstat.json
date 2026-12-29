@@ -1,0 +1,30 @@
+{
+  "name": "Rosstat",
+  "country": "Russia",
+  "sector": "Government",
+  "status": "Recovering",
+  "access": "Statistics systems",
+  "impact": "The agency again delayed industrial production, retail, unemployment and wage figures. The reporting did not establish data theft.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Rosstat attributed the delays to destructive attacks in late October and early November. The specific method remains unclear.",
+  "priority": "Keep separate validated copies of economic datasets and release schedules.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-10-29",
+      "event": "The reported attacks began and continued until 1 November."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The agency removed the planned 30 December publication date without a replacement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters via CNA · 28 Dec 2026",
+      "url": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

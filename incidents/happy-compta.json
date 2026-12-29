@@ -1,0 +1,26 @@
+{
+  "name": "Happy-Compta",
+  "country": "France",
+  "sector": "Accounting",
+  "status": "Investigating",
+  "access": "Unconfirmed",
+  "impact": "Possible exposure includes contact details and administrative information for staff represented by works councils. The total remains uncertain.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "A publisher described a sample consistent with beneficiary records. It did not establish the route or verify the full claimed volume.",
+  "priority": "Confirm benefit changes through the relevant works council.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Reporting documented an alleged leak and partial evidence involving beneficiary information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/happy-compta-une-fuite-de-donnees-menace-les-salaries-de-plusieurs-comites-dentreprise/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

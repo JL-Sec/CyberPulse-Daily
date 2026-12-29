@@ -1,0 +1,38 @@
+{
+  "name": "University Hospitals",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Research servers",
+  "impact": "The Cleveland provider notified people whose information was held in research, survey and project systems. The scope claimed by an extortion group remains unverified.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The provider detected unusual server activity and disconnected systems. Rhysida claimed responsibility. University Hospitals declined to comment on the claim.",
+  "priority": "Include research participants in the assessment of data held outside core clinical systems.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-10-22",
+      "event": "The provider identified unusual server activity."
+    },
+    {
+      "date": "2026-12-21",
+      "event": "University Hospitals began mailing notices."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reporting documented a claim that stolen information was being offered for sale."
+    }
+  ],
+  "sources": [
+    {
+      "label": "University Hospitals · 21 Dec 2026",
+      "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information"
+    },
+    {
+      "label": "Ideastream Public Media · 28 Dec 2026",
+      "url": "https://www.ideastream.org/health/2026-12-28/ransomware-group-claims-its-selling-university-hospitals-data-from-cybersecurity-incident"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

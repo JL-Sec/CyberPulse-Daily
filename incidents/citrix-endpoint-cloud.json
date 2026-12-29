@@ -1,0 +1,35 @@
+{
+  "name": "Citrix Endpoint Management",
+  "country": "US",
+  "sector": "Cloud",
+  "status": "Investigating",
+  "access": "Third-party component",
+  "impact": "An attacker copied customer data. Depending on configuration, it may include contact details, device locations and access credentials. The affected customer count is unknown.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "An attacker exploited a known vulnerability on one cloud server and reached service credentials, customer databases and backups. Citrix excluded on-premises deployments from this incident.",
+  "priority": "Identify and replace credentials trusted by other systems, including encrypted values stored in affected tenants.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "An attacker entered the production environment and copied customer data."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Citrix reported revoking access, rebuilding the environment and notifying affected customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Citrix security notice · 28 Dec 2026",
+      "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+    },
+    {
+      "label": "The Hacker News · 29 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}

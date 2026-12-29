@@ -1,0 +1,26 @@
+{
+  "name": "City of Shawnee",
+  "country": "US",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Ransomware",
+  "impact": "Water, wastewater and emergency services remained operational. The extent of any data theft was not established.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The Oklahoma city reported ransomware and sought specialist help. The initial access route is unknown.",
+  "priority": "Maintain independent communications and operating procedures for essential services.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "The city confirmed a ransomware investigation and work to restore affected systems."
+    }
+  ],
+  "sources": [
+    {
+      "label": "KOKH · 28 Dec 2026",
+      "url": "https://okcfox.com/news/local/city-of-shawnee-investigating-ransomware-attack"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

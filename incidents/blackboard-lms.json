@@ -1,0 +1,43 @@
+{
+  "name": "Blackboard",
+  "country": "US",
+  "sector": "Education",
+  "status": "Recovering",
+  "access": "Single sign-on",
+  "impact": "Unauthorised access compromised data at a limited number of institutions. The wider service outage disrupted teaching. The types of data affected remain unclear.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "Blackboard identified a single sign-on configuration issue. It disconnected the service to contain access and replaced compromised credentials.",
+  "priority": "Review trust settings between campus identity providers and hosted learning systems.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Blackboard took the platform offline."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Restoration began in stages."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Blackboard reported service restored except for the small group of affected customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Blackboard service status · 28 Dec 2026",
+      "url": "https://status.blackboard.com/"
+    },
+    {
+      "label": "BleepingComputer · 28 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+      "label": "SecurityWeek · 28 Dec 2026",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-26"
+}

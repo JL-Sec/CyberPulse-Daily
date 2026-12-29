@@ -1,0 +1,34 @@
+{
+  "name": "Bank of Valletta",
+  "country": "Malta",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Banking systems",
+  "impact": "The bank confirmed a loss of confidentiality affecting customer information. It reported no indication that PINs, passwords or transaction details were accessed and no linked unauthorised transfers.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The bank suspended selected services during its investigation. The cause and customer count remain unclear.",
+  "priority": "Monitor attempts to impersonate bank staff during service interruptions.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "The bank suspended some services."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "It confirmed exposure of customer information in a market statement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Times of Malta · 28 Dec 2026",
+      "url": "https://timesofmalta.com/article/bov-announces-data-breach-suspending-services-cyberattack-fears.1139159"
+    },
+    {
+      "label": "Times of Malta service report · 28 Dec 2026",
+      "url": "https://timesofmalta.com/article/bov-suspends-banking-services-precaution-cyberattack-fears.1139129"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

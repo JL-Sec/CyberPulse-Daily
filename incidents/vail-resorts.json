@@ -1,0 +1,26 @@
+{
+  "name": "Vail Resorts",
+  "country": "US",
+  "sector": "Leisure",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The resort operator confirmed unauthorised access. Claims about payroll and customer information remain unverified.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Vail said the incident was part of a broader campaign. The company reported containment and contact with federal law enforcement.",
+  "priority": "Check payroll changes through a contact independent of email.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "WGME reported Vail’s response and the uncertainty surrounding data theft."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WGME · 28 Dec 2026",
+      "url": "https://wgme.com/news/i-team/vail-resorts-data-incident-puts-new-england-customers-and-employees-on-alert"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

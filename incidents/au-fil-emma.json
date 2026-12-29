@@ -1,0 +1,26 @@
+{
+  "name": "Au Fil d’Emma",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unconfirmed",
+  "impact": "Contact and marketing information may have been exposed. The claimed volume of 66,000 records is unverified.",
+  "actor": "Unknown",
+  "confidence": "Alleged",
+  "how": "A publisher described a small sample consistent with customer data. The original access method and scale are unknown.",
+  "priority": "Verify customer notices independently of personal details in marketing messages.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Reporting described an alleged exposure of customer records and limited corroboration."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/au-fil-demma-une-base-de-66-000-donnees-clients-diffusee-sur-le-darkweb/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Yale New Haven Health",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Impact assessed",
+  "access": "Remote access",
+  "impact": "The states said about 5.83 million patients’ records were compromised, including health information and Social Security numbers. A $7 million settlement requires security improvements.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "State investigators linked unauthorised VPN access to a temporary reduction in multifactor protection. Ransomware encrypted 20 servers.",
+  "priority": "Require independent approval and automatic expiry for changes that reduce authentication protection.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Connecticut, Massachusetts and New York announced a settlement over the October 2024 intrusion."
+    }
+  ],
+  "sources": [
+    {
+      "label": "New York Attorney General · 28 Dec 2026",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect"
+    },
+    {
+      "label": "Connecticut Attorney General · 28 Dec 2026",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/settlement-with-yale-new-haven-health-over-data-breach"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

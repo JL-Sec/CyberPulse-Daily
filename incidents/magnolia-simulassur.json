@@ -1,0 +1,38 @@
+{
+  "name": "Magnolia and Simulassur",
+  "country": "France",
+  "sector": "Insurance",
+  "status": "Notifying",
+  "access": "Signed documents",
+  "impact": "Mortgage insurance files were accessible, potentially including bank identifiers, borrowing details and application questionnaires.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The group detected unauthorised access to electronically signed documents. Notifications covered both the consumer and broker platforms. The extent of copying is uncertain.",
+  "priority": "Verify bank detail changes directly with the insurer.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The group detected unauthorised access."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reporting documented Magnolia’s customer notice."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting identified notices covering the Simulassur broker platform."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 28 Dec 2026",
+      "url": "https://www.cyberattaque.org/magnolia-fr-confirme-une-cyberattaque-des-dossiers-dassurance-de-prets-immobiliers-compromis/"
+    },
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/simulassur-des-dossiers-de-prets-immobiliers-compromis-lors-dune-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

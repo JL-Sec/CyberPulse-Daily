@@ -1,0 +1,31 @@
+{
+  "name": "Endowus",
+  "country": "Singapore",
+  "sector": "Finance",
+  "status": "Investigating",
+  "access": "Nightfall supplier access",
+  "impact": "Downloaded files included contact details, broker account numbers, investment amounts and funding information. Endowus reported no evidence of access to customer accounts or cash.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A third party used permissions held by security supplier Nightfall to download files from internal document storage. The customer app and website were separate.",
+  "priority": "Review file access granted to monitoring providers and verify any unusual investment instructions independently.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "An outsider downloaded files using supplier access."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Endowus contacted affected customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 29 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-29"
+}

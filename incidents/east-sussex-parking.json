@@ -1,0 +1,31 @@
+{
+  "name": "East Sussex County Council",
+  "country": "UK",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Email addressing",
+  "impact": "Dozens of people who answered a parking questionnaire could see other recipients’ email addresses.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The council put addresses in the visible recipient field on a message to respondents in Eastbourne and Roselands. It asked recipients to delete the message.",
+  "priority": "Use a mailing service that separates recipients automatically.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "Council correspondence apologised for the exposed addresses."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The Argus reported that the council had notified those affected and referred the incident for internal review."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Argus · 28 Dec 2026",
+      "url": "https://www.theargus.co.uk/news/26845895.east-sussex-county-council-admits-data-breach/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-22"
+}

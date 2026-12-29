@@ -2,26 +2,35 @@
   "name": "Gem",
   "country": "US",
   "sector": "Recruitment",
-  "status": "Investigating",
+  "status": "Restored",
   "access": "Recruitment platform",
-  "impact": "The service went offline and connections to applicant tracking systems and Slack were interrupted. Data theft remains unconfirmed.",
+  "impact": "The website and service are back online following an interruption to recruitment workflows. The recovery notice did not establish whether data was taken.",
   "actor": "Unknown",
   "confidence": "Confirmed",
   "how": "Gem identified a security incident, ended active sessions and revoked integration credentials. It did not disclose the access route.",
   "priority": "Review integration activity before reconnecting applicant systems.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-29",
   "timeline": [
     {
       "date": "2026-12-24",
       "event": "Gem reported an outage and confirmed that it had disconnected the platform as a precaution."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Gem reported that the website was back online and service was restored."
     }
   ],
   "sources": [
+    {
+      "label": "Gem service status · 28 Dec 2026",
+      "url": "https://status.gem.com/incidents/bz2bq1fytchs"
+    },
     {
       "label": "Gem status · 24 Dec 2026",
       "url": "https://status.gem.com/incidents/bz2bq1fytchs"
     }
   ],
   "added_at": "2026-12-27T07:08:54Z",
-  "disclosed_on": "2026-12-24"
+  "disclosed_on": "2026-12-24",
+  "updated_at": "2026-12-29T07:20:28Z"
 }

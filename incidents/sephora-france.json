@@ -1,0 +1,27 @@
+{
+  "name": "Sephora France",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Notifying",
+  "access": "External service provider",
+  "impact": "Customer details included birth dates, contact information and loyalty numbers. The number affected is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The retailer attributed the incident to a service provider. Reports suggesting a particular supplier remain unconfirmed.",
+  "priority": "Avoid using loyalty numbers or birth dates alone to verify account ownership.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Sephora began warning affected customers in France."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-27"
+}

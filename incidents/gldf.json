@@ -1,0 +1,31 @@
+{
+  "name": "Grande Loge de France",
+  "country": "France",
+  "sector": "Membership",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The organisation confirmed a cyberattack. The claimed theft of nearly 38,000 internal documents remains unverified.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "Reporting described material consistent with the organisation’s activities. Neither attribution nor the full scope is established.",
+  "priority": "Assess the sensitivity of membership and internal correspondence separately.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "A group claimed responsibility for an intrusion."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The organisation confirmed a cyberattack. A further claim concerned the volume of documents."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-contre-la-grande-loge-de-france-pres-de-38-000-documents-maconniques-en-fuite/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}

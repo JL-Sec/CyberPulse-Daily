@@ -1,0 +1,35 @@
+{
+  "name": "Plusnet Germany",
+  "country": "Germany",
+  "sector": "Telecoms",
+  "status": "Investigating",
+  "access": "Internal systems",
+  "impact": "Customer data was stolen. The provider disabled One Portal, affecting service management and ordering. The type and volume of data remain unclear.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "The German provider reported unauthorised access to parts of its infrastructure and said the external access had been blocked.",
+  "priority": "Verify requests for account or network changes through established contacts.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Customers received an incident warning."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Plusnet confirmed theft of customer data and described the service restrictions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Plusnet Germany · 28 Dec 2026",
+      "url": "https://www.plusnet.de/blog/2026/12/aktueller-sicherheitsvorfall"
+    },
+    {
+      "label": "Hacked.com · 28 Dec 2026",
+      "url": "https://hacked.com/news/plusnet-germany-customer-data-theft-one-portal/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-27"
+}

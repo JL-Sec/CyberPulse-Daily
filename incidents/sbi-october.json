@@ -1,0 +1,35 @@
+{
+  "name": "State Bank of India",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Notifying",
+  "access": "Data exposure",
+  "impact": "India’s finance ministry reported 4,280 affected customers. The bank reported no material business disruption. The total number of records circulating is not a verified customer count.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "CERT-In alerted SBI after records surfaced in October. The route by which the data left its original system remains unclear.",
+  "priority": "Base notifications on verified customer identities and monitor impersonation involving loan information.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-10-21",
+      "event": "Reporting identified exposed customer records."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "A parliamentary response put the affected customer count at 4,280 and confirmed direct notifications."
+    }
+  ],
+  "sources": [
+    {
+      "label": "PTI via Mathrubhumi · 28 Dec 2026",
+      "url": "https://english.mathrubhumi.com/technology/sbi-data-exposure-dark-web-affected-customers-pti72jvn9n9"
+    },
+    {
+      "label": "Kashmir Life · 29 Dec 2026",
+      "url": "https://kashmirlife.net/sbi-data-breach-affected-4280-customers-centre-tells-lok-sabha-467660/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-10-21"
+}

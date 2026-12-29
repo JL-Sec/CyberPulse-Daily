@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Historical and imported clinical documents are available again. Some connections to external health systems remain affected. The update did not resolve the earlier patient portal warning.",
+  "impact": "Patient Kiosk and historical clinical documents are available again. AdvancedMD previously reported disruption to some external interfaces. This update did not establish full recovery.",
   "how": "AdvancedMD detected unauthorised activity and took the platform offline. Its investigation continues. The company currently believes patient and customer personal information was unaffected.",
   "priority": "Ensure temporary prescribing arrangements can be reconciled with patient records when access returns.",
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "timeline": [
     {
       "date": "2026-12-17",
@@ -34,9 +34,17 @@
     {
       "date": "2026-12-27",
       "event": "AdvancedMD restored historical and imported clinical documents and normal reporting performance for Change Healthcare transactions. Some external interfaces remained affected."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "AdvancedMD confirmed that Patient Kiosk was operational again."
     }
   ],
   "sources": [
+    {
+      "label": "AdvancedMD service status · 28 Dec 2026",
+      "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+    },
     {
       "label": "AdvancedMD service status · 27 Dec 2026",
       "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
@@ -64,5 +72,5 @@
   ],
   "added_at": "2026-12-20T07:11:06Z",
   "disclosed_on": "2026-12-17",
-  "updated_at": "2026-12-28T07:03:49Z"
+  "updated_at": "2026-12-29T07:20:28Z"
 }

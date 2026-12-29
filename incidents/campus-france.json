@@ -1,0 +1,35 @@
+{
+  "name": "Campus France",
+  "country": "France",
+  "sector": "Education",
+  "status": "Notifying",
+  "access": "France Alumni provider",
+  "impact": "Profile data was stolen. Depending on the member, this may include birth dates, professional details, photos or password hashes. The size of the alumni network is not an affected count.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "An intruder accessed member records through a technology supplier. The supplier’s identity remains unconfirmed.",
+  "priority": "Check alumni communications for impersonation using education and employment histories.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "The reported intrusion window began and continued through 20 December."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Campus France took the platform offline."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "It confirmed theft of alumni information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 29 Dec 2026",
+      "url": "https://www.cyberattaque.org/campus-france-alumni-cyberattaque/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Chaos Computer Club",
+  "country": "Germany",
+  "sector": "Events",
+  "status": "Contained",
+  "access": "Event communications",
+  "impact": "False warnings about the Hamburg congress reached 5,144 email addresses. The organisers disavowed the messages.",
+  "actor": "Unknown",
+  "confidence": "Confirmed",
+  "how": "An outsider abused an event coordination service to distribute false alerts. Organisers blocked access in under 20 minutes.",
+  "priority": "Maintain a separate verified channel for urgent safety announcements.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "An attacker sent false warnings before organisers cut off access after 18 minutes."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Organisers updated their account of the incident and response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Chaos Computer Club · 26 Dec 2026",
+      "url": "https://www.ccc.de/en/disclosure/2026-12-25-request-tracker-incident"
+    },
+    {
+      "label": "The Record · 28 Dec 2026",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

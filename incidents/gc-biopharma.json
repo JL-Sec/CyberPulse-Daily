@@ -1,0 +1,26 @@
+{
+  "name": "GC Biopharma",
+  "country": "South Korea",
+  "sector": "Pharmaceuticals",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The company confirmed a leak of internal documents. It reported no evidence that personal data or core technical information was exposed.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The company described an external attack. INC Ransom claimed responsibility and a much larger theft, neither independently confirmed.",
+  "priority": "Inventory affected documents before estimating impacts on employees or research.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "GC Biopharma confirmed the leak and said it was assessing the scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ChosunBiz · 28 Dec 2026",
+      "url": "https://biz.chosun.com/en/en-science/2026/12/28/PVSSE2EWKBHFVNH4OMQBQPTJ7I/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

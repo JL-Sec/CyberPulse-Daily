@@ -1,0 +1,26 @@
+{
+  "name": "IHH Healthcare Singapore",
+  "country": "Singapore",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Hospital websites",
+  "impact": "Some contact and feedback submissions were accessed. Restrictions disrupted online appointment bookings and enquiries at hospitals including Gleneagles and Mount Elizabeth. Clinical care continued.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "A digital security review identified unauthorised website access. The group temporarily restricted affected features. The full scope is unknown.",
+  "priority": "Separate patient communications from public website functions and maintain telephone booking routes.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "IHH confirmed unauthorised access and said it had notified authorities and potentially affected people."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times · 29 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/health/gleneagles-mount-elizabeth-and-parkway-east-hospital-sites-down-after-cyber-breach-discovered"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

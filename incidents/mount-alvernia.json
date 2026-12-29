@@ -3,25 +3,34 @@
   "country": "Singapore",
   "sector": "Healthcare",
   "status": "Investigating",
-  "access": "Unknown",
-  "impact": "The hospital confirmed an IT security incident. Effects on patient data and clinical services remain unclear.",
+  "access": "Online services portal",
+  "impact": "Names, phone numbers, encrypted national identifiers and birth dates may have been accessed. The hospital found no evidence of access to clinical or financial records. Care continued.",
   "actor": "Unknown",
   "confidence": "Reported",
-  "how": "No entry route was disclosed. There is insufficient evidence to link the incident to other healthcare breaches.",
-  "priority": "Maintain independent clinical communications during the investigation.",
-  "reviewed": "2026-12-27",
+  "how": "Independent investigators identified unauthorised access to the portal. The entry method remains unclear.",
+  "priority": "Verify calls that use birth dates or identity details to request payments.",
+  "reviewed": "2026-12-29",
   "timeline": [
     {
       "date": "2026-12-26",
       "event": "Mount Alvernia said it was investigating and responding to the incident."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The hospital reported possible access to about 12,300 patient records through an online services portal."
     }
   ],
   "sources": [
+    {
+      "label": "CNA · 28 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411"
+    },
     {
       "label": "CNA · 26 Dec 2026",
       "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
     }
   ],
   "added_at": "2026-12-27T07:08:54Z",
-  "disclosed_on": "2026-12-26"
+  "disclosed_on": "2026-12-26",
+  "updated_at": "2026-12-29T07:20:28Z"
 }

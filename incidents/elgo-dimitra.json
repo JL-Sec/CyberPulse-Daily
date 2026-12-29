@@ -1,0 +1,30 @@
+{
+  "name": "ELGO-DIMITRA",
+  "country": "Greece",
+  "sector": "Agriculture",
+  "status": "Investigating",
+  "access": "IT infrastructure",
+  "impact": "The agricultural organisation suspended applications supporting the milk, meat and egg sectors. The scope of data access is unclear.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The organisation disconnected selected applications while investigating the attack with national authorities. The entry method was not disclosed.",
+  "priority": "Protect submission histories and provide alternative reporting channels during outages.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The organisation detected the attack."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reporting detailed the suspension of applications pending checks."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Euro2day · 28 Dec 2026",
+      "url": "https://www.euro2day.gr/en/article/2386703/elgodimitra-reports-cyberattack"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z"
+}

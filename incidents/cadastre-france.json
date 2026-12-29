@@ -1,0 +1,31 @@
+{
+  "name": "French land registry",
+  "country": "France",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Cadastral portal",
+  "impact": "Stolen information may include property owner, parcel and account details. The authorities had not established a final affected count.",
+  "actor": "Unknown",
+  "confidence": "Reported",
+  "how": "The French tax administration detected data extraction from the cadastral portal. The initial access method remains unclear.",
+  "priority": "Monitor unusual bulk requests for ownership records and verify property correspondence independently.",
+  "reviewed": "2026-12-29",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The administration suspended access after detecting unauthorised activity overnight."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The ministry confirmed data theft."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 28 Dec 2026",
+      "url": "https://www.cyberattaque.org/le-cadastre-francais-de-nouveau-pirate-bercy-confirme-un-vol-de-donnees/"
+    }
+  ],
+  "added_at": "2026-12-29T07:20:28Z",
+  "disclosed_on": "2026-12-28"
+}
