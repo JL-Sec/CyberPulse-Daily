@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "RS disclosed the projected revenue impact and phased service recovery."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Business Matters · 30 Dec 2026",
+      "url": "https://bmmagazine.co.uk/news/rs-group-cyber-incident-100m-revenue/"
+    }
+  ],
+  "name": "RS Group",
+  "country": "UK",
+  "sector": "Industrial distribution",
+  "status": "Recovering",
+  "access": "Unknown",
+  "impact": "The company estimated up to £100 million of revenue at risk. Regional websites returned and distribution centres kept operating.",
+  "how": "The incident affected operations across Europe, the Middle East, Africa and Asia Pacific. The company reported containment but did not specify the entry route.",
+  "priority": "Reconcile orders taken through alternative channels as systems return.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-01"
+}

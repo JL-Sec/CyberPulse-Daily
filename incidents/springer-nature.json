@@ -2,14 +2,14 @@
   "name": "Springer Nature",
   "country": "Germany",
   "sector": "Publishing",
-  "status": "Investigating",
+  "status": "Recovering",
   "access": "Unknown",
-  "impact": "Access to scientific journals was disrupted. The publisher reported no impact on the scientific record. The extent of any data access is unclear.",
+  "impact": "Published research is accessible again on nature.com and Springer Nature Link. The publisher said further functions, including submissions, required separate updates.",
   "actor": "Unknown",
-  "confidence": "Reported",
+  "confidence": "Confirmed",
   "how": "Springer Nature disconnected several systems while investigating a cyberattack. It did not disclose the initial access route.",
   "priority": "Maintain independent access to archived publications and editorial records.",
-  "reviewed": "2026-12-29",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-24",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-28",
       "event": "Reporting documented continuing disruption to journal access."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Springer Nature restored reading and downloads across both platforms. Other functions were returning in stages."
     }
   ],
   "sources": [
@@ -32,8 +36,13 @@
     {
       "label": "The Record · 28 Dec 2026",
       "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    },
+    {
+      "label": "Springer Nature via EQS · 29 Dec 2026",
+      "url": "https://www.tradingview.com/news/eqs:b61b2c0bd094b:0-springer-nature-restores-research-content-access-following-cybersecurity-incident/"
     }
   ],
   "added_at": "2026-12-29T07:20:28Z",
-  "disclosed_on": "2026-12-25"
+  "disclosed_on": "2026-12-25",
+  "updated_at": "2027-01-01T07:08:13Z"
 }

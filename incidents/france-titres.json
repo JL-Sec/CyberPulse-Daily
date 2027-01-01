@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Reporting confirmed the suspension of driving licence applications following an intrusion."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/france-cyberattacks-website-offline"
+    },
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/"
+    }
+  ],
+  "name": "France Titres (ANTS)",
+  "country": "France",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Online licensing",
+  "impact": "Driving licence applications were suspended. A claimed volume of stolen records remains unverified.",
+  "how": "France confirmed an intrusion at the identity document agency. The separate tax portal shutdown was precautionary.",
+  "priority": "Keep alternative application routes available and verify pending changes to identity records.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

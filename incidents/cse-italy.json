@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The Record reported the scale of disruption across client banks."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+  ],
+  "name": "CSE",
+  "country": "Italy",
+  "sector": "Banking technology",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Around five million customers reportedly lost access to online banking services. CSE said no customer money or data was stolen.",
+  "how": "The consortium confirmed a Christmas cyberattack on shared banking infrastructure. No connection to other European bank outages has been verified.",
+  "priority": "Keep fallback payment channels independent of the shared service.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

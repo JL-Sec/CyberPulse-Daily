@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Police detected and stopped unusual requests."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Police reported unauthorised access to personal details."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 30 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+    }
+  ],
+  "name": "Singapore Police Force",
+  "country": "Singapore",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Online services",
+  "impact": "Personal data relating to more than 200 people was accessed through two police services.",
+  "how": "Police detected unusually high request volumes on the driving information and suspicious transaction reporting services. The underlying cause is unclear.",
+  "priority": "Review anomalous enquiries separately for each service.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Smiggle issued a customer notice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Smiggle · 31 Dec 2026",
+      "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update"
+    },
+    {
+      "label": "ABC News · 1 Jan 2027",
+      "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+    }
+  ],
+  "name": "Smiggle",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Customer names, email addresses and some phone numbers were exposed. The number of customers is unclear.",
+  "how": "The retailer reported third-party access to personal information. Similar notices from a sister brand do not establish a shared route.",
+  "priority": "Warn customers about order messages that request new payment information.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-01"
+}

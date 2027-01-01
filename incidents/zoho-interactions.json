@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Zoho disclosed the theft and said it was notifying customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Zoho, updated · 31 Dec 2026",
+      "url": "https://www.zoho.com/blog/general/security-notice.html"
+    },
+    {
+      "label": "BleepingComputer · 31 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    }
+  ],
+  "name": "Zoho",
+  "country": "US",
+  "sector": "Business software",
+  "status": "Investigating",
+  "access": "Employee accounts",
+  "impact": "An intruder copied customer interaction records. Zoho says application credentials and customer content were unaffected.",
+  "how": "Two US staff in customer-facing roles were tricked into disclosing credentials. The intruder used their accounts to copy contact and purchasing records.",
+  "priority": "Independently verify changes to invoice or renewal instructions.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-01"
+}

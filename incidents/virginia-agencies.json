@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "Attacks on social services systems occurred on 24–25 December."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Virginia declared an emergency and authorised additional response resources."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Governor of Virginia · 31 Dec 2026",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    },
+    {
+      "label": "BleepingComputer · 31 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    }
+  ],
+  "name": "Commonwealth of Virginia",
+  "country": "US",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Multiple incidents",
+  "impact": "Attacks affected multiple agencies, including social services and an external licensing provider. The combined impact on personal data is unclear.",
+  "how": "Virginia described separate incidents across agency and vendor systems. A common entry route has not been established.",
+  "priority": "Maintain an alternative route to essential benefits when online applications are interrupted.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The retailer published a customer warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News · 1 Jan 2027",
+      "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+    },
+    {
+      "label": "The Guardian · 1 Jan 2027",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+    }
+  ],
+  "name": "Peter Alexander",
+  "country": "Australia",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Customer contact details including names and email addresses were accessed. The full scope is uncertain.",
+  "how": "The retailer reported unauthorised access. No common entry point with Smiggle has been established.",
+  "priority": "Verify unexpected refund instructions separately from customer contact data.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

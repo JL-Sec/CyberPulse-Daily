@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "DCB Bank notified stock exchanges of its investigation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Digit · 1 Jan 2027",
+      "url": "https://www.digit.in/news/general/dcb-bank-reports-cybersecurity-incident-amid-rising-attacks-on-indian-banks-here-is-what-customers-need-to-know.html"
+    }
+  ],
+  "name": "DCB Bank",
+  "country": "India",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The bank reported normal service and no financial losses from customer accounts at the time of disclosure. Data exposure remains unclear.",
+  "how": "The bank disclosed a security incident to stock exchanges. Its assessment remains incomplete.",
+  "priority": "Reconcile transactions independently of system availability.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The retailer detected website access."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The company reported containment and direct notification of affected customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "mycar · 31 Dec 2026",
+      "url": "https://www.mycar.com.au/cyber-incident?srsltid=AY6E962I6-cIQAJzfz1mOBTZuTaqytAdD7rjMktymQGDKUwxvu7FvlTw"
+    },
+    {
+      "label": "ABC News · 1 Jan 2027",
+      "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+    }
+  ],
+  "name": "mycar Tyre & Auto",
+  "country": "Australia",
+  "sector": "Automotive",
+  "status": "Investigating",
+  "access": "Website",
+  "impact": "Contact details and partial payment card numbers may have been accessed for some online bookings. In-store bookings were unaffected.",
+  "how": "The company identified unauthorised access to part of its website. No full card numbers were reported exposed.",
+  "priority": "Verify payment requests quoting service bookings through the original branch.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Croatian reporting identified customer data exposure at the bank and its card business."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Anadolu · 30 Dec 2026",
+      "url": "https://www.aa.com.tr/en/europe/croatia-investigates-personal-data-breaches-following-cyberattacks-on-banks-retailers/4175675"
+    }
+  ],
+  "name": "Privredna Banka Zagreb and PBZ Card",
+  "country": "Croatia",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Personal identification numbers and email addresses were accessed. The bank said funds and financial information were safe.",
+  "how": "The organisations reported unauthorised access. A link with other Croatian incidents has not been established.",
+  "priority": "Use separate verification for requests quoting identification numbers.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "The charity received a demand alleging unauthorised extraction."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting detailed the charity’s warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times, updated · 30 Dec 2026",
+      "url": "https://www.straitstimes.com/singapore/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online"
+    }
+  ],
+  "name": "Action for AIDS Singapore",
+  "country": "Singapore",
+  "sector": "Health charity",
+  "status": "Investigating",
+  "access": "Possible data theft",
+  "impact": "Sensitive registration data may have been taken. The extent of any extraction remains uncertain.",
+  "how": "An extortion message alleged access to testing registration systems. The demand itself does not establish what data was copied.",
+  "priority": "Use confidential notification channels that do not reveal a person’s association with the service.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

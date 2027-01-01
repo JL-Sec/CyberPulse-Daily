@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "BNG said its portal would remain unavailable until at least 31 December."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+  ],
+  "name": "BNG Bank",
+  "country": "Netherlands",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The portal outage delayed municipal payments, including welfare benefits. Unauthorised access remains unconfirmed.",
+  "how": "BNG confirmed a security incident and investigated whether anyone entered its systems. Wider European banking restrictions have several causes.",
+  "priority": "Agree alternative payment arrangements for time-critical benefits.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

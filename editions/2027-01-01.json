@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-01",
+  "archive_title": "Circle Health, TUI & Zoho",
+  "overview": "Circle Health Group kept its UK hospitals open after a cyber incident forced it to shut down some IT services. TUI warned passengers that an intruder obtained booking details through a supplier, while Zoho confirmed the theft of customer contact and purchase records. In Australia and New Zealand, a breach at Chemist Warehouse affected about 4,300 customers.",
+  "stories": [
+    {
+      "tag": "Breach",
+      "topic": "UK healthcare",
+      "title": "Circle Health Group shuts down IT services but keeps hospitals open",
+      "short_title": "Circle Health keeps hospitals open during cyber incident",
+      "paragraphs": [
+        "The private hospital group took parts of its IT infrastructure offline to protect patients and partner organisations. The group operates sites including Bath Clinic and the Ridgeway Hospital in Swindon. Circle said appointments would go ahead unless patients heard directly from the hospital. It has yet to establish publicly whether patient records were affected."
+      ],
+      "sources": [
+        {
+          "label": "BBC News · 31 Dec 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmm38eek9wo"
+        }
+      ],
+      "incident": "circle-health"
+    },
+    {
+      "tag": "Breach",
+      "topic": "UK travel",
+      "title": "TUI warns passengers after access to flight reservations through a supplier",
+      "short_title": "TUI warns passengers about passport and banking details",
+      "paragraphs": [
+        "UK passengers have been warned that an intruder obtained booking information between 6 and 11 December. TUI said a supplier provided the route into its reservation system. Passport numbers and expiry dates may have been exposed alongside incomplete banking details. The number of passengers affected remains unclear."
+      ],
+      "sources": [
+        {
+          "label": "Maldon and Burnham Standard · 31 Dec 2026",
+          "url": "https://www.maldonandburnhamstandard.co.uk/news/26858550.tui-hit-cyber-attack-stansted-holidaymakers-warned/"
+        },
+        {
+          "label": "Aviation24.be · 30 Dec 2026",
+          "url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+        }
+      ],
+      "incident": "tui-airways"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Enterprise identity",
+      "title": "Two staff accounts gave an intruder access to Zoho customer records",
+      "short_title": "Zoho confirms theft of customer contact and purchase records",
+      "paragraphs": [
+        "In an updated notice, Zoho said an attacker tricked two US employees into handing over credentials and copied records of customer interactions. Subscription and invoice details could make fraudulent renewal requests convincing. Zoho says customer passwords, tokens and business data held in its apps were unaffected."
+      ],
+      "sources": [
+        {
+          "label": "Zoho, updated · 31 Dec 2026",
+          "url": "https://www.zoho.com/blog/general/security-notice.html"
+        },
+        {
+          "label": "BleepingComputer · 31 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        }
+      ],
+      "incident": "zoho-interactions"
+    },
+    {
+      "tag": "Breach",
+      "topic": "Retail",
+      "title": "Chemist Warehouse takes website offline after payment records accessed",
+      "short_title": "Chemist Warehouse reports 4,300 customers affected",
+      "paragraphs": [
+        "Chemist Warehouse said the records related to declined online payments flagged as potentially fraudulent. They included personal details, the last four card digits and expiry dates for customers in Australia and New Zealand. The pharmacy retailer said no health information was accessed."
+      ],
+      "sources": [
+        {
+          "label": "The Guardian · 1 Jan 2027",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+        }
+      ],
+      "incident": "chemist-warehouse"
+    },
+    {
+      "tag": "Active exploitation",
+      "topic": "IT service management",
+      "title": "CISA confirms HaloPSA exploitation while Halo rules out a link to earlier probing",
+      "short_title": "CISA confirms HaloPSA exploitation, Halo clarifies hosted activity",
+      "paragraphs": [
+        "CISA added CVE-2026-160777 to its exploited vulnerabilities catalogue on 31 December. The HaloPSA flaw can allow remote code execution without a login. Halo said probing of one hosted instance on 2–4 December involved a different feature and found no evidence of administrator access or customer data exposure there."
+      ],
+      "sources": [
+        {
+          "label": "Halo incident log · 31 Dec 2026",
+          "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+        },
+        {
+          "label": "CISA exploited vulnerabilities catalogue · 31 Dec 2026",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+        },
+        {
+          "label": "The Hacker News · 1 Jan 2027",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ],
+      "incident": "halo-hosted"
+    }
+  ],
+  "note": "Coverage to 06:57 GMT on 1 January. CISA’s direct feed was unavailable, so its official GitHub catalogue supplied the 31 December update. Retail Gazette’s feed ended on 24 December and The Grocer was inaccessible."
+}

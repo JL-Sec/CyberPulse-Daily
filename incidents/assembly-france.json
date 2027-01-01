@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Reporting documented changes to both sites overnight."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 30 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-assemblee-nationale-et-le-site-des-legislatives-a-leur-tour-pirates/"
+    },
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/france-cyberattacks-website-offline"
+    }
+  ],
+  "name": "French National Assembly",
+  "country": "France",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Website defacement",
+  "impact": "The parliamentary and election sites displayed unauthorised messages. The scale of alleged data theft is unconfirmed.",
+  "how": "The sites were reportedly altered overnight. The messages do not establish who was responsible or whether internal systems were reached.",
+  "priority": "Check publishing credentials and validate site content against trusted copies.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Reporting documented the operator’s warning to members."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 30 Dec 2026",
+      "url": "https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/"
+    }
+  ],
+  "name": "Keepcool",
+  "country": "France",
+  "sector": "Fitness",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Membership information was exposed and the company warned of an impersonation website.",
+  "how": "The operator reported a customer database incident. The connection to the lookalike website remains uncertain.",
+  "priority": "Publish verified membership payment channels.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

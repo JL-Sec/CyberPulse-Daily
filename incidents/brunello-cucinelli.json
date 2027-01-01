@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Emperador (claimed)",
   "confidence": "Reported",
-  "impact": "The fashion house identified an incident on the server hosting its investor website. It reported no interruption to shops or management systems. Claims of stolen files remain unverified.",
+  "impact": "The company has confirmed corporate data theft and a ransom demand. The scope and any connection to the earlier investor website incident remain unclear.",
   "how": "The company engaged specialists to establish what happened. An extortion claim appeared on the day the company detected the incident. Neither attribution nor the claimed volume of data was established.",
   "priority": "Separate investor communications from internal systems and check what data a public website needs to retain.",
-  "reviewed": "2026-12-18",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-15",
@@ -18,14 +18,27 @@
     {
       "date": "2026-12-16",
       "event": "It said operations were unaffected and it was checking the claims with external specialists."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The fashion house received a ransom demand."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "It confirmed theft of corporate files and said it was investigating a possible connection to the earlier incident."
     }
   ],
   "sources": [
     {
       "label": "FashionUnited · 17 Dec 2026",
       "url": "https://fashionunited.in/news/business/brunello-cucinelli-confirms-cyber-incident-with-no-impact-on-business-operations/2026121757354"
+    },
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
     }
   ],
   "added_at": "2026-12-18T07:04:37Z",
-  "disclosed_on": "2026-12-16"
+  "disclosed_on": "2026-12-16",
+  "updated_at": "2027-01-01T07:08:13Z"
 }

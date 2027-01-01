@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "Linktree said it learnt of the earlier incident."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Reporting detailed user notices about the exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/linktree-alerte-ses-utilisateurs-5-mois-apres-sa-cyberattaque/"
+    }
+  ],
+  "name": "Linktree",
+  "country": "Australia",
+  "sector": "Technology",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Some user data stored with a support provider was exposed. The total is unclear.",
+  "how": "Linktree linked the exposure to unauthorised access at Intercom in July. It said it became aware in December.",
+  "priority": "Review which personal information is retained in support systems.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

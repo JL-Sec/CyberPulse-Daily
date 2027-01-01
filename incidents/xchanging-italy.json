@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "NewsBytes reported notifications concerning the earlier supplier intrusion."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NewsBytes · 31 Dec 2026",
+      "url": "https://www.newsbytesapp.com/news/world/cyberattack-on-xchanging-italy-exposes-data-from-30-financial-firms/tldr"
+    }
+  ],
+  "name": "Xchanging Italy",
+  "country": "Italy",
+  "sector": "Financial technology",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "Reporting linked about 30 financial firms to potential exposure through their service provider. Client notifications were still emerging.",
+  "how": "The reported access occurred in late September and early October. The entry route and number of affected individuals are unclear.",
+  "priority": "Reconcile affected customer lists with each client institution.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

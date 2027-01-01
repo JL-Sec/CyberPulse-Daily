@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "The reported two-day period of checkout activity began."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "The Irish regulator confirmed receipt of a notification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Irish Times · 29 Dec 2026",
+      "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/"
+    }
+  ],
+  "name": "Dunnes Stores",
+  "country": "Ireland",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Online checkout",
+  "impact": "Personal and card information may have been exposed on the fashion and home website. The extent remains uncertain.",
+  "how": "A supplier reported unauthorised activity affecting checkout pages on 21 and 22 December. The underlying route is unclear.",
+  "priority": "Review changes to third-party checkout components during the affected period.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

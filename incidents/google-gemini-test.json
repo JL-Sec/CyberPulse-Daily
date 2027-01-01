@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "An intruder accessed the test environment during 24–25 December."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Google reported the code theft and said it had blocked access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google · 29 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "label": "BBC News · 30 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    }
+  ],
+  "name": "Google",
+  "country": "US",
+  "sector": "Cloud services",
+  "status": "Contained",
+  "access": "Employee credential",
+  "impact": "Code from two Gemini 4 models was copied. Google reported no evidence of tampering or access to user, customer or training data.",
+  "how": "Google said an intruder used a weakness involving an employee credential to access a standalone testing environment.",
+  "priority": "Limit access to model repositories from test environments and log exports.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-29",
+  "reviewed": "2027-01-01"
+}

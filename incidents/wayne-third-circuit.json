@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The court suffered a communications outage."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The court announced revised filing and trial arrangements."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Local 4 Detroit · 31 Dec 2026",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/31/third-judicial-court-systems-remain-inaccessible-following-cyberattack/"
+    },
+    {
+      "label": "CBS Detroit · 31 Dec 2026",
+      "url": "https://www.cbsnews.com/detroit/news/wayne-county-3rd-circuit-court-targeted-cyberattack/"
+    }
+  ],
+  "name": "Third Judicial Circuit of Michigan",
+  "country": "US",
+  "sector": "Justice",
+  "status": "Recovering",
+  "access": "Unknown",
+  "impact": "The Wayne County court lost telephone, email and website services. Jury trials scheduled for 4–15 January were postponed.",
+  "how": "The court attributed the disruption to a cyberattack. Neither the access route nor data theft has been established.",
+  "priority": "Provide an independent route for urgent filings and confirm revised hearing dates.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

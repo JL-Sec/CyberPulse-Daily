@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "The health system began sending notification letters."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The Texas regulator published the number of residents affected by the November incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "KPRC 2 · 31 Dec 2026",
+      "url": "https://www.click2houston.com/news/texas/2026/12/31/nearly-8-million-texans-affected-by-baylor-scott-white-health-data-breach/"
+    }
+  ],
+  "name": "Baylor Scott & White Health",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Texas reported 7,972,996 affected residents. Information varied and could include Social Security numbers. Care and electronic health records were reportedly unaffected.",
+  "how": "An unauthorised party obtained information between 7 and 11 November. The health system has not specified the access route.",
+  "priority": "Check for unusual identity verification or insurance requests outside the clinical record system.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-29",
+  "reviewed": "2027-01-01"
+}

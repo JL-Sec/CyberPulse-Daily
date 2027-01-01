@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "event": "The two-day incident began."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Croatian reporting detailed the retailer’s confirmation of unauthorised access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Anadolu · 30 Dec 2026",
+      "url": "https://www.aa.com.tr/en/europe/croatia-investigates-personal-data-breaches-following-cyberattacks-on-banks-retailers/4175675"
+    }
+  ],
+  "name": "Konzum",
+  "country": "Croatia",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Customer personal information was accessed. The company said it had no evidence of compromised passwords.",
+  "how": "The attack took place on 23–24 December. There is no verified connection with attacks on Croatian banks.",
+  "priority": "Review changes to customer contact information during the affected period.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

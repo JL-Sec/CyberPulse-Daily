@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "A publisher described records allegedly linked to the portal."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 30 Dec 2026",
+      "url": "https://www.cyberattaque.org/ville-de-paris-plus-de-6-400-comptes-de-sa-plateforme-citoyenne-en-fuite/"
+    }
+  ],
+  "name": "City of Paris – Décider pour Paris",
+  "country": "France",
+  "sector": "Local government",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "A publisher reported records attributed to more than 6,400 civic participation accounts. The origin remains unconfirmed.",
+  "how": "The claim concerns the participation portal. It does not establish access to wider municipal systems.",
+  "priority": "Review portal access records and warn participants about impersonation.",
+  "confidence": "Alleged",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The Record documented the bank’s account of customer exposure following the supplier incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+  ],
+  "name": "Hanseatic Bank",
+  "country": "Germany",
+  "sector": "Banking",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "The bank notified a limited number of customers about affected personal data. It reported no financial loss to customers.",
+  "how": "The bank linked an infrastructure anomaly to a supplier and disabled digital services during its investigation. The underlying route is unclear.",
+  "priority": "Monitor affected accounts for unusual changes to contact and payment details.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

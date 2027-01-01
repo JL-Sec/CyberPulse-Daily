@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "The attack interrupted document issuance."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Most other services returned while identity cards and passports remained affected."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Biometric Update · 31 Dec 2026",
+      "url": "https://www.biometricupdate.com/202612/ecuador-cyberattack-halts-national-id-and-passport-issuance-as-registry-denies-data-breach"
+    }
+  ],
+  "name": "Civil Registry of Ecuador",
+  "country": "Ecuador",
+  "sector": "Government",
+  "status": "Recovering",
+  "access": "Unknown",
+  "impact": "National identity card and passport issuance was disrupted, including at consulates. The agency disputed claims of biometric data theft.",
+  "how": "An attack interrupted registry infrastructure. Neither the entry method nor the claimed theft has been independently established.",
+  "priority": "Maintain independent procedures for urgent travel documents.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

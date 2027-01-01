@@ -1,0 +1,38 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "event": "Unauthorised access to the reservation system began."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "The reported access period ended."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "UK coverage detailed warnings sent to passengers about passport and banking information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Maldon and Burnham Standard · 31 Dec 2026",
+      "url": "https://www.maldonandburnhamstandard.co.uk/news/26858550.tui-hit-cyber-attack-stansted-holidaymakers-warned/"
+    },
+    {
+      "label": "Aviation24.be · 30 Dec 2026",
+      "url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+    }
+  ],
+  "name": "TUI Airways",
+  "country": "UK",
+  "sector": "Travel",
+  "status": "Investigating",
+  "access": "Supplier access",
+  "impact": "Passenger and booking information was obtained. Passport details may be involved and some incomplete banking information was accessed. Numbers remain unclear.",
+  "how": "An intruder accessed the flight reservation system through an external booking supplier between 6 and 11 December. The supplier has not been identified in this account.",
+  "priority": "Verify unexpected requests for payment through established airline channels, even when booking details match.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

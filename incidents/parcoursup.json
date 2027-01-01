@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Reporting described a claim involving website and questionnaire data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/"
+    }
+  ],
+  "name": "Parcoursup",
+  "country": "France",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "A publisher identified questionnaire and website records attributed to the platform. Record counts do not represent numbers of applicants.",
+  "how": "A claimant alleged access to the website. The extent of any access to admissions files remains unverified.",
+  "priority": "Assess access to public questionnaires separately from candidate files.",
+  "confidence": "Alleged",
+  "reviewed": "2027-01-01"
+}

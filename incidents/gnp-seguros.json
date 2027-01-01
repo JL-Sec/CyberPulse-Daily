@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "GNP announced temporary restrictions following a cyberattack."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SinEmbargo · 31 Dec 2026",
+      "url": "https://www.sinembargo.mx/4930332/gnp-seguros-sufre-ciberataque-suspende-servicios-y-activa-protocolos-de-seguridad/"
+    }
+  ],
+  "name": "GNP Seguros",
+  "country": "Mexico",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Some digital services were suspended during the investigation. The insurer has not established the scale of any data exposure publicly.",
+  "how": "The insurer reported an attack on its systems and activated incident procedures. The entry point is unclear.",
+  "priority": "Provide an independent claims channel while online services are unavailable.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-01"
+}

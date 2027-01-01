@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "A claimant alleged theft of customer records."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "A publisher described limited supporting evidence."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-interflora-25-millions-de-clients-revendiques-par-un-hacker/"
+    }
+  ],
+  "name": "Interflora",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "A claim concerned French and Swedish orders. Reporting described a sample consistent with order data but did not verify the total.",
+  "how": "The claimant attributed records to two national sites. The source and route remain uncertain.",
+  "priority": "Verify delivery changes using the original order channel.",
+  "confidence": "Alleged",
+  "reviewed": "2027-01-01"
+}

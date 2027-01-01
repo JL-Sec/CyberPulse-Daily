@@ -1,0 +1,38 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "The supplier incident occurred."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Reporting described warnings to Caisse d’Épargne clients."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Banque Populaire warnings were also reported."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org, Caisse d’Épargne · 30 Dec 2026",
+      "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/"
+    },
+    {
+      "label": "Cyberattaque.org, Banque Populaire · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/"
+    }
+  ],
+  "name": "iPaidThat – Caisse d’Épargne and Banque Populaire",
+  "country": "France",
+  "sector": "Financial technology",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "Business customers at both banks were warned that company names and bank account identifiers may have been exposed.",
+  "how": "The notices concern the same electronic invoicing provider. A compromise of either bank’s core payment infrastructure has not been established.",
+  "priority": "Confirm changes to invoice payment details through an independent contact.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

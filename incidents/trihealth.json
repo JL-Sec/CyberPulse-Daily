@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "TriHealth became aware of unauthorised access."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The organisation reported containment and an ongoing investigation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WKRC · 31 Dec 2026",
+      "url": "https://local12.com/news/local/trihealth-investigates-cybersecurity-incident-involving-unauthorized-access-to-systems-hack-hacking-files-customers-consumers-medical-medicine-cyber-security-cincinnati-ohio"
+    }
+  ],
+  "name": "TriHealth",
+  "country": "US",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Files were copied and removed. TriHealth is investigating whether they contained patient information and reported no disruption to care.",
+  "how": "TriHealth detected unauthorised systems access and reported containment. External specialists are assisting the investigation.",
+  "priority": "Preserve access records to determine which patient systems were reachable.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

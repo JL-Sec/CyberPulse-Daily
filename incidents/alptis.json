@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "The insurer reportedly detected suspicious access."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Customer and broker services were suspended."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Reporting detailed the information potentially affected."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/"
+    }
+  ],
+  "name": "Alptis Assurances",
+  "country": "France",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Some policyholders and dependants may have had medical, banking and social security information exposed.",
+  "how": "Reporting described suspicious access to member accounts followed by temporary suspension of customer and broker portals.",
+  "priority": "Check requests to change reimbursement accounts independently.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

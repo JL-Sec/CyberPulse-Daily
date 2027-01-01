@@ -7,9 +7,9 @@
   "impact": "Administrator contact details, device and network metadata and limited billing data may be exposed. Access to hosted controller keys is possible but unconfirmed.",
   "actor": "Unknown",
   "confidence": "Reported",
-  "how": "Customer notices described access to internal systems and databases. Potential controller exposure creates a risk of unauthorised network membership.",
+  "how": "ZeroTier suspects a previously unknown Legacy Central vulnerability. Internal systems and databases were accessed from 18 to 22 December. Access to code repositories remains uncertain.",
   "priority": "Check hosted network membership against independent device inventories.",
-  "reviewed": "2026-12-27",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-18",
@@ -26,13 +26,22 @@
     {
       "date": "2026-12-25",
       "event": "Customers reported receiving notices about Legacy Central."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Further reporting identified a suspected previously unknown flaw in Legacy Central and possible access to code repositories."
     }
   ],
   "sources": [
     {
       "label": "Born’s IT and Windows Blog · 25 Dec 2026",
       "url": "https://borncity.com/blog/2026/12/25/cyberangriff-auf-us-anbieter-zerotier-21-12-2026/"
+    },
+    {
+      "label": "The Hacker News · 31 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
     }
   ],
-  "added_at": "2026-12-27T07:08:54Z"
+  "added_at": "2026-12-27T07:08:54Z",
+  "updated_at": "2027-01-01T07:08:13Z"
 }

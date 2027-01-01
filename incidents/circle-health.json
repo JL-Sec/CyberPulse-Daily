@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Circle confirmed partial IT shutdowns and said hospitals remained operational."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BBC News · 31 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmm38eek9wo"
+    }
+  ],
+  "name": "Circle Health Group",
+  "country": "UK",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Hospitals continued treating patients while the group shut down some IT services. The effect on patient information remains unclear.",
+  "how": "Circle confirmed a cyber incident and isolated parts of its infrastructure to protect patients and partners. It has not identified the entry route.",
+  "priority": "Keep appointment and referral records available to clinical teams during isolation.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-01"
+}

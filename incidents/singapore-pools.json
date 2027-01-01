@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "event": "The operator detected and contained the incident."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Singapore Pools disclosed the exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 29 Dec 2026",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    }
+  ],
+  "name": "Singapore Pools",
+  "country": "Singapore",
+  "sector": "Gaming",
+  "status": "Investigating",
+  "access": "Identity verification",
+  "impact": "About 494,000 customers had identity and address information exposed, according to the operator.",
+  "how": "An intruder accessed a system used to verify customers opening or reactivating accounts. The initial access method is uncertain. The operator found no evidence of unauthorised betting or payments.",
+  "priority": "Require independent evidence when recovering accounts with exposed identity details.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-29",
+  "reviewed": "2027-01-01"
+}

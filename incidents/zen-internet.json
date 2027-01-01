@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "ThinkBroadband published details of a customer notification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ThinkBroadband · 31 Dec 2026",
+      "url": "https://www.thinkbroadband.com/news/zen-internet-data-breach"
+    }
+  ],
+  "name": "Zen Internet",
+  "country": "UK",
+  "sector": "Telecommunications",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "A customer notice described possible exposure of partial direct debit details and the payee name. The number affected is unknown.",
+  "how": "According to a notice reproduced by ThinkBroadband, a third party accessed a customer system that did not store passwords. The report relies on a customer account.",
+  "priority": "Verify unexpected direct debit enquiries through the provider’s usual support channel.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

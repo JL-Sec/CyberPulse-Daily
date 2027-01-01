@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "ABC reported customer warnings about stolen identification documents."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News · 31 Dec 2026",
+      "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+    }
+  ],
+  "name": "CommSec",
+  "country": "Australia",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Verification provider",
+  "impact": "Some international trading customers had passport or other photo identity documents stolen. The affected count remains unclear.",
+  "how": "ABC linked the exposure to the November breach at verification provider AU10TIX. The report concerns CommSec customers specifically.",
+  "priority": "Avoid relying solely on previously submitted documents for account recovery.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

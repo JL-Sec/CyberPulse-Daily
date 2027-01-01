@@ -4,12 +4,12 @@
   "sector": "Banking",
   "status": "Investigating",
   "access": "Transaction provider",
-  "impact": "Police are investigating an alleged ₹3.63 crore loss across 111 transfers. The amount ultimately recoverable remains unknown.",
+  "impact": "Police are investigating alleged unauthorised transfers. The parent company reported no material impact, which does not establish that all funds were recovered.",
   "actor": "Unknown",
   "confidence": "Reported",
   "how": "The complaint alleges unauthorised access to a software supplier handling transactions for the bank’s agents. Investigators have not confirmed the technical cause.",
   "priority": "Reconcile supplier-initiated payments against independently recorded instructions.",
-  "reviewed": "2026-12-28",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-19",
@@ -18,13 +18,22 @@
     {
       "date": "2026-12-25",
       "event": "Reporting confirmed police had registered a case."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Jio Financial Services said it shut down the affected supplier system within 32 minutes of detection and reported no material impact."
     }
   ],
   "sources": [
     {
       "label": "Free Press Journal · 25 Dec 2026",
       "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-hackers-allegedly-siphon-off-363-crore-from-jio-payments-bank-through-111-transactions-in-17-minutes"
+    },
+    {
+      "label": "CNA · 30 Dec 2026",
+      "url": "https://www.channelnewsasia.com/asia/india-jio-financial-services-cyber-incident-payments-bank-unit-6742646"
     }
   ],
-  "added_at": "2026-12-28T07:03:49Z"
+  "added_at": "2026-12-28T07:03:49Z",
+  "updated_at": "2027-01-01T07:08:13Z"
 }

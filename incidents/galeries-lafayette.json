@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "The retailer experienced the incident."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Reporting detailed notices to online customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/"
+    }
+  ],
+  "name": "Galeries Lafayette",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Personal details linked to online purchases and order histories were exposed.",
+  "how": "The retailer reported an incident on 29 December. The access route remains undisclosed.",
+  "priority": "Verify return and refund instructions through the retailer’s own site.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

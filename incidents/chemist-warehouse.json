@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "The retailer confirmed unauthorised access and said its website was offline for security work."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian · 1 Jan 2027",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+    }
+  ],
+  "name": "Chemist Warehouse",
+  "country": "Australia",
+  "sector": "Retail pharmacy",
+  "status": "Investigating",
+  "access": "Online payment records",
+  "impact": "About 4,300 customers in Australia and New Zealand were affected. Records included partial card details and expiry dates. The company ruled out access to health information.",
+  "how": "The affected records concerned declined payment attempts flagged as potentially fraudulent. The entry route is unknown.",
+  "priority": "Limit retention of declined payment records and separate them from clinical systems.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Florida reported that customers in several states were affected."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reporting detailed customer warnings across three states."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 29 Dec 2026",
+      "url": "https://hacked.com/news/go-outdoors-license-data-florida-tennessee-south-carolina/"
+    },
+    {
+      "label": "Clarksville Online · 29 Dec 2026",
+      "url": "https://www.clarksvilleonline.com/2026/12/29/twra-says-customer-information-stolen-in-go-outdoors-tennessee-vendor-breach/"
+    }
+  ],
+  "name": "Go Outdoors licensing services",
+  "country": "US",
+  "sector": "Public services",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "Wildlife agencies in Florida, Tennessee and South Carolina reported exposure of customer information. The total across states is uncertain.",
+  "how": "The incident affected a shared hunting and fishing licensing supplier. The access route has not been established.",
+  "priority": "Reconcile affected licensing records separately for each participating agency.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

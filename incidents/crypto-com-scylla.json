@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Reporting linked possible transaction data exposure to the earlier ScyllaDB incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Crypto Briefing · 31 Dec 2026",
+      "url": "https://cryptobriefing.com/crypto-com-scylladb-breach-transaction-data/"
+    }
+  ],
+  "name": "Crypto.com",
+  "country": "Singapore",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "Some transaction information may have been exposed. The exchange said funds, passwords and card information were unaffected.",
+  "how": "The exchange linked possible exposure to its database supplier ScyllaDB. The number of customers involved remains unclear.",
+  "priority": "Verify transaction-related support messages through the exchange directly.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

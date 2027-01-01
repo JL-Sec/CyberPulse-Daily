@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Travellers began reporting false cancellation warnings."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Princess confirmed it was investigating the phishing campaign."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer · 30 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    }
+  ],
+  "name": "Princess Cruises",
+  "country": "US",
+  "sector": "Travel",
+  "status": "Investigating",
+  "access": "Booking information misuse",
+  "impact": "Guests received fraudulent payment requests containing genuine reservation information. The source of the information remains uncertain.",
+  "how": "The publisher verified that messages passed email authentication. That does not establish a compromise of the cruise operator’s booking systems.",
+  "priority": "Verify requests through the original booking channel before submitting card details.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

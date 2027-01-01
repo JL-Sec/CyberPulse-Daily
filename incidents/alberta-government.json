@@ -2,14 +2,14 @@
   "name": "Government of Alberta",
   "country": "Canada",
   "sector": "Government",
-  "status": "Investigating",
+  "status": "Recovering",
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "The province estimated about 350,000 people were affected. Information varied and included identity and health insurance numbers. Dozens of services were taken offline.",
+  "impact": "The province estimated about 350,000 people were affected, with identity and health insurance numbers among the exposed data. Around half the services taken offline have returned.",
   "how": "Data was taken from a government training programme that mixed real personal information with fictitious records. The access route and final count remain uncertain. A group calling itself Azur claimed responsibility.",
   "priority": "Use synthetic records for training and keep live identifiers out of test environments.",
-  "reviewed": "2026-12-24",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-16",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-23",
       "event": "CTV reported that the province had taken dozens of services offline."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Reporting confirmed the return of around half of the affected services, including land titles and some court services."
     }
   ],
   "sources": [
@@ -32,8 +36,13 @@
     {
       "label": "Canada’s National Observer · 21 Dec 2026",
       "url": "https://www.nationalobserver.com/2026/12/21/news/lalberta-personal-data-breach"
+    },
+    {
+      "label": "Calgary Journal · 31 Dec 2026",
+      "url": "https://calgaryjournal.ca/2026/12/31/alberta-says-half-of-platforms-taken-offline-for-security-upgrades-are-running-again/"
     }
   ],
   "added_at": "2026-12-24T07:09:19Z",
-  "disclosed_on": "2026-12-16"
+  "disclosed_on": "2026-12-16",
+  "updated_at": "2027-01-01T07:08:13Z"
 }

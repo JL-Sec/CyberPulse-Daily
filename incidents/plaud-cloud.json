@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "event": "Plaud detected suspicious storage activity."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Plaud identified affected files and began notifying users."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Straits Times · 1 Jan 2027",
+      "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+    }
+  ],
+  "name": "Plaud",
+  "country": "Singapore",
+  "sector": "Note-taking services",
+  "status": "Investigating",
+  "access": "Cloud storage",
+  "impact": "Some customers’ files were affected. Plaud reported no evidence of misuse and did not quantify the number of users.",
+  "how": "Plaud identified unauthorised activity in a limited part of its cloud storage and blocked access. The initial route is unclear.",
+  "priority": "Review access logs for each affected workspace and identify which files were opened.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-01"
+}

@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "A publisher reported the retailer’s warning about order data theft."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 30 Dec 2026",
+      "url": "https://www.cyberattaque.org/cyberattaque-chez-funko-les-collectionneurs-de-figurines-pop-cibles/"
+    }
+  ],
+  "name": "Funko",
+  "country": "US",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Customer data was stolen from the order management system according to a customer notice.",
+  "how": "An intruder reached the order system before Christmas. The precise route remains unclear.",
+  "priority": "Verify unexpected shipping and refund messages through the original order page.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

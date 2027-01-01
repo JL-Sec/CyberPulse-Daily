@@ -9,7 +9,7 @@
   "confidence": "Confirmed",
   "how": "A ticketing flaw can allow unauthenticated code execution. Halo distinguished confirmed attacks on customer-managed servers from its own hosted environment.",
   "priority": "Preserve evidence and investigate earlier exposure on self-hosted servers even after updating.",
-  "reviewed": "2026-12-29",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-27",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-28",
       "event": "At 15:58 UTC Halo confirmed exploitation of some unpatched self-hosted installations. It continued to report no evidence of compromise in hosted instances."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Halo distinguished earlier probing of one hosted instance from the confirmed attacks on self-hosted servers. CISA listed CVE-2026-160777 as exploited."
     }
   ],
   "sources": [
@@ -40,9 +44,21 @@
     {
       "label": "The Hacker News · 28 Dec 2026",
       "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+      "label": "Halo incident log · 31 Dec 2026",
+      "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+    },
+    {
+      "label": "CISA exploited vulnerabilities catalogue · 31 Dec 2026",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+    },
+    {
+      "label": "The Hacker News · 1 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     }
   ],
   "added_at": "2026-12-28T07:03:49Z",
   "disclosed_on": "2026-12-27",
-  "updated_at": "2026-12-29T07:20:28Z"
+  "updated_at": "2027-01-01T07:08:13Z"
 }

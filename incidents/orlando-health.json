@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Confirmed",
-  "impact": "Teams are reconciling patient lists before restoring limited Epic access. Full recovery and the extent of any data loss remain unclear.",
+  "impact": "Core clinical records are available again. Some workflows still require manual procedures during reconnection.",
   "how": "Orlando Health identified the ARTEX tool in the attack and took selected systems offline on 20 December. The tool name does not identify the operator or the entry route.",
   "priority": "Maintain alternative routes for appointments and communication during portal outages.",
-  "reviewed": "2026-12-29",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-21",
@@ -42,6 +42,10 @@
     {
       "date": "2026-12-28",
       "event": "Five hospitals completed census reconciliation. Six more were working towards completion before limited Epic access could resume."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "System-wide access to core Epic records returned. Pharmacy, imaging and laboratory systems were being reconnected in stages."
     }
   ],
   "sources": [
@@ -76,9 +80,13 @@
     {
       "label": "Digital Boom · 22 Dec 2026",
       "url": "https://adigitalboom.com/news/orlando-health-cyber-event/"
+    },
+    {
+      "label": "Becker’s Hospital Review · 31 Dec 2026",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/"
     }
   ],
   "added_at": "2026-12-24T07:09:19Z",
   "disclosed_on": "2026-12-20",
-  "updated_at": "2026-12-29T07:20:28Z"
+  "updated_at": "2027-01-01T07:08:13Z"
 }

@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The federation disclosed the incident and warned of disruption during restoration."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Record · 31 Dec 2026",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack"
+    }
+  ],
+  "name": "Royal Spanish Football Federation",
+  "country": "Spain",
+  "sector": "Sport",
+  "status": "Recovering",
+  "access": "Registration platform",
+  "impact": "Clubs faced possible delays to registrations and licensing ahead of the transfer window. Any data exposure remains unquantified.",
+  "how": "A cyberattack disrupted the Fénix platform used by clubs and regional federations. The entry route is unknown.",
+  "priority": "Reconcile pending registrations with clubs during recovery.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-01"
+}

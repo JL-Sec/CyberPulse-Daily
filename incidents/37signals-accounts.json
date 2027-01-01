@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "An outsider used the key. The company disabled it and disclosed the incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "37signals · 30 Dec 2026",
+      "url": "https://37signals.com/notice/2026-12-30"
+    },
+    {
+      "label": "Hacked.com · 31 Dec 2026",
+      "url": "https://hacked.com/news/37signals-basecamp-hey-account-data-breach/"
+    }
+  ],
+  "name": "37signals",
+  "country": "US",
+  "sector": "Software",
+  "status": "Contained",
+  "access": "Exposed internal key",
+  "impact": "About 76,000 account records across Basecamp, HEY, Fizzy and older products were read. The company excluded passwords, full card numbers and customer content.",
+  "how": "An internal key was mistakenly published in code more than a year earlier. Logs covered about a month, limiting assessment of earlier use.",
+  "priority": "Scan public releases for secrets and retain access records long enough to investigate older exposures.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-01"
+}

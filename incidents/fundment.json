@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "FT Adviser reported the client notification and containment statement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FT Adviser · 31 Dec 2026",
+      "url": "https://www.ftadviser.com/content/951e271b-c408-40b4-9095-549833694432"
+    }
+  ],
+  "name": "Fundment",
+  "country": "UK",
+  "sector": "Investment services",
+  "status": "Contained",
+  "access": "Unknown",
+  "impact": "The platform said money and investments were safe. It did not specify whether personal details were exposed.",
+  "how": "The firm reported prompt containment and notifications to the FCA and ICO. The initial access method is unclear.",
+  "priority": "Review changes to withdrawal instructions separately from any assessment of data exposure.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

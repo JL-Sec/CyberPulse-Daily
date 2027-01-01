@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Reporting described evidence of possible exposure of membership information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 31 Dec 2026",
+      "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/"
+    }
+  ],
+  "name": "Suippes junior fire service association",
+  "country": "France",
+  "sector": "Community",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "A publisher reported exposure of information about young members and their families. The scale is unconfirmed.",
+  "how": "The records were linked to the association’s website by a claimant. The route and source remain unverified.",
+  "priority": "Use private channels for family notifications and review safeguarding arrangements.",
+  "confidence": "Alleged",
+  "reviewed": "2027-01-01"
+}

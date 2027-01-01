@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "Reported incident at the itinerary supplier."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The provider identified the incident and blocked access to the affected data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Aviation24.be · 30 Dec 2026",
+      "url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+    }
+  ],
+  "name": "Connections",
+  "country": "Belgium",
+  "sector": "Travel",
+  "status": "Investigating",
+  "access": "Supplier incident",
+  "impact": "Contact and itinerary details may have been exposed. The travel agency said reservations remained valid.",
+  "how": "Connections reported an incident at itinerary provider Wetu, separate from the booking platform. No common cause with TUI is established.",
+  "priority": "Confirm itinerary changes directly with the agency.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

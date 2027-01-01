@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-01T07:08:13Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Datadog confirmed access to partner accounts, according to SiliconANGLE."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SiliconANGLE · 31 Dec 2026",
+      "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/"
+    },
+    {
+      "label": "Crypto Briefing · 31 Dec 2026",
+      "url": "https://cryptobriefing.com/hackers-breach-datadog-partner-data/"
+    }
+  ],
+  "name": "Datadog",
+  "country": "US",
+  "sector": "Cloud monitoring",
+  "status": "Investigating",
+  "access": "Employee credentials",
+  "impact": "A limited number of partner accounts were accessed. Reporting describes potential exposure of keys and user information at one partner.",
+  "how": "Reporting linked stolen employee credentials to access to partner accounts. The full scope is unclear.",
+  "priority": "Review partner access and replace keys known to have been exposed.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-01"
+}

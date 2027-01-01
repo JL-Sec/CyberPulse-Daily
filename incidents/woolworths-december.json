@@ -6,10 +6,10 @@
   "access": "Unknown",
   "actor": "Unknown",
   "confidence": "Reported",
-  "impact": "Woolworths expects online shopping to remain unavailable through Christmas. It estimated a sales shortfall of A$180 million through 13 December.",
+  "impact": "Lost sales reached an estimated A$1 billion, including about A$860 million in Australian food sales. Website browsing and some deliveries resumed. The company expected online shopping to return by the end of January.",
   "how": "The first disclosure concerned a database of around 14 million customer records. A separate incident led Woolworths to isolate systems supporting online shopping and distribution. The public evidence does not establish a common cause or a shared attacker.",
   "priority": "Test how stores can replenish stock and fulfil existing orders if central ordering systems are unavailable.",
-  "reviewed": "2026-12-23",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-04",
@@ -38,6 +38,10 @@
     {
       "date": "2026-12-22",
       "event": "Australia’s prime minister said national supplies had stabilised, although some stores still had gaps."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Woolworths estimated the sales shortfall from 8 to 30 December at A$1 billion, with the worst disruption just before Christmas."
     }
   ],
   "sources": [
@@ -68,9 +72,13 @@
     {
       "label": "BleepingComputer · 4 Dec 2026",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+      "label": "BBC News · 31 Dec 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "added_at": "2026-12-16T07:07:17Z",
   "disclosed_on": "2026-12-04",
-  "updated_at": "2026-12-23T07:07:17Z"
+  "updated_at": "2027-01-01T07:08:13Z"
 }
