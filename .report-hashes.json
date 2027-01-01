@@ -236,8 +236,8 @@
     "output": "a60bb2657fed7b8fca723cfbb86c601e65b59d7c273afee636f46e2540cd7848"
   },
   "breaches/coinbase-deposits.html": {
-    "input": "c7551af30c463a4c90954b6967cf6405d5dea44d8d67ae0ca31e4458e2663927",
-    "output": "83bd1145c3c15662bf23683930517dda1432dd4b096bddceba716e092de8e890"
+    "input": "f996d7af2da1c6517f35e438788608cd9201087d855c1c3444c0c2ea16afe9dd",
+    "output": "47638a0479cf02620b9bec2603e99dec716b31e22c81a4730e0292f74ad16218"
   },
   "breaches/commsec-verification.html": {
     "input": "14dd42edca698c5a3d75dc863953311fa5d81e53c7bc66d63c2fbb294dd5962c",

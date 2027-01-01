@@ -5,15 +5,19 @@
   "status": "Investigating",
   "access": "Deposit processing",
   "actor": "Unknown",
-  "confidence": "Reported",
-  "impact": "Company money was stolen. Coinbase reported no loss of customer funds. The amount remains unconfirmed.",
-  "how": "Coinbase attributed the theft to a deposit processing flaw. It reported no compromise of customer accounts.",
+  "confidence": "Confirmed",
+  "impact": "Coinbase estimates that $87.5 million of company funds was stolen. It reported no loss of customer funds. The amount recovered remains unclear.",
+  "how": "Coinbase identified a flaw in its processing of Solana deposits. It said the incident involved no unauthorised access to its systems and that it had blocked the accounts involved and fixed the flaw.",
   "priority": "Reconcile credits against independently confirmed deposits.",
-  "reviewed": "2026-12-26",
+  "reviewed": "2027-01-01",
   "timeline": [
     {
       "date": "2026-12-25",
       "event": "Coinbase confirmed the theft, said it had fixed the flaw and described recovery efforts."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Coinbase estimated its corporate loss at $87.5 million. It said no customer assets were affected and recovery efforts continued."
     }
   ],
   "sources": [
@@ -24,8 +28,17 @@
     {
       "label": "Hacked.com · 26 Dec 2026",
       "url": "https://hacked.com/news/coinbase-christmas-hack-corporate-funds/"
+    },
+    {
+      "label": "Coinbase · 29 Dec 2026",
+      "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
+    },
+    {
+      "label": "BleepingComputer · 30 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
     }
   ],
   "added_at": "2026-12-26T07:10:46Z",
-  "disclosed_on": "2026-12-25"
+  "disclosed_on": "2026-12-25",
+  "updated_at": "2027-01-01T07:09:14Z"
 }
