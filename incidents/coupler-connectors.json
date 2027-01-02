@@ -1,0 +1,43 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "The attack began."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Coupler disclosed the incident."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "The company expanded its notification list."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Coupler updated its incident report with further response measures."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Coupler.io, updated · 31 Dec 2026",
+      "url": "https://blog.coupler.io/security-incident-dec-2026/"
+    },
+    {
+      "label": "Hacked.com · 1 Jan 2027",
+      "url": "https://hacked.com/news/coupler-io-breach-salesforce-connection/"
+    }
+  ],
+  "name": "Coupler.io",
+  "country": "Unknown",
+  "sector": "Data integration",
+  "status": "Investigating",
+  "access": "Connected accounts",
+  "impact": "Coupler estimates around 15% of registered organisations were affected. Roughly 2% of all registered organisations may have had stored credentials or data accessed.",
+  "how": "The incident involved unauthorised access to the integration service and credentials used to connect external data sources and destinations.",
+  "priority": "Review activity on both ends of affected connections and replace exposed credentials.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-24",
+  "reviewed": "2027-01-02"
+}

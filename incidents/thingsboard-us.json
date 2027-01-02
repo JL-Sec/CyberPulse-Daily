@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "ThingsBoard detected the intrusion and blocked the access it identified that evening."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The company disclosed which categories of data it knew had been taken."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ThingsBoard · 1 Jan 2027",
+      "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+    }
+  ],
+  "name": "ThingsBoard Cloud",
+  "country": "US",
+  "sector": "Connected devices",
+  "status": "Investigating",
+  "access": "Cloud intrusion",
+  "impact": "An intruder took some device credentials, stored secrets with their encryption keys, and assistant chats and logs. ThingsBoard reported no customer data taken from its EU region.",
+  "how": "The attacker reached the US database. The initial route and full extent of records read remain under investigation.",
+  "priority": "Replace affected device and service credentials and review device activity for unauthorised changes.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

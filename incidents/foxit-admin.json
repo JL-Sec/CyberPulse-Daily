@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Foxit detected unusual activity and later traced related activity to 24 November."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Foxit began notifying customers and reported a fix for the console flaw."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Foxit security advisory · 31 Dec 2026",
+      "url": "https://www.foxit.com/support/security-advisories/"
+    },
+    {
+      "label": "The Hacker News · 1 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    }
+  ],
+  "name": "Foxit",
+  "country": "US",
+  "sector": "Enterprise software",
+  "status": "Investigating",
+  "access": "Cross-tenant access",
+  "impact": "Attackers reached some integration settings and credentials. Foxit observed unauthorised Microsoft Entra application sign-ins. Customer scope remains uncertain.",
+  "how": "A flaw in Foxit Admin Console allowed access across customer boundaries. The permissions granted to each connected application determine what a stolen secret could expose.",
+  "priority": "Revoke exposed application secrets and review Microsoft Entra service principal activity for affected integrations.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

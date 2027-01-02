@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Police detected unauthorised account access."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Police disclosed the suspension and initial scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hong Kong Government · 31 Dec 2026",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100705p.htm"
+    }
+  ],
+  "name": "Hong Kong Police Force",
+  "country": "Hong Kong",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Recruitment app",
+  "impact": "Police identified around 540 affected accounts and suspended the recruitment app. The full impact on individual applicants is uncertain.",
+  "how": "Police detected unauthorised account access. They began contacting applicants to verify their account information.",
+  "priority": "Offer a separate route to confirm interview and application messages.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

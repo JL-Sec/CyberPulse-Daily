@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "EveHR’s parent disclosed the data theft and restoration of the platform."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fram Skandinavien · 31 Dec 2026",
+      "url": "https://mfn.se/a/fram-skandinavien/security-incident-at-portfolio-company-evehr"
+    }
+  ],
+  "name": "EveHR",
+  "country": "Vietnam",
+  "sector": "Employee benefits",
+  "status": "Investigating",
+  "access": "Application access",
+  "impact": "Employees at several customers had personal information downloaded, including work details and voucher records. Platform service returned.",
+  "how": "The parent company confirmed unauthorised access to an application and replacement of credentials. The date of the intrusion was not given.",
+  "priority": "Reconcile voucher use and restrict cross-company access to benefit records.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

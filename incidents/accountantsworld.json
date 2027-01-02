@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "CPA Practice Advisor reported the company’s customer warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPA Practice Advisor · 30 Dec 2026",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/30/accountantsworld-warns-customers-of-security-breach/196915/"
+    }
+  ],
+  "name": "AccountantsWorld",
+  "country": "US",
+  "sector": "Accounting software",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Some personal information may have been stolen. The number of affected customers is uncertain.",
+  "how": "The company confirmed access to some systems in a customer notice and said it had restricted parts of the service.",
+  "priority": "Verify changes to payroll and tax instructions with existing client contacts.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

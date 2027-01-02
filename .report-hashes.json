@@ -7,9 +7,21 @@
     "input": "78b95af70db34d3024f7d12a1a8e16ba1ac84654c7d0b7be5390ecfe07bd9e7b",
     "output": "69057f694b2e1a753e1c07907c5449ac5dbe56b394ed3fe2bef889c132ced038"
   },
+  "breaches/a2a-services.html": {
+    "input": "fe067dd6cf503c0c715cbfb083451a19d481478966e3ee6fcc8047d431cd7ebd",
+    "output": "ab197c8e67b4b663d83bc90d1751e146b311f48c5bf4c146b25db0b7d409ad95"
+  },
   "breaches/abbott-cancer-diagnostics.html": {
     "input": "a86bf6d028450ecb608f07e8a221e3228880df292ba204b3a49c917424068405",
     "output": "2ae63e969b1daffbaa590aed97780d1b88bb35bcede6dab806d8ac016763be76"
+  },
+  "breaches/accor-reservations.html": {
+    "input": "89a68966a00178cb6d3827d65acaf561b2d69cca256424386ca1d4a2bad82b94",
+    "output": "bf1a00dac7cf9eefeb87b34db384d3bbc0b29a519c50af5ac766b6bd0ba9e257"
+  },
+  "breaches/accountantsworld.html": {
+    "input": "6a2bab552860d67daa7cbc681a63fc68bbf7ca907c7754e75e806eab1214c367",
+    "output": "cd81478959bea6d4dd0b70c3db7bebf9cb47da6e52ec1b05255ee2036318f34f"
   },
   "breaches/adalflow-packages.html": {
     "input": "14439b5cb86752019f94f36905baad3333e466962576db67ce872638fa5c1f31",
@@ -50,6 +62,14 @@
   "breaches/ansible-galaxy.html": {
     "input": "562db44d3f536a88902aeccb3b2af153d7f483142cc4cd2fec4f4054d0d8009b",
     "output": "9c306c4a8bb6e9b010e44f0be2783aa7e1b3fa53f76450ab40cefce284020f14"
+  },
+  "breaches/antalya-yasam.html": {
+    "input": "6799ebb7c45516e17054ded7f842838680dc27e9d3f53b0984935caa81f378c8",
+    "output": "85a3e61722352b9d49cb4e670d8b5d2e57d8425cfa724ce2a8ca7c2b25bd1265"
+  },
+  "breaches/anthropic-sift.html": {
+    "input": "6595a9c9e1ede7c63db4b95c067d925b1f279b0e84518e5cc0951e691d8a293b",
+    "output": "ca097607cf5a3d72ba353c1181c23b88cfafb7b04e10b30a482cf264083b7594"
   },
   "breaches/apache-infrastructure.html": {
     "input": "919bafaa9e45f83682bb9c637f73e7b92cd3ec1e56bc4c9ef7eae1b2768cc5cf",
@@ -115,6 +135,10 @@
     "input": "e8e7813cac23e6e82a781ea81645d5d8ea7494754d10fbc939fa597ba472461a",
     "output": "2da27aeb15bd8baef0f671cfc4cb4392caa51f93a2a3f0853452b25e9d2cd9f8"
   },
+  "breaches/bdangold.html": {
+    "input": "b7aa2b0ce391301c34d6846c479ece7859177b09fddcbd2a8d7edb90662c77aa",
+    "output": "9c8b9aa589172846e22c045a16af401bf332c06de04e30f9b7f4679fd6c16f6c"
+  },
   "breaches/belgium-fps-finance.html": {
     "input": "508934811efcaa7f186567a35178887be251fa29f198d465c81a7b19e9b5c363",
     "output": "fd5382c4b7b0b1caacd3a36c6c83ef20077c7e2c3c32badb7895c0abcabbf4f5"
@@ -130,6 +154,10 @@
   "breaches/blackboard-lms.html": {
     "input": "06bb99011f9713898540c38b09345bd5431465962e07cef081f92b79b33f7e05",
     "output": "63619b471bd259a2693b0f03e7e46cb572abe35acd873d43ee52951c39566a19"
+  },
+  "breaches/blue-light-card.html": {
+    "input": "236b4ac72e8f1668fa3c04d290a8d306437f3e5a53f2b0437d94d0a49ad51e2b",
+    "output": "ad60c9a6ca77384545de4da8b2d715a0abc101761621e3bcd6ba1ad584c5fa01"
   },
   "breaches/bng-bank.html": {
     "input": "751e475ac9ca28b109a51d3a891d9052bfb5422c1c7099a24c030fa580980244",
@@ -255,6 +283,10 @@
     "input": "887a3991eb8eae581f44c9b6c846db0df37a3e0db8a601d96de53a40cd52610c",
     "output": "6fda01ca70e74a5bfd85597fb7148046b37094b753006da55d281ffbf34bd345"
   },
+  "breaches/coupler-connectors.html": {
+    "input": "cb3c1fb4c01ab6abd047fad9838d11862b7372b2de345a5daf03aaf070ba0824",
+    "output": "e1d537688571142ac7a1e651a0fe771bf6b9f38dcbdb5fe057fb94eb8b751515"
+  },
   "breaches/crypto-com-scylla.html": {
     "input": "5d2673b09cf56527472ddb0a446c075553f9ebbae2e44a7a931c9d9fdeb42b1a",
     "output": "9eb48d86db2e03960750c56bcb325f4c6edfdc9573dcf6cfeddb24f806850071"
@@ -343,6 +375,14 @@
     "input": "ac70e93995c051dd78a4b00bb083ea14afba9561f41185f62c3ed2a89a124598",
     "output": "eb89b63fda1947c98d749e6445d5decb092c602d163ddbff85286865db24a638"
   },
+  "breaches/efteling-contacts.html": {
+    "input": "bf6b4b3bd0a4fa949a8110bb5e931df30f318de4f2b0cde4e583439ea7280483",
+    "output": "54a84f872f288507d28c75b0deb764731044081b0fdabef9e5004737a5f412df"
+  },
+  "breaches/egitim365.html": {
+    "input": "eef09856a5a3b9e7742df02ec7db0e4eeab42339f420de18a60d406ef527f42f",
+    "output": "48dcf56f45f0a24b15d712c2c7bece5e566554d67f44dffc0f87d59a676faab3"
+  },
   "breaches/electrolux-australia.html": {
     "input": "84efa1bb986ef9fada0ad202b8529c191b87a0c007ef9dd6260ece28aacf4d12",
     "output": "f70f87127ed9fa45d78e20aecff36094605bf82c6c456e071176782387a8d537"
@@ -367,6 +407,10 @@
     "input": "d257dffe6df6cebf8920519381ce3ac41647b4d76fca2fe3609729736d30a3d5",
     "output": "a5b6b759abf3fda321bf728425749759f8d5276ac6d68ad5c71d8a820130a8c7"
   },
+  "breaches/evehr-benefits.html": {
+    "input": "693c81da57b51c1dc8667ae87c0f060ee57199a3bf4ceed514ab6065f1760a1c",
+    "output": "2be8c4690a4faf7bdf6a705eda1f86db7016a7c7d226b60d2b0afdba44f143b7"
+  },
   "breaches/eversheds-finland.html": {
     "input": "79af3eefde4ae8eec7efbe7a54050112d879ac0bd666e275f593b45c7cb3707c",
     "output": "619efb5923ee8dcad454cad2a8817b21191694fd32ee06edc2e54847f0a5066e"
@@ -383,6 +427,10 @@
     "input": "77d657700f5911bd4828975d53cddffd635f4d1177203c04eedd771ec7a32e2b",
     "output": "fe310e4ceebb08177495c1249b569dcbabae76d5cb5a39e37633fc0c0622a907"
   },
+  "breaches/fibes-vivaticket.html": {
+    "input": "169007bc4a32e50b31b4102df8bcfd3da0c8bc6aaa75de9fb43aeede76982d15",
+    "output": "2b6e2dac9b4581f05e86b9a97cc18171f61a5dceae136bd9c8688e8f0963c71e"
+  },
   "breaches/fidelity-international.html": {
     "input": "a4355a9c98a55c5cf0711636afa29e81929b97b107f7bd19a3cc1d16c5aacb4c",
     "output": "8f64ef3e2f822292f718d135a58d557f93cf2d6536f6a5c90275e9c6c72c2f3a"
@@ -390,6 +438,10 @@
   "breaches/fitness-park.html": {
     "input": "18368bcbabcc4ba3698a28188c9bf3b3ff32b93b0922bcd0f023ab54968de28a",
     "output": "e33569ed60fda752df094a01a939a1a351a64cc1baeab32dd0e2bf86517f39d3"
+  },
+  "breaches/fmg-insurance.html": {
+    "input": "67cfe781dafe76c0ecbc4c73788f3ee4d509523a09e5bdaf9950c5a6e5a2e78e",
+    "output": "d4489fb5fff51d956f775b0535e232a5900f2f4146375af45ca228fa81082b3a"
   },
   "breaches/foodstuffs-sites.html": {
     "input": "be402d555e967c8d4ae0aeb1b09b52484796294414c16d7f9b3218fd41775bb6",
@@ -399,17 +451,29 @@
     "input": "63f6408d34571e114141729b7d65489e20b8c8d7c4a546fb3a4a67f311b6e6af",
     "output": "73e7a5ee7af8e642bd688429950029a96bf0c0efa929ef9a676501bd486f58a4"
   },
+  "breaches/foxit-admin.html": {
+    "input": "dfd2cece6aae5da10b7e6d4666b15ee56b03540eb21ba7948c621f746af6ed3f",
+    "output": "4c07e68ae993d3f9f87c702ea5af4840d02e84b00c05bb7477b87738f1097eb6"
+  },
   "breaches/france-interior-mail.html": {
     "input": "958531ac4e7080e5726e1f0b7925cfea9cfdc3ebac0cb119e635f09ef245e0de",
     "output": "f238b6ba88bc85cea4b6e29f21f97a5add8996355dcb43467b6c50cbbac40455"
   },
   "breaches/france-titres.html": {
-    "input": "7cf6aceb336e8565c6ee56121a1ac5c02d7c8c6a4b702957488bf57e49f32d95",
-    "output": "d22c3ce5959b289d28ddaec75dbcda7b0df04f4326eea8691a781ddb96df819a"
+    "input": "d4d988048634732d175c6330b0e2e23e129b6e53c3d77e47c8c11b1db3db885c",
+    "output": "56a8ecf643a28b840815216d9dcdb0fd7073c6dd36a486e0324a2f63fc50d4b3"
+  },
+  "breaches/french-housing.html": {
+    "input": "cc260c4c2130c4cf09ad79b23316bc428c3457577251c28e08a74ac8627f7688",
+    "output": "43a0c6f6069c6d4426f028f8edaf71d6d2f3578cf680ad10500c022a32ccbb96"
   },
   "breaches/freshbooks.html": {
     "input": "d9731b8d1f9c4f12d5b2e15a168db2d348c2c1642bff396ba7c53493e94016a5",
     "output": "9e2cf887e13dd7752c8700497a1133e49b1e89f66e78ec43cfa7258b2880aa3a"
+  },
+  "breaches/fuelwatch-wa.html": {
+    "input": "a907755fbd4871d9b3baae3f0f80a209d11e499fb8e71b3b4f72eebcfa6e656f",
+    "output": "d950401a22d35f02f9bb0f2d966fd7adccbae3f98bd372f8a65a30563bc80bcc"
   },
   "breaches/fujicco-orders.html": {
     "input": "4203ddb943fc6898b9fdd41571a6e70c594616842104a2f66d102518f74c3496",
@@ -463,6 +527,10 @@
     "input": "eb5a692dd846be0e19555b1622b01a1f553c4c99e5bfa314273b743ac9da49b2",
     "output": "122d7464f6105b59fe1c36d4c147e4e6d6189622ddcb309d55a4661493123f77"
   },
+  "breaches/goudwisselkantoor.html": {
+    "input": "395529859a973080f60c2d3c702416decf397f312ac4b2290b9de9f9ca197d2c",
+    "output": "cc3351c1102e913cc19dfcde8a7909943cb368e1d06dd085c98d38183b793925"
+  },
   "breaches/gravelines-ticketing.html": {
     "input": "4a1e616cd9b6e18ddbfc9ef8603b2bef5ee77b7bad97c598d9e77704121c5286",
     "output": "b4195fa9d7633608351ab6faf5d34ceba80c6db4365dbdaf78104e9be12f2a48"
@@ -471,9 +539,17 @@
     "input": "edf187ba4b825f913adad2bcf8591ed779499b2818e8702390588839cf2abf52",
     "output": "1487c46b7c0c9441c3f237ad2eba21a61ac0a2b168e3daa41540f95d175b6a1e"
   },
+  "breaches/gyeonggi-nurim.html": {
+    "input": "bfda34340c952178a82e36af5f2d2e95075f3cd61fb1a974e093dd48b6879aa4",
+    "output": "40f8a4902eb7596b2ce91926490a9aab84de2b6ec2a9fce968d54595362c94c9"
+  },
   "breaches/halo-hosted.html": {
     "input": "5a99a6a7d9153f1c3adc7a8e1ad54fb3128e7a76ffa9d7dd284a5878a1b78502",
     "output": "216715d7d0a8370781038795f546e32c2810c2a9a4982601195706dad47a9222"
+  },
+  "breaches/han-tools.html": {
+    "input": "f73e3bf1d3411a3e79ee7fd15a3cd24a4a1cbb3c3abfee8195b890f7c3a14b09",
+    "output": "97dd35ebbb1fbeebe43b75cc77e0e5a44cb26e0a4c865fdb18652327c501688b"
   },
   "breaches/hanseatic-bank.html": {
     "input": "0169741606a8949291af92e45e8abd7a03664d8169f5e5d3497936e145849943",
@@ -491,6 +567,14 @@
     "input": "429362ef7f5f968692782b81332442332fd91dd4e3e1a6e39e7718cc8b22875f",
     "output": "1e370b164bb96b2dd247e6dfa8b2050e94f411af81c54d84739c47e4c8cd8d98"
   },
+  "breaches/hk-adventist.html": {
+    "input": "84c4199b697ba6f9dbdcee10ab39e4acad8866eddee4670d0d0b294fec8cb3c3",
+    "output": "6b1610f0d9fef04392e1751f2cab8339845adf7833adc17d3a43229b530e7630"
+  },
+  "breaches/hkpf-recruit.html": {
+    "input": "4dcba1fe1a89e299c48780c5149e8e59b1270e3213d3c0fa13ae0c415f7cbb20",
+    "output": "b771c85b869cff78d54ccddb4bb83bb676e9a66ebbef314ba473f15628a5e77c"
+  },
   "breaches/hmrc-contact-records.html": {
     "input": "d4e7e50afb27fc330ada84d0505faddad5ca59843b43d91401967e158ab1cf70",
     "output": "314e7edfae3408a99be84de501d7c5b482ee5bca6cccec07e305ba0abf586bf2"
@@ -507,9 +591,17 @@
     "input": "4b6aa49365b9f9a26d90c0eb660ebc3902941b0ccc0ce62071d946a43d11e83c",
     "output": "c9909147ae75de9e79d2b51d2bf260e3b3a5e644c5547c9ebd241b1a4dc3af78"
   },
+  "breaches/huhtamaki-basware.html": {
+    "input": "5bd8c7c88b5ed44931eb7e0cb2f2213739d655e2b77ebd6eec7646deabb9e3e5",
+    "output": "8ed860d84d465add66f7ed2dbdee8c443a310d14eaaa77bac6bd8cef51a8a5ff"
+  },
   "breaches/iberia-baggage.html": {
     "input": "3e9854ad55ed3838f1e485f6e57d3fc515762f2da0dcf24b70967ccef94914a4",
     "output": "c52ed6fc558c7475cbc1c5c8fcd60318beb7ecded992869e955872d7a5e7ed08"
+  },
+  "breaches/ibkr-au10tix.html": {
+    "input": "ba176549650b3f7932ef6251436b9bde67d06ca36c460b07fe123e5e2325a77d",
+    "output": "1bf8e9ce8c3ce8dc1839f28985db36d349e226ca5053ba767e3455a3d5f54417"
   },
   "breaches/ihh-singapore.html": {
     "input": "5e6fb9edaa2d3df47ae88e6a9bf469edf38d0dc7e62a1edceffc62a71c8a17d9",
@@ -551,6 +643,10 @@
     "input": "d73145496c60142477d8276e58c4f98377acae87fbcecfa24d4b435446de12ad",
     "output": "3c716fb4a4aac75186c79aa709fe69c64a63df6af989a3cb465673593a0c42dd"
   },
+  "breaches/jcdecaux-basware.html": {
+    "input": "04b0b14222ed97c7dcfe7dc243f0d115f59904eebcc07adaf510c62b2b040e02",
+    "output": "a4be29df6421216aa2ccd4bb28056d8a5aa2a8c77e5cc0c3ba282ca300cd8e4b"
+  },
   "breaches/jio-payments.html": {
     "input": "e4e282ab03ddb72b27c0555cdd1bd0acff6acd4dde47f8eef8c0546d99a6d4a0",
     "output": "4ca8dd27733f07f32178e4832e91b2ab6611506abd8da1a736211b0c7c521718"
@@ -566,6 +662,10 @@
   "breaches/keepcool.html": {
     "input": "5b91e389fe615654c43239c4bbf5b9751c5bd97264ae47ca873bb6205e6a0418",
     "output": "8359fee45e5206e893a2266576705e4305974dfa430ad5664c4c0f9bbde36617"
+  },
+  "breaches/kela-staff.html": {
+    "input": "5477021a7d20283c17a6c2b25841a2817def93adae4ff31cc96335316f593a91",
+    "output": "2fb66f7b59127d2bd79e5eee37eb102a682c35d243136d6ef42cb304098fd2fa"
   },
   "breaches/kepco-project.html": {
     "input": "f3437448502704c772cbd772978df244a7f95a424db70db5dc884ac7510243a9",
@@ -598,6 +698,18 @@
   "breaches/kotak-cloud.html": {
     "input": "2540795f5a8cae8f4977cd88c27e67c46e9a53b2c48830327ee72f00724a8185",
     "output": "5e487396cb599f3bc228f5e665d04033469e1e5b2a0fc0aef83836ab303751da"
+  },
+  "breaches/kudosity-api.html": {
+    "input": "d4d29bb043647bb343e2221054b51c893e19a4b65538c6194e9111d43fb2ba35",
+    "output": "50205d13592e9b27cec736ff5f399ac1eeaef805722a6e674a30fe87d70ecd94"
+  },
+  "breaches/kuehne-nagel.html": {
+    "input": "1839fe1ffa074646250c761c8a60e4986e82f71111551f1e099ca39f0f032dea",
+    "output": "669bc50ae33a0bdcb1cc835af836cc4f4fa404d6acc9d2d3d4d80ee7ba954574"
+  },
+  "breaches/kumulus-shop.html": {
+    "input": "12216029afb0d41b62d026aea8851d5371d839bca268abfa6662b5a215436c9c",
+    "output": "1eb7477ed3f48e98612a3ffb3a7ccd5bedf440c26e16d2a787ac41319d136b1c"
   },
   "breaches/la-ciotat.html": {
     "input": "7f37677ba62af179197f21f25906e087694e7af72fd905df9931529c8c751e84",
@@ -643,6 +755,10 @@
     "input": "6f13b55adae1bf3da1b52a9eb5bfbf6afb196f15453d2732f236fa8c5dc0f857",
     "output": "cd32956e31e93a950c694581412bf6eba284835ec4b3fee2c37bc4a29f822a9b"
   },
+  "breaches/lithuania-viisp.html": {
+    "input": "35db6b087c964f67224f50440b162a33eb9e094f29cf760a38ce3ed0e922801c",
+    "output": "2f68ea5209c6fbdd76e5a964a2ebf83475e2a73102edb5528e4eacfe209e5186"
+  },
   "breaches/lyon-parking.html": {
     "input": "bf5bd69eef035c75363e7bddc4f5037a92815c8551d16fc29cba6b0ff0fd0784",
     "output": "7ae5f11b0986b7393b6e757f3e912649e77d0c8384f16e30a07f432616c139b5"
@@ -659,6 +775,10 @@
     "input": "a8b8f5fe402f730d572bb759bfde4ed7abc8631276789e0188a6ae0baf668077",
     "output": "f746fa83c91f015b239928b1d603d071d99269885bb7dbd950f9401111b589a9"
   },
+  "breaches/manitoba-wcb.html": {
+    "input": "d094e4a9743fd16419ca0a08bff5864999cee96a119fe8af07efd09a9dc95bf3",
+    "output": "765b696ed34a3460ab5c44f4d5d1a6fd17b451fd66f97f6e3142275acd4b7d65"
+  },
   "breaches/matchworks.html": {
     "input": "a4c54963578f4783d06a9982aff0f0445587a8b06d089548aee383da81fcc988",
     "output": "db578b429f38866ff43bd7d013911320f7f4a06ce92ad1ec2deac1a5e043c2f1"
@@ -667,9 +787,17 @@
     "input": "c60900570b0d9eef77644117d49c3baac5bee3ef81cc68b3cb33bd6bb0d83d6b",
     "output": "88d74616e7a12646031bc9065eb39280f4b5a0e91b6959df79086be32bbcf4e8"
   },
+  "breaches/mazda-authentication.html": {
+    "input": "c770798582ca0ed7759362d05c5ebee833fc63aa80c2c8533b0d413c77ed1f1e",
+    "output": "f7480890dd81fc8264384e834ef2ee9a58ba79ca056725defbcccbf0d3d00deb"
+  },
   "breaches/metlife-group-benefits.html": {
     "input": "e1a2dd90d1c8158af4ee06e2c0990e17ff0dc812016bf50e52f1c9993b9659fb",
     "output": "c2c7684fef19bb768cef921aaae0e5c716490b56633858ddd96c561f2589ac5c"
+  },
+  "breaches/michelin-systems.html": {
+    "input": "8c1817c7df11751c95996fdcad3c3a9b68cb7c85b60c4080924ea3f5a5921f06",
+    "output": "5b803fe65181d61d7d1030ceb6e9d0d2ba1b1459f0e5a5f1be8e2ed6f752c9c6"
   },
   "breaches/mistral-vibe.html": {
     "input": "d6c1259142d5632d8915cf912b10af92eace279c651f51cf25aec6f7cc081fb1",
@@ -727,6 +855,10 @@
     "input": "f835418739d54405b892ed5a970bd2d570b1a6324b1eb7239ef4e5011531c688",
     "output": "e05da4dcf72ed14369a8274b76fe8c3590869c574dc464e0b859f739ee910921"
   },
+  "breaches/ngf-members.html": {
+    "input": "30647e038264b4547658dfd6a2942c2aa32abd1110bb929583f3f52c62fff244",
+    "output": "0326738756094fe4d090c6f3487036fc1a025afbba6c9b7518b484a1b695abba"
+  },
   "breaches/nhg-health.html": {
     "input": "4aa1306527769cc98762915e05099a9e1b61ece827717f24e96070828352bd13",
     "output": "0fc37539a412782c481a6e67438ec5161f622f8a5d58645e3c1257e2cd828709"
@@ -758,6 +890,10 @@
   "breaches/nz-police-provider.html": {
     "input": "cb517f8c63dfeadf8ea0cb740d33de45159ab5434ea5f5f7eaff596ac350f22f",
     "output": "a37496cadf107fbf00d2a777134aa3e53c3a7af1e266a0c0681249cd6d9c4e6e"
+  },
+  "breaches/obayashi-multisoup.html": {
+    "input": "1f7316c6525593edbe4e4cf660b49b09ed8f3eb1bc2eb2ab08dc8d349dc0b42c",
+    "output": "347b08467caac6e1b2d9504155aaf3718e255bde039e434f9b8d269195897099"
   },
   "breaches/officeworks-bazaarvoice.html": {
     "input": "01d29fdf34c2302c8f659c9d260c2132a0e1af17867df3f794d5a8a81976da33",
@@ -811,6 +947,10 @@
     "input": "e476d0c6ae575730aacd082fe18dae54a9daeb78af13979c0a0b9d33d4516e6c",
     "output": "547f86d27636f342104b3b12367b1c5cb9e26df54b2a0fcb8138e27475912263"
   },
+  "breaches/pet-kiwi.html": {
+    "input": "66288e9004118b4a1081da8f63d74b49b64ef18345ffce43ab9e7956f9005a88",
+    "output": "09701f2eb824a9b5e7b2663fe60984e6a065b6b6a936ddb0195c7e152f800ea7"
+  },
   "breaches/petbarn.html": {
     "input": "2b8e868be8982761e57ed0248cad8a2ab8195145c9b0c6962282db1fd8b8b5ab",
     "output": "104232e353a40a846bd8be608232f1caaadf70f5844cd58064ad6825c1d6f790"
@@ -832,8 +972,8 @@
     "output": "a7352106eb083e50851d66113b88bef837e7fe72fcf944fe05e1536c0792bc88"
   },
   "breaches/plaud-cloud.html": {
-    "input": "cc50f380f7a45b04577bb195d5bd5d341d95557b50ae0826246d85c5ea6ba9ff",
-    "output": "ae8303121f69e2bcd5ed4156769fd122e11165eb8cfe795c0ef2f49d9daad58e"
+    "input": "fb5018f047fd1bb56541ca5ccb8eadc4c5ec840575981c4020da118b07bf2fac",
+    "output": "692f91098d984febc2db0da7c933f0179612d03fd344e783c3f663e0f33b463f"
   },
   "breaches/plusnet-de.html": {
     "input": "7a40737abb8bdaf9341aa17584ea99358acb9b220461dabd15958060581bb02f",
@@ -855,9 +995,17 @@
     "input": "d34bc254f25cf601f4f24997f24acf47df822c38d777417caa1f789b17e5b2ac",
     "output": "bcb7c1880b86ba6f1d67ac7e7e0c0ad2a1e1f33ba57a9f23e282e3196c2eedaf"
   },
+  "breaches/projectdiscovery-test.html": {
+    "input": "c6ed5ea2946ffb2b5ddcefb113d6fe1f5b2bc86116dd8b2f036b8ab343e5a9bd",
+    "output": "ff8b10a402b3f9c61f5de9a5404e3104cc4735145bf87f7309400e0e82c614db"
+  },
   "breaches/properstar.html": {
     "input": "c9ad661d32856433db7b832813e06fb3c6850a2eb86d289cc16a1051dcd27edf",
     "output": "c4108548b52a2a4888e5044ae5885d2187131378836a40ed5b0aec3cc962769a"
+  },
+  "breaches/ptsb-website.html": {
+    "input": "c852a62c18b4a061e49acac54f54875a7b7cd892833be4c756ba8dfb8fc9e7f0",
+    "output": "b7cfd3299887dd6be1e1a00eac792365b633cde77c5ed52e3cd46e2a79c8bdcc"
   },
   "breaches/punjab-sind-bank.html": {
     "input": "c42c363d06340a735f4cecf039eaddce3ec75621da05c02e49a70784264619c5",
@@ -886,6 +1034,10 @@
   "breaches/redsys.html": {
     "input": "853c784193d6e5a1070f7c11c901d792ddaa59b1e36400551a7831c885899765",
     "output": "b19b4f1c12fcda9d5f2c1677605403fd558e8786e3b10581c44166264d430b99"
+  },
+  "breaches/refasta.html": {
+    "input": "f30369480b2c234a5d7e3380ddc32a1f5cc0e80862a9c16e92e27b255cdb3c67",
+    "output": "a1fdcd1121886a28677577f26a7c097f23f988f20c123aac560c58b20a29cd88"
   },
   "breaches/renfe-viajeros.html": {
     "input": "ea83da21b7000d58654786bb845f81369c08ea6a3f2c521d20415cf7fd94fbf6",
@@ -960,8 +1112,12 @@
     "output": "099169360f00b553dff0c6713d4cb738dc5a740ca098686359354669d4739f3c"
   },
   "breaches/sbi-october.html": {
-    "input": "b6dc211a5eba64f69ef7987487f8c576697fee76ae9438e2a5fbabd7643d0ce4",
-    "output": "5907aaf4a850a2bb0c1b915abc18ed5d58b3af368b59f93ea6187e8fad662d85"
+    "input": "cabd84ddc6047a0d241444fed39cf788cdf1fa2a19948bad196a2f0bf74748b4",
+    "output": "b9355b2130da1eb29ab52ad0ac7172892e8eaee6c7830d60682932ba70b8ff7b"
+  },
+  "breaches/scc-mindlistic.html": {
+    "input": "189aa9798857e236ca775de7826462674d314c14f219572a46b62a171bdb1a49",
+    "output": "db97673bd04fdc57eb525086bdedeb7c6343569c7e6e86b4c3ebefd24a1b88f6"
   },
   "breaches/scylla-cloud.html": {
     "input": "a05a2f476097e1c2ab10f0d75e940432569cc9a910abd148fa865d9f7180dea2",
@@ -970,6 +1126,10 @@
   "breaches/seedly.html": {
     "input": "7ab9dcdddbe6cefc83060e5562f8bb882101731e44a34f94fbfe9a3a7e8814a2",
     "output": "178b8e010ab8c507e570282ccb8f6adbb536beee4a23b12e51db24e96c21f099"
+  },
+  "breaches/sellsy-reports.html": {
+    "input": "be8e8338bf2982700efdb9efd59711691f74c2818d4e9b13647fe616e5530a28",
+    "output": "0e4e9366625ba02e619f29270573500dabdb1e21b174fa29da30f7ec2e1088fd"
   },
   "breaches/sephora-france.html": {
     "input": "ad6eeb5f083a74aae2888302e20d5004e9b9e0838684e6fb4a5d20d59f56ee64",
@@ -1007,9 +1167,17 @@
     "input": "cbd182a7302b47aef50d2b302e5d07b11d91524c8c6c8c647b2ac5b2c5ea2d65",
     "output": "286bfa92f65542f7a720b00ec8a3a8202dad2c337d8edc8647cb29a61425e363"
   },
+  "breaches/snu-email.html": {
+    "input": "2684fa4efb2dec0ef627d2e8d0237154c7bd42760ca5db31c8c4600ad96ed28b",
+    "output": "2df580636229677f3aebcc45fa36321afeaeffdd8c7a2d11a8493fb213432797"
+  },
   "breaches/sompo-japan.html": {
     "input": "436f5a054f9c4c9e451bf5920cf4f0655566cf4ff7b5a3f656679906b47dc2d5",
     "output": "e70e07f9a42918c9ad63aab6ed5296f77d85418bceb26d57239870e07494ce04"
+  },
+  "breaches/sono-hotels.html": {
+    "input": "53292c2dcbbab69c53fd6987515933a8125eee59834b7a940d7ccda23b80b348",
+    "output": "cbf537369f6614cd58952028a0d9f464ed32adab11e7edfe2c0afe77a3292008"
   },
   "breaches/spark-nz.html": {
     "input": "7fd455ff1dd9510b3b06d946fceb057963bc3a090391c70cebe3cb917a222abc",
@@ -1051,6 +1219,10 @@
     "input": "0b2778492cdc253157be5b6289758c7a09ed772fc3b06881e9a3a645621299c1",
     "output": "8f99b549a077c12d11d9a27e82273cc4eae6f30e4baa7326fbeef5a50bcee02d"
   },
+  "breaches/taiwan-mydata.html": {
+    "input": "06bd6601889cde7ff0ede5190d790b07519228320845497594279b221ef3b068",
+    "output": "901fd090a16c531200ca1629a4622413dd90ea4d0e05b7819e67307a7f5d9e24"
+  },
   "breaches/tauron.html": {
     "input": "b92b646942a0c4e4f7427b0ac5a40955fb5312f3771d75459b12cf6c47b6d232",
     "output": "e5b5143cfd32a607c77ebfe0e848724b6edd756dd851a1d2202469a1b50aacdb"
@@ -1059,6 +1231,10 @@
     "input": "e01dc032a165ae36709a00785b173fd3d438e741a3e602c704e1072870fd81ba",
     "output": "9dd6015a863bea0e2dc34046e7eecc4a96813a666e05bb8a97c4bd9c9d5ec8ec"
   },
+  "breaches/tdv-scholarships.html": {
+    "input": "f7839511edada914d99d98b14f4aed10183efe65d2bb64e0fe4bf933f7556b3d",
+    "output": "3cef7c44d9f1d25c003dbb1b819162eb58c1f45b0bb08c5da072bf80debc31b0"
+  },
   "breaches/teacher-applications.html": {
     "input": "6331784a05ba61839970784bdc2bba604af87cbe47c6533c0352f594662b9987",
     "output": "b9b50bb2993c07c7d186ddc930e461ff8ebc46974f8cdfbdcf8f07868cf2cd05"
@@ -1066,6 +1242,18 @@
   "breaches/themis-banque.html": {
     "input": "786597b0339c0ed7fd1afc4df7dacac672ac207226ac08b59ecf651ae1e76a26",
     "output": "c996873a7e7f0b8eb269b4ded3f3ed908a04e02855a6787b2f045e42f0920cd3"
+  },
+  "breaches/thingsboard-us.html": {
+    "input": "0db2c1dbf503fc2417f9b4053d2194a5f4b42557d2671f04dd8ac487fb0d1442",
+    "output": "9c79547f8efa1d4d3b7a7e278774396a0d959453d5e8b8ab52f913c8b3138e34"
+  },
+  "breaches/timechimp-babbage.html": {
+    "input": "8685f9c260386ab1770b9ae854a56ff1be5a8bea38e882c0adadbca25db540a2",
+    "output": "8bf037b80ca44dcfa77f6bf827ed266ebc37c48b4658420cac05a4a75e364730"
+  },
+  "breaches/toku-contact.html": {
+    "input": "a5786a5787db39a4c54ee72f600e786b6fc02139e8368a83730b7fbaa0091015",
+    "output": "8799f2243c0ce941a084ce47ed045c8072056bb8b54568678933eedb8c01a73c"
   },
   "breaches/tokyo-gas-facilities.html": {
     "input": "2a7930bef9208538b75d12167727277c7b60bd4eb37755db7491c352704e4dd9",
@@ -1095,6 +1283,10 @@
     "input": "a047431c189592257c5ce2a0d4acd7a7c665129b127b608a82d57aa9d58c2f9f",
     "output": "73ebd3c01072197860d4e0b5835447e78c5ce1978cbffb7d05eabb8da9d93e81"
   },
+  "breaches/ubeeo-recruitment.html": {
+    "input": "62e64094c71d7d8573057e5fea9dfe80790613d4abdd054fc175f7260887e9d7",
+    "output": "c8c094c4ed46bc10498005401b8e117630c496bb1d7f2517b935a1b6ab133798"
+  },
   "breaches/uk-energy.html": {
     "input": "76bc3c5f2652449c6fd41669630818cf6dadc34bfcdaa1d0b3f4dd4a3863d2f8",
     "output": "b1710a35d52e6e8407864a660b6c4ef5060d4ce0f184e92ae54fb1167c0b9ec6"
@@ -1102,6 +1294,10 @@
   "breaches/university-hospitals-ohio.html": {
     "input": "8ab1189a201c004bdab335fcf7f5907386f2c10260f4f34d05d3a45f7bd59f75",
     "output": "bc9e25ede2395027aa61996e8a9b3d1a49204f03551590468ff443cdb7ccfa1c"
+  },
+  "breaches/uq-staff.html": {
+    "input": "76c88ed22fd9a23ea374954b9b56b2a02424881ed62b13feeb44033ee617c4a7",
+    "output": "f4b0e4fea30352cdba7e5279c23082c115cf3d8a2f84e6035725b97885c323f9"
   },
   "breaches/us-doj-notifications.html": {
     "input": "932b99b1df60594e9a99be65f159d1bc2fcaa69699206ed6afce3ef4fb89116a",
@@ -1127,6 +1323,10 @@
     "input": "023f0d392e69ca449c48ce98c12863877681c8965c99f95fe0f31be845f0504d",
     "output": "a3a348f81acf8d051930660228b832b552e263c4d60cdf5f10950005b26a119a"
   },
+  "breaches/vinci-basware.html": {
+    "input": "0941d660f1ed08c9807253633fc9550151c843a05d3ddba59ecab469e8f77d2e",
+    "output": "634d0246b1487f353f9006fd2a00d9ed2e947a969f88f1a83515ba2e83eb3c37"
+  },
   "breaches/virginia-agencies.html": {
     "input": "74e0bd85a7eaeae186c6ccee51c67f14e3f690a38a52dadb1387b28cbc683cd2",
     "output": "d82db8f879941b94bf072ab864383328f34a09b9de51b072fb948bd5aaf1ff99"
@@ -1138,6 +1338,10 @@
   "breaches/vodafone-uk.html": {
     "input": "ecf9033dbd80a1058daee32d5d648b475e582953681f76718a63485788972254",
     "output": "66be0f259f9360584f6d501470185d26e1175ee38456c5098ee63f91c0f64b0e"
+  },
+  "breaches/volvo-korea.html": {
+    "input": "1490a77421e9683a3f39158e16ef9d9a6f9fa2eac8b579b3c52b9511ddcd6192",
+    "output": "d3752ccfa5febf23b5c09f37ec98b22fc388c935bcbe7fcc1ccfb7395246007b"
   },
   "breaches/voya-portals.html": {
     "input": "5498b3fb4f57dda77404c114f19d2d6a50fe16575388135d499a820428dab415",
@@ -1159,9 +1363,17 @@
     "input": "1909486e628be6b4ce47f1ae7dc0c35537a445bba7d0356019df71b30da4ee96",
     "output": "2d80d3671b65d84c369ff7d6bfe5169743da14b14f4b2e83cc65449d28e0ae1a"
   },
+  "breaches/wealthpark.html": {
+    "input": "0f3a62b1edff727e33f8f88a4c1ec915b2383f23d3ad09a64183cb7ec1e0200d",
+    "output": "0e95608d43f5ba295a06bb106a19be3625d3261dad0e7c0a9fe51fb973a6534e"
+  },
   "breaches/wego-hotels.html": {
     "input": "9f564474a92b5d6b2c2f60075e125263dcf50afdcfb7e486885d79efdd941097",
     "output": "0caa948a9a8a352918ec5c9ad6f36c359aa8bae783aea132c4ef362ee06ce4cc"
+  },
+  "breaches/wetu-itineraries.html": {
+    "input": "db2c739be67ce4fa3ad0ec8fde7cad87192154a18eab19262da0c864c715effa",
+    "output": "22835030936497a42bfbdf7abd73ee887e45748c885ee3a819a4eeb5aba3a250"
   },
   "breaches/woolworths-december.html": {
     "input": "c74d3ec9e1c232631e0052f1b6e5034bfd62b7871ee34f9eff95aea43e4f729b",
@@ -1198,6 +1410,10 @@
   "breaches/yotpo.html": {
     "input": "17296a62bb0d224e2414acb11c54aeb8a27eba94066cc6c5627679a17c47d642",
     "output": "30812fe9b98fe4eaa55fe61515cf2e59aa08af8dd59fe7f82b298b9760099709"
+  },
+  "breaches/zapier-analytics.html": {
+    "input": "7e6a38785917668ed8f0acd20f8dbd72bbb9a3167303f9cca9b90e9eb6ca1318",
+    "output": "dd454dba20e7219e8ea4a7c78875d2f453ca39a08509b4de5ec4bc465ab60f12"
   },
   "breaches/zen-internet.html": {
     "input": "29af9753869b216ade4c7cf99d711199c92666ced57e7093f2b993156941c8ae",
@@ -1520,7 +1736,31 @@
     "output": "32ccfbe104ab4a095d0869dbe5edd1d11690fb55969053352d59b01cbcec8f37"
   },
   "digests/2027/01/2027-01-01.html": {
-    "input": "75d3aad19150ebfbfdba212235c7b866d10c1f8150a5b2f1a288ae445ff474d1",
-    "output": "5c32286114d9b07ba8730f81040210b65208fa9923ea8ee137eb8aeec3555724"
+    "input": "3e6e9a0703a09dec4a11e7612861ff2d16bbd99acf0d90c5bcae64a45b41ec4f",
+    "output": "e9a576a7f518bceee05ad0d804cebe55036d0faed613ab0dc9ffcf01c949c15e"
+  },
+  "digests/2027/01/2027-01-02-story-1.html": {
+    "input": "fd0180971df3f9fc13934ce6ea660077af4ca9ee34561d720dcfcc45d1b086d4",
+    "output": "63c5fe17a8bc90dd172be7d49ea8462f42597a34affb20c535fe6b1e16414ee6"
+  },
+  "digests/2027/01/2027-01-02-story-2.html": {
+    "input": "141b5b8d0931cebab13fda2c637dd93dfb1f6150d446c612b8430bb8b8cc5fc1",
+    "output": "c9bde37e9c754a56bc86884bb9b37747249034afca04e587cf88d254f4ca9318"
+  },
+  "digests/2027/01/2027-01-02-story-3.html": {
+    "input": "bd3af856bcc35f60278447c205c1617bab248251ce4d69bf8befadf399e0b954",
+    "output": "a1fdac2fac5b3a8bbccfea023fd02928f3c748572da9de52999bffa33c76d75d"
+  },
+  "digests/2027/01/2027-01-02-story-4.html": {
+    "input": "f2656ce0a8ef4d32acff6a6805600ffa509e7db6d9a39ed1dd47b00984e4776d",
+    "output": "aa20a9baf3f8e3608ce1435e33ba9aab4284473dcd3219771add60c361c0b87e"
+  },
+  "digests/2027/01/2027-01-02-story-5.html": {
+    "input": "5902fa9bc55e1d37b6410dc107df6b576b30b4ce283d7b82189abbc9e9d1031a",
+    "output": "446ffe92bbd81888b77d096d49461c6cc6a2a54aa3b34b8068f061546b25c143"
+  },
+  "digests/2027/01/2027-01-02.html": {
+    "input": "36e62f1f4bd63380737675f0fb13d3191203189102a38f1d91581b1faff26872",
+    "output": "2ecda046987cff2af2b51b6bfd537e3c353267c769b5ea5aff72133a0243a516"
   }
 }

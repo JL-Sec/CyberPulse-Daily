@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Regulatory disclosure described the potential scope of the incident."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 1 Jan 2027",
+      "url": "https://hacked.com/news/turkiye-diyanet-vakfi-scholarship-data-breach/"
+    }
+  ],
+  "name": "Türkiye Diyanet Vakfı",
+  "country": "Turkey",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Scholarship platform",
+  "impact": "The foundation estimated that 78,915 people might be affected, including references named by applicants.",
+  "how": "The reported breach concerns the scholarship application system. The estimate includes people who did not apply themselves.",
+  "priority": "Include referees in exposure assessments and minimise retention after awards.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

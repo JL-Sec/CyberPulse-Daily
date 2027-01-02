@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "FMG disclosed a cyber incident."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "FMG confirmed client information had been stolen and described the systems unaffected."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FMG · 31 Dec 2026",
+      "url": "https://www.fmg.co.nz/about-fmg/news/important-update-fmg-cyber-incident"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/fmg-client-data-stolen-new-zealand-insurance-claims/"
+    }
+  ],
+  "name": "FMG",
+  "country": "New Zealand",
+  "sector": "Insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The insurer confirmed theft of client data. It said core insurance and payment systems were unaffected and kept FMG Connect offline as a precaution.",
+  "how": "The investigation identified theft of information outside the core systems. The precise entry route remains unclear.",
+  "priority": "Verify changes to claims and payment instructions by calling established contacts.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-22",
+  "reviewed": "2027-01-02"
+}

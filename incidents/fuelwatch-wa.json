@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "The department announced the temporary restrictions and security checks."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Government of Western Australia · 1 Jan 2027",
+      "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled"
+    }
+  ],
+  "name": "FuelWatch",
+  "country": "Australia",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Suspicious activity",
+  "impact": "Western Australia suspended the price comparison site and restricted some licence renewals, online forms and payments. Data theft has not been confirmed.",
+  "how": "The department detected cyber activity associated with FuelWatch and disabled related functions as a precaution. The cause remains unclear.",
+  "priority": "Keep alternative routes open for time-sensitive licence applications.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

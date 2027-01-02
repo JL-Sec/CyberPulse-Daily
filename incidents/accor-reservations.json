@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Accor detected access to reservations that had begun the previous day."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Reporting detailed the notice to affected guests."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/"
+    }
+  ],
+  "name": "Accor",
+  "country": "France",
+  "sector": "Hospitality",
+  "status": "Investigating",
+  "access": "Reservation service",
+  "impact": "A limited number of bookings were accessed. Depending on the reservation, exposed information could include contact details, dates of stay and loyalty information.",
+  "how": "A customer notice describes access on 28–29 December. Accor disabled the affected service and reported correcting the weakness.",
+  "priority": "Check unexpected payment demands with the hotel directly, even when booking details match.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

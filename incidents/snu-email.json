@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The supplier experienced the attack affecting the email service."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The university described the information exposed and its response."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ChosunBiz · 1 Jan 2027",
+      "url": "https://biz.chosun.com/en/en-society/2027/01/01/VMUKJJKCXFHH3COXJ7H2UBADMY/"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/seoul-national-university-google-mail-data-breach/"
+    }
+  ],
+  "name": "Seoul National University",
+  "country": "South Korea",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Maintenance supplier",
+  "impact": "Names, university affiliations, email addresses and account categories were exposed. Password exposure was considered unlikely.",
+  "how": "The attack affected maintenance supplier SBC Technology. The university distinguished the email incident from an earlier library breach.",
+  "priority": "Restrict supplier directory access and watch for impersonation of university departments.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

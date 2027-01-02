@@ -1,0 +1,39 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "The intruder accessed the booking platform."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Responders disabled the compromised key and took the platform offline."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The centre disclosed the theft and extortion demand."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNA · 1 Jan 2027",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726"
+    },
+    {
+      "label": "The Straits Times, updated · 2 Jan 2027",
+      "url": "https://www.straitstimes.com/singapore/data-stolen-sold-on-dark-web-spore-counselling-centre-hit-by-cyberbreach-ransom-demand"
+    }
+  ],
+  "name": "Singapore Counselling Centre",
+  "country": "Singapore",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Booking platform",
+  "impact": "About 8,700 clients were affected. Most had email or programme information copied. For a smaller group, records included registration forms or counselling notes.",
+  "how": "An intruder copied information from Mindlistic. The centre said its core IT system was unaffected and it did not pay a US$50,000 demand.",
+  "priority": "Notify people privately according to the sensitivity of their records and avoid exposing their relationship with the service.",
+  "confidence": "Reported",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

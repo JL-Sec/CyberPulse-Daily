@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Obayashi disclosed the exposure of construction records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Obayashi · 28 Dec 2026",
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/obayashi-construction-records-multisoup-breach/"
+    }
+  ],
+  "name": "Obayashi",
+  "country": "Japan",
+  "sector": "Construction",
+  "status": "Investigating",
+  "access": "Software provider",
+  "impact": "Commissioning clients and project addresses were exposed along with names of current and former staff. Some records date back to 2013.",
+  "how": "Obayashi traced the exposure to a supplier used for construction project records. The age of the records does not indicate when the intrusion occurred.",
+  "priority": "Review retention periods for completed projects across supplier systems.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-28",
+  "reviewed": "2027-01-02"
+}

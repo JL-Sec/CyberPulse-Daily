@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The venue first informed customers of the supplier issue."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "It confirmed that tickets remained valid and provided box office alternatives."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FIBES customer notice (PDF) · 1 Jan 2027",
+      "url": "https://fibes.es/wp-content/uploads/2027/01/COMUNICACION-CLIENTES-DIA-1.1.27.pdf"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/vivaticket-cyberattack-spain-fibes-ticket-holders/"
+    }
+  ],
+  "name": "FIBES Sevilla",
+  "country": "Spain",
+  "sector": "Events",
+  "status": "Investigating",
+  "access": "Ticketing supplier",
+  "impact": "Performances continued and physical and digital tickets remained valid. The venue warned about fraudulent refund requests.",
+  "how": "Ticketing provider Vivaticket Iberia reported an IT incident affecting several clients. The public warning did not establish individual exposure.",
+  "priority": "Use the venue’s box office to confirm ticket issues before submitting refund information.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

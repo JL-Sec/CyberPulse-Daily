@@ -1,0 +1,39 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Investigators detected an incident involving the gateway."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The digital agency confirmed the scope and identified the network used."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lithuanian State Digital Solutions Agency · 1 Jan 2027",
+      "url": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/"
+    },
+    {
+      "label": "LRT · 1 Jan 2027",
+      "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams"
+    },
+    {
+      "label": "Hacked.com, updated · 2 Jan 2027",
+      "url": "https://hacked.com/news/lithuania-government-portal-data-theft/"
+    }
+  ],
+  "name": "Lithuanian e-government gateway",
+  "country": "Lithuania",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Connected agency network",
+  "impact": "Data on 2.9 million users, including organisations, was stolen. It included personal and company identifiers. Optional contact and bank details may also have been accessible.",
+  "how": "The digital agency traced access to the VIISP gateway through the Lithuanian Geological Survey network. The initial compromise remains under investigation.",
+  "priority": "Restrict the records each connected agency can retrieve and monitor unusual bulk queries.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

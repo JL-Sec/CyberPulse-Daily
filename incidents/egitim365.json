@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "The operator detected access dating back to 3 September."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The Turkish disclosure detailed the affected university community."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/turkey-egitim365-university-data-breach/"
+    }
+  ],
+  "name": "Caz Bilişim – Eğitim365",
+  "country": "Turkey",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Learning platform",
+  "impact": "At least 9,396 students and staff were affected according to reporting on the regulatory disclosure.",
+  "how": "Intruders gained access to learning platform servers in September. The operator said detection came in December.",
+  "priority": "Review historical account activity across all participating institutions.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

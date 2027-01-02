@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Basware reported a security incident."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "The supplier confirmed that information relating to the operator had been copied."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/"
+    }
+  ],
+  "name": "VINCI Autoroutes",
+  "country": "France",
+  "sector": "Infrastructure",
+  "status": "Investigating",
+  "access": "Invoicing supplier",
+  "impact": "Supplier billing information was copied. Banking and accounting details may have been involved.",
+  "how": "The operator linked the theft to Basware’s invoicing service. The notice concerns supplier relationships, not road operations.",
+  "priority": "Verify changes to supplier bank accounts outside the invoicing platform.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

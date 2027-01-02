@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The overnight attack affected online services."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Italian reporting confirmed continuing disruption and a fraud warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Giornale di Brescia · 1 Jan 2027",
+      "url": "https://www.giornaledibrescia.it/cronaca/attacco-hacker-a2a-societa-attenzione-truffe-p4xfvt85"
+    }
+  ],
+  "name": "A2A",
+  "country": "Italy",
+  "sector": "Energy",
+  "status": "Investigating",
+  "access": "Online services",
+  "impact": "Personal information was stolen and the website, customer portal and mobile app remained unavailable on 1 January.",
+  "how": "The intrusion affected systems supporting digital services overnight on 23–24 December. Its initial cause remains uncertain.",
+  "priority": "Offer independent verification of bill payments and changes to direct debits.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

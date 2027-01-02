@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "A publisher reported the claim and described partial evidence."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+    }
+  ],
+  "name": "French Ministry of Housing",
+  "country": "France",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Alleged data theft",
+  "impact": "A publisher described records consistent with housing administration data. The claimed total of 13.3 million people has not been independently established.",
+  "how": "A claimant attributed the material to multiple government services. Neither the access route nor the full scope has been confirmed.",
+  "priority": "Check export logs across connected housing services and protect applicant communications.",
+  "confidence": "Alleged",
+  "reviewed": "2027-01-02"
+}

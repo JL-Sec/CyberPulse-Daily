@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Wetu notified customers and ended active sessions."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The provider published preliminary findings on the extent of access."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wetu, updated · 1 Jan 2027",
+      "url": "https://knowledge.wetu.com/wetu-security-incident-updates"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/wetu-breach-travel-itineraries-booking-data/"
+    }
+  ],
+  "name": "Wetu",
+  "country": "South Africa",
+  "sector": "Travel technology",
+  "status": "Investigating",
+  "access": "Exposed log and staff session",
+  "impact": "Wetu estimates that 350,000–400,000 traveller records may be affected. These are records, not a count of individuals. The figures cover the wider service, including booking records and itineraries.",
+  "how": "Wetu’s preliminary findings point to an exposed error log and possible misuse of a staff session. Investigators identified bulk access to itineraries and booking records.",
+  "priority": "Verify payment requests independently even if they include accurate itinerary details.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-28",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,42 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Dutch Railways notified applicants and disconnected the recruitment system."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Dutch police confirmed a suspension of applications."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Reporting described additional affected employers and uncertainty about attribution."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Dutch Railways · 30 Dec 2026",
+      "url": "https://nieuws.ns.nl/ns-informeert-over-datalek-leverancier/"
+    },
+    {
+      "label": "Dutch police, updated · 1 Jan 2027",
+      "url": "https://www.politie.nl/nieuws/2026/december/31/00-cyberincident-bij-politieleverancier.html"
+    },
+    {
+      "label": "NL Times · 1 Jan 2027",
+      "url": "https://nltimes.nl/2027/01/01/shinyhunters-claims-recruitment-platform-hack-affecting-thousands-dutch-applicants"
+    }
+  ],
+  "name": "Ubeeo",
+  "country": "Netherlands",
+  "sector": "Recruitment software",
+  "status": "Investigating",
+  "access": "Supplier systems",
+  "impact": "Dutch police suspended applications. Dutch Railways reported tens of thousands of potentially affected applicants and interested candidates. Other clients include Odido, Efteling, KVK and Albert Heijn franchisees.",
+  "how": "The access occurred at the shared recruitment supplier. The precise scope differs by employer and attribution to a named group remains unverified.",
+  "priority": "Reconcile affected applicants with each employer, including withdrawn applications and job alerts. Verify unexpected recruitment requests through independent channels.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-02"
+}

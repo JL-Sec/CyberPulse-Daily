@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "event": "The broker reached a preliminary assessment of possible customer exposure."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "A customer letter described the incident and available support."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Interactive Brokers via Massachusetts (PDF) · 31 Dec 2026",
+      "url": "https://www.mass.gov/doc/2026-2438-interactive-brokers-llc/download"
+    }
+  ],
+  "name": "Interactive Brokers",
+  "country": "US",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Identity verification supplier",
+  "impact": "The broker warned that personal information may have been acquired through its verification provider. The details vary by recipient.",
+  "how": "The notice concerns the AU10TIX incident. It does not establish access to brokerage accounts.",
+  "priority": "Use additional verification when someone requests account recovery using previously submitted identity information.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

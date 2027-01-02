@@ -5,6 +5,10 @@
     {
       "date": "2026-12-31",
       "event": "Reporting confirmed the suspension of driving licence applications following an intrusion."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The ministry confirmed a data compromise and announced the suspension of all online services while investigating the personal data involved."
     }
   ],
   "sources": [
@@ -15,6 +19,10 @@
     {
       "label": "Cyberattaque.org · 31 Dec 2026",
       "url": "https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/"
+    },
+    {
+      "label": "French Ministry of the Interior · 31 Dec 2026",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
     }
   ],
   "name": "France Titres (ANTS)",
@@ -22,9 +30,10 @@
   "sector": "Government",
   "status": "Investigating",
   "access": "Online licensing",
-  "impact": "Driving licence applications were suspended. A claimed volume of stolen records remains unverified.",
+  "impact": "The suspension extended beyond driving licence applications to all online services. The ministry confirmed a compromise but had yet to establish the extent of personal data exposure.",
   "how": "France confirmed an intrusion at the identity document agency. The separate tax portal shutdown was precautionary.",
   "priority": "Keep alternative application routes available and verify pending changes to identity records.",
-  "confidence": "Reported",
-  "reviewed": "2027-01-01"
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-02",
+  "updated_at": "2027-01-02T07:12:50Z"
 }

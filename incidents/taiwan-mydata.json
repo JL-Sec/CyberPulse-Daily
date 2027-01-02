@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "Authorities reported the exposure."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The premier called for direct notifications in addition to a self-service check."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Taiwan Ministry of Digital Affairs · 29 Dec 2026",
+      "url": "https://moda.gov.tw/press/press-releases/21940"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/taiwan-mydata-household-records-status-check/"
+    }
+  ],
+  "name": "MyData",
+  "country": "Taiwan",
+  "sector": "Government",
+  "status": "Investigating",
+  "access": "Identity verification",
+  "impact": "The authorities estimated that 458,986 households could be affected. This is not a count of individuals.",
+  "how": "The digital ministry described suspected misuse of the connection to household registration data. The exact scope remains under investigation.",
+  "priority": "Check cumulative data retrieval across linked services and notify affected households individually.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-29",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,34 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Basware reported the incident to Huhtamaki."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "The company warned suppliers about the payment pause."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Huhtamaki · 28 Dec 2026",
+      "url": "https://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+    },
+    {
+      "label": "Hacked.com · 1 Jan 2027",
+      "url": "https://hacked.com/news/basware-breach-supplier-bank-details-payments/"
+    }
+  ],
+  "name": "Huhtamaki",
+  "country": "Finland",
+  "sector": "Packaging",
+  "status": "Contained",
+  "access": "Invoicing supplier",
+  "impact": "The company paused payments through Basware after supplier banking and invoice data was exposed. It reported no evidence of misuse.",
+  "how": "The incident took place within Basware’s platform. Huhtamaki said its own infrastructure was unaffected.",
+  "priority": "Reconcile suspended payments and verify supplier details before releasing funds.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-02"
+}

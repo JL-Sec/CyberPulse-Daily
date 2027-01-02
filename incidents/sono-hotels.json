@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "The operator identified and corrected the access error."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Sono issued a customer notice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com, updated · 1 Jan 2027",
+      "url": "https://hacked.com/news/sono-international-hotel-guest-data-exposure/"
+    }
+  ],
+  "name": "Sono International",
+  "country": "South Korea",
+  "sector": "Hospitality",
+  "status": "Contained",
+  "access": "Permissions error",
+  "impact": "Exposed information included names, hotels and stay dates. Some records contained vehicle or membership identifiers.",
+  "how": "The hotel operator identified an access permissions error and said it blocked external access. The extent of copying is unclear.",
+  "priority": "Test that guests can only retrieve their own booking information.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

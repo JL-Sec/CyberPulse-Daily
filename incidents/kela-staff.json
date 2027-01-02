@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Kela announced the incident and identified the affected staff data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kela · 31 Dec 2026",
+      "url": "https://www.kela.fi/ajankohtaista/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut"
+    }
+  ],
+  "name": "Kela",
+  "country": "Finland",
+  "sector": "Social security",
+  "status": "Investigating",
+  "access": "Internal system",
+  "impact": "Names and work email addresses of around 8,000 staff were at risk. The affected service did not hold benefit recipients’ details.",
+  "how": "The institution reported a breach of an internal information system. It did not establish that all the information was copied.",
+  "priority": "Watch for internal impersonation using staff directory information.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

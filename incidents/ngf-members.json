@@ -1,0 +1,39 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The federation detected the breach."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "It established which categories of membership data had been copied."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The federation published an updated account of the impact."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NGF · 1 Jan 2027",
+      "url": "https://www.ngf.nl/over-de-ngf/datalek-qanda"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/dutch-golf-federation-breach-active-golfers/"
+    }
+  ],
+  "name": "Royal Dutch Golf Federation",
+  "country": "Netherlands",
+  "sector": "Sport",
+  "status": "Investigating",
+  "access": "Membership database",
+  "impact": "Information on all active golfers in the national register was downloaded. The federation distinguished the national database from clubs’ own administration systems.",
+  "how": "An outsider gained access to the federation’s central membership database. The entry route is unclear.",
+  "priority": "Verify membership renewal and payment requests using established club contacts.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

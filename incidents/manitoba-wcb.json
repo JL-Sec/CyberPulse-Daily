@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The board warned that personal data was likely involved."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The board confirmed unauthorised sharing of personal information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WCB Manitoba · 31 Dec 2026",
+      "url": "https://www.wcb.mb.ca/an-update-from-wcb-manitoba/"
+    }
+  ],
+  "name": "Workers Compensation Board of Manitoba",
+  "country": "Canada",
+  "sector": "Public insurance",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The board confirmed that personal information had been shared without permission. Individual notifications depended on the continuing review.",
+  "how": "An attack exposed information held by the board. It did not establish the initial access route in the update.",
+  "priority": "Provide a secure contact route for claimants awaiting individual confirmation.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

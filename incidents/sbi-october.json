@@ -9,7 +9,7 @@
   "confidence": "Reported",
   "how": "CERT-In alerted SBI after records surfaced in October. The route by which the data left its original system remains unclear.",
   "priority": "Base notifications on verified customer identities and monitor impersonation involving loan information.",
-  "reviewed": "2026-12-29",
+  "reviewed": "2027-01-02",
   "timeline": [
     {
       "date": "2026-10-21",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-28",
       "event": "A parliamentary response put the affected customer count at 4,280 and confirmed direct notifications."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "India Today reported a further arrest in the investigation into the circulation of customer records. No conviction was reported."
     }
   ],
   "sources": [
@@ -28,8 +32,13 @@
     {
       "label": "Kashmir Life · 29 Dec 2026",
       "url": "https://kashmirlife.net/sbi-data-breach-affected-4280-customers-centre-tells-lok-sabha-467660/"
+    },
+    {
+      "label": "India Today · 1 Jan 2027",
+      "url": "https://www.indiatoday.in/india/story/sbi-data-breach-maharashtra-cyber-arrests-second-suspect-anuj-dubey-3073370-2027-01-01"
     }
   ],
   "added_at": "2026-12-29T07:20:28Z",
-  "disclosed_on": "2026-10-21"
+  "disclosed_on": "2026-10-21",
+  "updated_at": "2027-01-02T07:12:50Z"
 }

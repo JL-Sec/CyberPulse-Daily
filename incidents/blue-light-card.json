@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The operator took the website and app offline."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Blue Light Card confirmed unauthorised access and said it was assessing the impact."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BirminghamLive · 1 Jan 2027",
+      "url": "https://www.birminghammail.co.uk/news/midlands-news/blue-light-card-explains-website-35127342"
+    }
+  ],
+  "name": "Blue Light Card",
+  "country": "UK",
+  "sector": "Member discounts",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Members, including NHS and emergency service staff, lost access to the website and app. The effect on personal data remains under investigation.",
+  "how": "The scheme identified unauthorised access to its systems and suspended both channels as a precaution. It has not specified the entry route.",
+  "priority": "Give members a separate, trusted way to check service updates and verify messages about their accounts.",
+  "confidence": "Reported",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

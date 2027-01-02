@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "Reporting detailed the unintended sharing and Anthropic’s work with Sift to delete the information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Anthropic · 1 Jan 2027",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+      "label": "The Hacker News · 1 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    }
+  ],
+  "name": "Anthropic",
+  "country": "US",
+  "sector": "Online services",
+  "status": "Investigating",
+  "access": "Excessive data sharing",
+  "impact": "Claude shared titles that could contain prompt text with fraud prevention provider Sift. Limited mobile location information was also involved.",
+  "how": "The unintended transfer affected some product surfaces from June 2024 to December 2026. Anthropic excluded its API and several enterprise integrations. This was a privacy incident, with no third-party intrusion established.",
+  "priority": "Restrict analytics fields and check whether generated titles can reproduce sensitive input.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-02"
+}

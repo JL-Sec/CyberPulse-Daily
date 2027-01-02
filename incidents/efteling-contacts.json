@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Efteling discovered the incident."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Dutch media reported the warnings sent to affected contacts."
+    }
+  ],
+  "sources": [
+    {
+      "label": "DutchNews · 30 Dec 2026",
+      "url": "https://www.dutchnews.nl/2026/12/hackers-steal-personal-data-from-efteling-theme-park/"
+    }
+  ],
+  "name": "Efteling",
+  "country": "Netherlands",
+  "sector": "Leisure",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Ticket buyers, staff and business contacts were warned of stolen contact information. The park excluded passwords and payment details.",
+  "how": "The park discovered this incident on 21 December. The ticket and business contact exposure is distinct from the separately reported Ubeeo recruitment incident.",
+  "priority": "Verify booking messages through the original ticket account.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

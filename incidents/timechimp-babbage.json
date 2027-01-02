@@ -1,0 +1,39 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "The two-day incident began."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Babbage received an incident report from TimeChimp."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Babbage disclosed the impact on its records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Babbage, updated · 31 Dec 2026",
+      "url": "https://www.babbage.nl/home/veelgestelde-vragen-over-het-beveiligingsincident-bij-timechimp/"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/timechimp-breach-timesheets-mileage-records/"
+    }
+  ],
+  "name": "TimeChimp",
+  "country": "Netherlands",
+  "sector": "Business software",
+  "status": "Investigating",
+  "access": "Shared service",
+  "impact": "Babbage said its time and mileage records were obtained. The full impact on other customers is unclear.",
+  "how": "Babbage reported access through a supplier administrator account on 20–21 December. A compromised API key also allowed retrieval of time and mileage records.",
+  "priority": "Review retention of historical timesheets and journeys when supplier contracts end.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

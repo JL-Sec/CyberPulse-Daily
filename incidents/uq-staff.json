@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "The university confirmed publication of the stolen records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "University of Queensland · 1 Jan 2027",
+      "url": "https://about.uq.edu.au/safety-and-security/incident-response"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/university-of-queensland-records-published-fake-it-call/"
+    }
+  ],
+  "name": "University of Queensland",
+  "country": "Australia",
+  "sector": "Education",
+  "status": "Investigating",
+  "access": "Staff impersonation",
+  "impact": "Attackers published 14,861 records from one staff account. The number of people affected was still being assessed.",
+  "how": "The university linked the incident to impersonation of university staff. Attackers gained access to a staff account and extracted records.",
+  "priority": "Require an independent callback for staff support requests that change access.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-22",
+  "reviewed": "2027-01-02"
+}

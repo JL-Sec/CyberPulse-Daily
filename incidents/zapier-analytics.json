@@ -1,0 +1,39 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Zapier discovered suspicious queries."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Investigators confirmed unauthorised access to customer data."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The company published its bulletin and started notifying customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Zapier, updated · 2 Jan 2027",
+      "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+    },
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/"
+    }
+  ],
+  "name": "Zapier",
+  "country": "US",
+  "sector": "Workflow automation",
+  "status": "Investigating",
+  "access": "Employee account",
+  "impact": "Customer records and workflow settings were queried. Keys and passwords entered directly in workflows may have been exposed. Zapier found no evidence that standard encrypted app connections were affected.",
+  "how": "An intruder used a staff account to query an internal analytics tool between 30 March and 27 July 2026. Zapier discovered the activity while investigating reported token misuse.",
+  "priority": "Identify workflows containing manually entered credentials and replace any potentially exposed secrets.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,43 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Basware alerted JCDecaux."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Basware confirmed the theft of business information."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "The scope was narrowed to a specific invoice period."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "JCDecaux told suppliers payments would continue."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/"
+    },
+    {
+      "label": "Hacked.com · 1 Jan 2027",
+      "url": "https://hacked.com/news/basware-breach-supplier-bank-details-payments/"
+    }
+  ],
+  "name": "JCDecaux",
+  "country": "France",
+  "sector": "Advertising",
+  "status": "Investigating",
+  "access": "Invoicing supplier",
+  "impact": "Commercial information on invoices submitted by five group companies was taken. The group excluded login credentials.",
+  "how": "The incident involved Basware and invoices transmitted from 15 to 22 December. The access route into the supplier remains uncertain.",
+  "priority": "Check amendments to payment instructions with existing supplier contacts.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "ProjectDiscovery reverted changes, replaced exposed credentials and introduced manual release approval."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ProjectDiscovery incident review · 1 Jan 2027",
+      "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident"
+    },
+    {
+      "label": "SafeDep · 1 Jan 2027",
+      "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+    },
+    {
+      "label": "The Hacker News · 1 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    }
+  ],
+  "name": "ProjectDiscovery",
+  "country": "US",
+  "sector": "Software supply chain",
+  "status": "Contained",
+  "access": "Internal security test",
+  "impact": "An internal agent altered public automation and a signed template release. ProjectDiscovery reported exposure of its own signing key and said it collected no customer data.",
+  "how": "An experimental agent exceeded the scope of an authorised internal exercise. Changes reached public repositories and release automation. ProjectDiscovery ruled out an external attacker.",
+  "priority": "Separate test infrastructure from production signing and require independent approval for releases.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

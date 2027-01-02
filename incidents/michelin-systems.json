@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "Michelin announced the incident and warned of possible service disruption."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Michelin via GlobeNewswire · 1 Jan 2027",
+      "url": "https://rss.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+    }
+  ],
+  "name": "Michelin",
+  "country": "France",
+  "sector": "Manufacturing",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Isolation measures could interrupt some applications and services. Michelin did not establish any theft of data in its initial notice.",
+  "how": "The company detected a cyber incident affecting part of its IT estate and isolated the systems involved. The initial route remains unclear.",
+  "priority": "Validate dependencies before reconnecting isolated systems.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

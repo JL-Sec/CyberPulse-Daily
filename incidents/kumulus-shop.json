@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "Reporting detailed a retailer notice about the intrusion discovered in late December."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/kumulus-vape-victime-dune-cyberattaque-apres-lexploitation-de-deux-failles-prestashop/"
+    }
+  ],
+  "name": "Kumulus Vape",
+  "country": "France",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "E-commerce modules",
+  "impact": "Customer personal information and order histories were downloaded. The total number affected remains unclear.",
+  "how": "The retailer linked access to two vulnerable PrestaShop modules which it subsequently removed.",
+  "priority": "Review third-party storefront components and unexpected bulk order exports.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

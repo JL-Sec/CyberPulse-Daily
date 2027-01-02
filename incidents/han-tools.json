@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "The reported incident began."
+    },
+    {
+      "date": "2026-12-26",
+      "event": "The retailer identified the breach."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The regulator decided to publish the notification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/han-tools-customer-order-data-theft/"
+    }
+  ],
+  "name": "Han Tools",
+  "country": "Turkey",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Sales system",
+  "impact": "Customer and order information was taken. The 51,237 records identified in the system do not establish how many different customers were affected.",
+  "how": "The retailer traced access to 22 December and discovered it four days later. The precise entry route remains unclear.",
+  "priority": "Review exports of order records and independently confirm changes to deliveries.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}

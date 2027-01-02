@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Dutch reporting detailed the impact on customers."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Metro Nederland · 31 Dec 2026",
+      "url": "https://www.metronieuws.nl/lifestyle/tech/2026/12/datalek-goudwisselkantoor-klant-op-letten/"
+    }
+  ],
+  "name": "Goudwisselkantoor",
+  "country": "Netherlands",
+  "sector": "Precious metals",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Reporting puts the affected count in the tens of thousands. Names, addresses and some order information were stolen.",
+  "how": "The firm acknowledged an IT security incident. The precise intrusion route remains unclear.",
+  "priority": "Verify any unexpected collection or payment requests directly with the branch involved.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

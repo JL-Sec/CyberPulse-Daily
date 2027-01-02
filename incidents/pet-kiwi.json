@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The retailer detected unauthorised activity and isolated systems."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Pet.kiwi warned customers about possible information exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/pet-kiwi-phishing-warning-online-store-offline/"
+    }
+  ],
+  "name": "Pet.kiwi",
+  "country": "New Zealand",
+  "sector": "Retail",
+  "status": "Investigating",
+  "access": "Online store",
+  "impact": "Customer names and contact information may have been accessed. The retailer reported that the website did not store card details.",
+  "how": "The retailer detected unauthorised activity and took the affected systems offline. It also warned of a phishing message.",
+  "priority": "Verify requests about existing orders through a previously known channel.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

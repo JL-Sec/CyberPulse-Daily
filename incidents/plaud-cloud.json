@@ -9,12 +9,24 @@
     {
       "date": "2026-12-31",
       "event": "Plaud identified affected files and began notifying users."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Further reporting detailed the categories of files accessed, including recordings, transcripts and summaries."
     }
   ],
   "sources": [
     {
       "label": "The Straits Times · 1 Jan 2027",
       "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+    },
+    {
+      "label": "Plaud · 31 Dec 2026",
+      "url": "https://security.plaud.ai/notice"
+    },
+    {
+      "label": "Hacked.com · 1 Jan 2027",
+      "url": "https://hacked.com/news/plaud-cloud-recordings-2026-report/"
     }
   ],
   "name": "Plaud",
@@ -22,10 +34,11 @@
   "sector": "Note-taking services",
   "status": "Investigating",
   "access": "Cloud storage",
-  "impact": "Some customers’ files were affected. Plaud reported no evidence of misuse and did not quantify the number of users.",
+  "impact": "Plaud confirmed access to recordings, transcripts and AI summaries in some customer workspaces. It has found no evidence of misuse.",
   "how": "Plaud identified unauthorised activity in a limited part of its cloud storage and blocked access. The initial route is unclear.",
-  "priority": "Review access logs for each affected workspace and identify which files were opened.",
-  "confidence": "Reported",
+  "priority": "Identify affected meetings and consider notifying participants whose voices were recorded, including non-account holders.",
+  "confidence": "Confirmed",
   "disclosed_on": "2026-12-31",
-  "reviewed": "2027-01-01"
+  "reviewed": "2027-01-02",
+  "updated_at": "2027-01-02T07:12:50Z"
 }

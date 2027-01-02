@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Sellsy detected access to a test environment dating back to at least 21 December."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Reporting detailed the suspension and customer warning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberattaque.org · 1 Jan 2027",
+      "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/"
+    }
+  ],
+  "name": "Sellsy",
+  "country": "France",
+  "sector": "Business software",
+  "status": "Investigating",
+  "access": "Test environment",
+  "impact": "Customer data including banking information was accessed. Sellsy announced a precautionary suspension until 4 January.",
+  "how": "An intruder reportedly obtained keys from a test environment and used them to access reporting data on 24–25 December.",
+  "priority": "Separate test credentials from production reporting and review all access using exposed keys.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

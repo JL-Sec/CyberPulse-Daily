@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "The group reported containment and an investigation into the scope."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kuehne+Nagel · 1 Jan 2027",
+      "url": "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/"
+    }
+  ],
+  "name": "Kuehne+Nagel",
+  "country": "Switzerland",
+  "sector": "Logistics",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "The group reported normal operations. Investigators are still establishing which data the third party could access.",
+  "how": "The company confirmed unauthorised access to data and reported containment. It did not identify the entry route.",
+  "priority": "Verify changes to shipment and invoice instructions independently.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2027-01-01",
+  "reviewed": "2027-01-02"
+}

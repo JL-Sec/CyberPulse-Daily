@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "event": "Mazda detected the intrusion and restricted access."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Reporting detailed the potential impact across dealerships and partner accounts."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Autoblog · 31 Dec 2026",
+      "url": "https://www.autoblog.com/news/mazda-cyberattack-disrupts-dealerships-and-puts-thousands-of-accounts-at-risk"
+    }
+  ],
+  "name": "Mazda",
+  "country": "Japan",
+  "sector": "Automotive",
+  "status": "Investigating",
+  "access": "Authentication server",
+  "impact": "Up to 10,831 account records may have been exposed, including staff, dealerships and business partners. The final number remains uncertain.",
+  "how": "An outsider exploited a server vulnerability on 24–25 December. Mazda blocked external access after discovery.",
+  "priority": "Review account use across partner organisations and invalidate credentials affected by the incident.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

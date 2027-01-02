@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Earliest access identified by the company."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Toku disclosed the incident and reported taking servers offline."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/toku-contact-center-breach-customer-data/"
+    }
+  ],
+  "name": "Toku",
+  "country": "Singapore",
+  "sector": "Communications",
+  "status": "Investigating",
+  "access": "Contact centre infrastructure",
+  "impact": "Personal information and system credentials were copied. Two customers had been notified at the time of the filing.",
+  "how": "The affected systems included servers running an older contact centre platform and a cloud account. The initial access route is unclear.",
+  "priority": "Replace exposed service credentials and restrict legacy platform access.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

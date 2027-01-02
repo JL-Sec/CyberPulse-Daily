@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "Suspected date of unauthorised access to the dealer system."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Volvo Car Korea reported an investigation into possible data exposure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Yonhap via The Korea Times · 1 Jan 2027",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/volvo-car-korea-says-clients-personal-data-possibly-leaked-in-cyberattack"
+    }
+  ],
+  "name": "Volvo Car Korea",
+  "country": "South Korea",
+  "sector": "Automotive",
+  "status": "Investigating",
+  "access": "Dealer system",
+  "impact": "Names, contact details and birthdays may have been exposed. Volvo has not confirmed the number affected.",
+  "how": "The company reported unauthorised access to a dealer management system. Whether personal information left the system remains under investigation.",
+  "priority": "Verify requests about vehicle servicing outside the original message thread.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,35 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "event": "The company identified unauthorised access and suspended services."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "WealthPark published an incident notice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WealthPark · 28 Dec 2026",
+      "url": "https://wealth-park.com/ja/news/20261228_001/"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/wealthpark-data-breach-tenants-rent-japan/"
+    }
+  ],
+  "name": "WealthPark",
+  "country": "Japan",
+  "sector": "Property services",
+  "status": "Investigating",
+  "access": "Unknown",
+  "impact": "Information held by the property service was taken. The assessment includes tenants, property owners and management staff.",
+  "how": "An intruder accessed the service on 27 December. The provider suspended affected applications during its investigation.",
+  "priority": "Verify changes to rent payment instructions with the property manager independently.",
+  "confidence": "Confirmed",
+  "disclosed_on": "2026-12-28",
+  "reviewed": "2027-01-02"
+}

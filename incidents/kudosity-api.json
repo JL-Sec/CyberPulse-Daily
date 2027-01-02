@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "event": "The reported access period began and ran through 26 December."
+    },
+    {
+      "date": "2027-01-02",
+      "event": "Australian reporting described credential replacement and withdrawal of a third-party authentication service."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cyberflare via Mirage News · 2 Jan 2027",
+      "url": "https://www.miragenews.com/data-breaches-mount-over-christmas-and-new-year-1801409/"
+    }
+  ],
+  "name": "Kudosity",
+  "country": "Australia",
+  "sector": "Messaging",
+  "status": "Investigating",
+  "access": "API credential misuse",
+  "impact": "Customer account details and API credentials were exposed. Partial card details may also have been returned to an unauthorised party.",
+  "how": "Reporting links access on 24–26 December to subsequent use of compromised credentials to request stored payment information. The initial source remains unclear.",
+  "priority": "Audit messaging and billing activity separately and replace affected access credentials.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

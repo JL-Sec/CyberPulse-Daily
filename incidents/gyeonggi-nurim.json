@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The province sent notices to participants."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Reporting citing officials put the count at 15,888."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/south-korea-disability-benefits-bank-health-data-breach/"
+    }
+  ],
+  "name": "Gyeonggi Nurim Center",
+  "country": "South Korea",
+  "sector": "Social services",
+  "status": "Investigating",
+  "access": "Programme records",
+  "impact": "Officials reported exposure of information on 15,888 disability programme participants. Records included banking and health details.",
+  "how": "An outsider reportedly looked up personal records held by the benefits programme. The access route remains unclear.",
+  "priority": "Protect changes to payment details with independent checks and offer accessible support.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

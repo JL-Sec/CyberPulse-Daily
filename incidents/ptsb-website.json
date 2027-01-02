@@ -1,0 +1,26 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "PTSB confirmed the website incident and said it had contained the activity."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Journal · 1 Jan 2027",
+      "url": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/"
+    }
+  ],
+  "name": "PTSB",
+  "country": "Ireland",
+  "sector": "Banking",
+  "status": "Contained",
+  "access": "Public website",
+  "impact": "The bank took its public website offline. It said online banking continued and customer data was unaffected.",
+  "how": "PTSB said it contained suspicious activity directed at the marketing and information site. The method remains undisclosed.",
+  "priority": "Keep customer access to banking independent of the public website.",
+  "confidence": "Reported",
+  "reviewed": "2027-01-02"
+}

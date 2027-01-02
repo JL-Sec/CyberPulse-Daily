@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The company identified two earlier incidents while reviewing logs."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "It clarified that transaction details included item weight, purity, price and sale date."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/refasta-gold-buyer-data-breach-bank-accounts/"
+    }
+  ],
+  "name": "Refasta",
+  "country": "Japan",
+  "sector": "Precious metals",
+  "status": "Investigating",
+  "access": "Database access",
+  "impact": "Up to 92,978 people may be affected. The records included customer details, bank information and sales data.",
+  "how": "Log review revealed unauthorised access on 28 March and 3 December. The dates of discovery and exposure differ.",
+  "priority": "Monitor unusual database reads and confirm any change to a seller’s payout account.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

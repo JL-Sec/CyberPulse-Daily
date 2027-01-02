@@ -1,0 +1,30 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "The Health Bureau reported a wider impact extending to the Tsuen Wan branch."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hong Kong Health Bureau · 31 Dec 2026",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm"
+    },
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/hong-kong-adventist-hospital-medical-records-leak/"
+    }
+  ],
+  "name": "Hong Kong Adventist Hospital",
+  "country": "Hong Kong",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Internal systems",
+  "impact": "The Health Bureau reported exposure at two hospital branches, including imaging records concerning around 965,000 people at Tsuen Wan. Branch figures may overlap.",
+  "how": "The investigation into the Stubbs Road incident identified unauthorised access at both branches. The initial entry route is unclear.",
+  "priority": "Review cross-site access to imaging archives and reconcile notifications across both branches.",
+  "confidence": "Confirmed",
+  "reviewed": "2027-01-02"
+}

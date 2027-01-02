@@ -1,0 +1,31 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "The operator detected unusual activity."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "It described the investigation and warned users to review trades."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/bdan-gold-trading-app-account-data-warning/"
+    }
+  ],
+  "name": "BdanGold",
+  "country": "South Korea",
+  "sector": "Financial services",
+  "status": "Investigating",
+  "access": "Suspected intrusion",
+  "impact": "The operator warned customers to check for unexpected trades. It reported no evidence of direct access to its customer database.",
+  "how": "The company blocked a suspected access route and reviewed transactions. Theft of data remains unconfirmed.",
+  "priority": "Compare recent trades against independently confirmed customer instructions.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-31",
+  "reviewed": "2027-01-02"
+}

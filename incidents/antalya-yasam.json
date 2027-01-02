@@ -1,0 +1,27 @@
+{
+  "added_at": "2027-01-02T07:12:50Z",
+  "actor": "Unknown",
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "event": "The Turkish regulator published the group’s incident notification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hacked.com · 2 Jan 2027",
+      "url": "https://hacked.com/news/antalya-hospitals-covid-test-results-breach/"
+    }
+  ],
+  "name": "Antalya Yaşam Hospitals",
+  "country": "Turkey",
+  "sector": "Healthcare",
+  "status": "Investigating",
+  "access": "Online test results",
+  "impact": "About 3,000 patients may have had older COVID test results exposed. The records relate to 2020 and 2021.",
+  "how": "The hospital group reported abnormal access to its online results service in December. The full extent of copying is unclear.",
+  "priority": "Limit access to archived results and verify messages that quote historical tests.",
+  "confidence": "Reported",
+  "disclosed_on": "2026-12-30",
+  "reviewed": "2027-01-02"
+}
